@@ -1,0 +1,2162 @@
+data_1HZS
+# 
+_entry.id   1HZS 
+# 
+_audit_conform.dict_name       mmcif_pdbx.dic 
+_audit_conform.dict_version    5.381 
+_audit_conform.dict_location   http://mmcif.pdb.org/dictionaries/ascii/mmcif_pdbx.dic 
+# 
+loop_
+_database_2.database_id 
+_database_2.database_code 
+_database_2.pdbx_database_accession 
+_database_2.pdbx_DOI 
+PDB   1HZS         pdb_00001hzs 10.2210/pdb1hzs/pdb 
+NDB   UP0002       ?            ?                   
+RCSB  RCSB012727   ?            ?                   
+WWPDB D_1000012727 ?            ?                   
+# 
+loop_
+_pdbx_database_related.db_name 
+_pdbx_database_related.db_id 
+_pdbx_database_related.details 
+_pdbx_database_related.content_type 
+PDB 1PUP 'Peptide Nucleic Acid duplex'             unspecified 
+PDB 1PDT 'Peptide Nucleic Acid complexed with DNA' unspecified 
+PDB 1PNN 'Peptide Nucleic Acid/DNA triplex'        unspecified 
+PDB 176D 'Peptide Nucleic Acid complexed with RNA' unspecified 
+# 
+_pdbx_database_status.status_code                     REL 
+_pdbx_database_status.entry_id                        1HZS 
+_pdbx_database_status.recvd_initial_deposition_date   2001-01-26 
+_pdbx_database_status.deposit_site                    RCSB 
+_pdbx_database_status.process_site                    RCSB 
+_pdbx_database_status.status_code_sf                  REL 
+_pdbx_database_status.status_code_mr                  ? 
+_pdbx_database_status.SG_entry                        ? 
+_pdbx_database_status.pdb_format_compatible           Y 
+_pdbx_database_status.status_code_cs                  ? 
+_pdbx_database_status.status_code_nmr_data            ? 
+_pdbx_database_status.methods_development_category    ? 
+# 
+loop_
+_audit_author.name 
+_audit_author.pdbx_ordinal 
+'Eldrup, A.B.'    1 
+'Nielsen, B.B.'   2 
+'Haaima, G.'      3 
+'Rasmussen, H.'   4 
+'Kastrup, J.S.'   5 
+'Christensen, C.' 6 
+'Nielsen, P.E.'   7 
+# 
+loop_
+_citation.id 
+_citation.title 
+_citation.journal_abbrev 
+_citation.journal_volume 
+_citation.page_first 
+_citation.page_last 
+_citation.year 
+_citation.journal_id_ASTM 
+_citation.country 
+_citation.journal_id_ISSN 
+_citation.journal_id_CSD 
+_citation.book_publisher 
+_citation.pdbx_database_id_PubMed 
+_citation.pdbx_database_id_DOI 
+primary '1,8-Naphthyridin-2(1H)-ones. Novel Bicyclic and Tricyclic Analogues of Thymine in Peptide Nucleic Acids (PNAs)' 
+Eur.J.Org.Chem.  9  1781 1790 2001 ?      GE 1434-193X ?    ? -1 ?                
+1       'Crystal Structure of a Peptide Nucleic Acid (PNA) Duplex at 1.7 A Resolution' Nat.Struct.Biol. 4  98   101  1997 NSBIEW 
+US 1072-8368 2024 ? ?  ?                
+2       
+'Peptide Nucleic Acids (PNA) Derived from N-(N-methylaminoethyl)glycine. Synthesis, Hybridization and Structural Properties' 
+'New J.Chem.'    23 833  840  1999 ?      FR 1144-0546 ?    ? ?  10.1039/a902091h 
+# 
+loop_
+_citation_author.citation_id 
+_citation_author.name 
+_citation_author.ordinal 
+_citation_author.identifier_ORCID 
+primary 'Eldrup, A.B.'    1  ? 
+primary 'Nielsen, B.B.'   2  ? 
+primary 'Haaima, G.'      3  ? 
+primary 'Rasmussen, H.'   4  ? 
+primary 'Kastrup, J.S.'   5  ? 
+primary 'Christensen, C.' 6  ? 
+primary 'Nielsen, P.E.'   7  ? 
+1       'Rasmussen, H.'   8  ? 
+1       'Kastrup, J.S.'   9  ? 
+1       'Nielsen, J.N.'   10 ? 
+1       'Nielsen, J.M.'   11 ? 
+1       'Nielsen, P.E.'   12 ? 
+2       'Haima, G.'       13 ? 
+2       'Rasmussen, H.'   14 ? 
+2       'Schmidt, G.'     15 ? 
+2       'Jensen, D.K.'    16 ? 
+2       'Kastrup, J.S.'   17 ? 
+2       'Stafshede, P.W.' 18 ? 
+2       'Norden, B.'      19 ? 
+2       'Buchardt, O.'    20 ? 
+2       'Nielsen, P.E.'   21 ? 
+# 
+_cell.entry_id           1HZS 
+_cell.length_a           30.340 
+_cell.length_b           45.000 
+_cell.length_c           49.280 
+_cell.angle_alpha        90.00 
+_cell.angle_beta         90.00 
+_cell.angle_gamma        90.00 
+_cell.Z_PDB              16 
+_cell.pdbx_unique_axis   ? 
+# 
+_symmetry.entry_id                         1HZS 
+_symmetry.space_group_name_H-M             'P 21 21 2' 
+_symmetry.pdbx_full_space_group_name_H-M   ? 
+_symmetry.cell_setting                     ? 
+_symmetry.Int_Tables_number                18 
+_symmetry.space_group_name_Hall            ? 
+# 
+loop_
+_entity.id 
+_entity.type 
+_entity.src_method 
+_entity.pdbx_description 
+_entity.formula_weight 
+_entity.pdbx_number_of_molecules 
+_entity.pdbx_ec 
+_entity.pdbx_mutation 
+_entity.pdbx_fragment 
+_entity.details 
+1 polymer syn 'PEPTIDE NUCLEIC ACID' 1733.858 4   ? ? ? ? 
+2 water   nat water                  18.015   110 ? ? ? ? 
+# 
+_entity_poly.entity_id                      1 
+_entity_poly.type                           polydeoxyribonucleotide 
+_entity_poly.nstd_linkage                   no 
+_entity_poly.nstd_monomer                   yes 
+_entity_poly.pdbx_seq_one_letter_code       '(GPN)(OPN)(APN)(TPN)(APN)(CPN)K(NH2)' 
+_entity_poly.pdbx_seq_one_letter_code_can   XXXXXXKX 
+_entity_poly.pdbx_strand_id                 A,B,C,D 
+_entity_poly.pdbx_target_identifier         ? 
+# 
+loop_
+_entity_poly_seq.entity_id 
+_entity_poly_seq.num 
+_entity_poly_seq.mon_id 
+_entity_poly_seq.hetero 
+1 1 GPN n 
+1 2 OPN n 
+1 3 APN n 
+1 4 TPN n 
+1 5 APN n 
+1 6 CPN n 
+1 7 LYS n 
+1 8 NH2 n 
+# 
+_pdbx_entity_src_syn.entity_id              1 
+_pdbx_entity_src_syn.pdbx_src_id            1 
+_pdbx_entity_src_syn.pdbx_alt_source_flag   sample 
+_pdbx_entity_src_syn.pdbx_beg_seq_num       ? 
+_pdbx_entity_src_syn.pdbx_end_seq_num       ? 
+_pdbx_entity_src_syn.organism_scientific    ? 
+_pdbx_entity_src_syn.organism_common_name   ? 
+_pdbx_entity_src_syn.ncbi_taxonomy_id       ? 
+_pdbx_entity_src_syn.details                'Synthesized as described in the primary reference' 
+# 
+_struct_ref.id                         1 
+_struct_ref.entity_id                  1 
+_struct_ref.db_name                    PDB 
+_struct_ref.db_code                    1HZS 
+_struct_ref.pdbx_db_accession          1HZS 
+_struct_ref.pdbx_db_isoform            ? 
+_struct_ref.pdbx_seq_one_letter_code   ? 
+_struct_ref.pdbx_align_begin           ? 
+# 
+loop_
+_struct_ref_seq.align_id 
+_struct_ref_seq.ref_id 
+_struct_ref_seq.pdbx_PDB_id_code 
+_struct_ref_seq.pdbx_strand_id 
+_struct_ref_seq.seq_align_beg 
+_struct_ref_seq.pdbx_seq_align_beg_ins_code 
+_struct_ref_seq.seq_align_end 
+_struct_ref_seq.pdbx_seq_align_end_ins_code 
+_struct_ref_seq.pdbx_db_accession 
+_struct_ref_seq.db_align_beg 
+_struct_ref_seq.pdbx_db_align_beg_ins_code 
+_struct_ref_seq.db_align_end 
+_struct_ref_seq.pdbx_db_align_end_ins_code 
+_struct_ref_seq.pdbx_auth_seq_align_beg 
+_struct_ref_seq.pdbx_auth_seq_align_end 
+1 1 1HZS A 1 ? 8 ? 1HZS 1  ? 8  ? 1  8  
+2 1 1HZS B 1 ? 8 ? 1HZS 9  ? 16 ? 9  16 
+3 1 1HZS C 1 ? 8 ? 1HZS 17 ? 24 ? 17 24 
+4 1 1HZS D 1 ? 8 ? 1HZS 25 ? 32 ? 25 32 
+# 
+loop_
+_chem_comp.id 
+_chem_comp.type 
+_chem_comp.mon_nstd_flag 
+_chem_comp.name 
+_chem_comp.pdbx_synonyms 
+_chem_comp.formula 
+_chem_comp.formula_weight 
+APN peptide-like        . 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-ADENINE                                               ? 
+'C11 H16 N7 O3 1' 294.290 
+CPN peptide-like        . 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-CYTOSINE                                              ? 
+'C10 H16 N5 O4 1' 270.265 
+GPN peptide-like        . 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-GUANINE                                               ? 
+'C11 H16 N7 O4 1' 310.289 
+HOH non-polymer         . WATER                                                                                       ? 'H2 O' 
+18.015  
+LYS 'L-peptide linking' y LYSINE                                                                                      ? 
+'C6 H15 N2 O2 1'  147.195 
+NH2 non-polymer         . 'AMINO GROUP'                                                                               ? 'H2 N' 
+16.023  
+OPN non-polymer         . '{(2-AMINO-ETHYL)-[2-(2-OXO-1,2-DIHYDRO-[1,8]NAPHTHYRIDIN-3-YL)-ACETYL]-AMINO}-ACETIC ACID' ? 
+'C14 H17 N4 O4 1' 305.309 
+TPN peptide-like        . 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-THYMINE                                               ? 
+'C11 H17 N4 O5 1' 285.276 
+# 
+_exptl.entry_id          1HZS 
+_exptl.method            'X-RAY DIFFRACTION' 
+_exptl.crystals_number   1 
+# 
+_exptl_crystal.id                    1 
+_exptl_crystal.density_meas          ? 
+_exptl_crystal.density_Matthews      2.43 
+_exptl_crystal.density_percent_sol   49.28 
+_exptl_crystal.description           ? 
+_exptl_crystal.F_000                 ? 
+_exptl_crystal.preparation           ? 
+# 
+_exptl_crystal_grow.crystal_id      1 
+_exptl_crystal_grow.method          'VAPOR DIFFUSION, HANGING DROP' 
+_exptl_crystal_grow.temp            293.0 
+_exptl_crystal_grow.temp_details    ? 
+_exptl_crystal_grow.pH              4 
+_exptl_crystal_grow.pdbx_details    '2-propanol, ammonium sulphate, pH 4, VAPOR DIFFUSION, HANGING DROP, temperature 293.0K' 
+_exptl_crystal_grow.pdbx_pH_range   . 
+# 
+loop_
+_exptl_crystal_grow_comp.crystal_id 
+_exptl_crystal_grow_comp.id 
+_exptl_crystal_grow_comp.sol_id 
+_exptl_crystal_grow_comp.name 
+_exptl_crystal_grow_comp.volume 
+_exptl_crystal_grow_comp.conc 
+_exptl_crystal_grow_comp.details 
+1 1 1 2-propanol          ? ? ? 
+1 2 1 'ammonium sulphate' ? ? ? 
+# 
+_diffrn.id                     1 
+_diffrn.ambient_temp           293.0 
+_diffrn.ambient_temp_details   ? 
+_diffrn.crystal_id             1 
+# 
+_diffrn_detector.diffrn_id              1 
+_diffrn_detector.detector               'IMAGE PLATE' 
+_diffrn_detector.type                   MARRESEARCH 
+_diffrn_detector.pdbx_collection_date   1999-08-18 
+_diffrn_detector.details                'segmental toroidal mirror' 
+# 
+_diffrn_radiation.diffrn_id                        1 
+_diffrn_radiation.wavelength_id                    1 
+_diffrn_radiation.pdbx_monochromatic_or_laue_m_l   M 
+_diffrn_radiation.monochromator                    silicon 
+_diffrn_radiation.pdbx_diffrn_protocol             'SINGLE WAVELENGTH' 
+_diffrn_radiation.pdbx_scattering_type             x-ray 
+# 
+_diffrn_radiation_wavelength.id           1 
+_diffrn_radiation_wavelength.wavelength   1.0500 
+_diffrn_radiation_wavelength.wt           1.0 
+# 
+_diffrn_source.diffrn_id                   1 
+_diffrn_source.source                      SYNCHROTRON 
+_diffrn_source.type                        'EMBL/DESY, HAMBURG BEAMLINE X31' 
+_diffrn_source.pdbx_synchrotron_site       'EMBL/DESY, HAMBURG' 
+_diffrn_source.pdbx_synchrotron_beamline   X31 
+_diffrn_source.pdbx_wavelength             ? 
+_diffrn_source.pdbx_wavelength_list        1.0500 
+# 
+_reflns.entry_id                     1HZS 
+_reflns.observed_criterion_sigma_I   0.0 
+_reflns.observed_criterion_sigma_F   0.0 
+_reflns.d_resolution_low             30.0 
+_reflns.d_resolution_high            1.82 
+_reflns.number_obs                   6233 
+_reflns.number_all                   6245 
+_reflns.percent_possible_obs         97.2 
+_reflns.pdbx_Rmerge_I_obs            0.055 
+_reflns.pdbx_Rsym_value              ? 
+_reflns.pdbx_netI_over_sigmaI        20.1 
+_reflns.B_iso_Wilson_estimate        19.1 
+_reflns.pdbx_redundancy              3.8 
+_reflns.R_free_details               ? 
+_reflns.pdbx_chi_squared             ? 
+_reflns.pdbx_scaling_rejects         ? 
+_reflns.pdbx_ordinal                 1 
+_reflns.pdbx_diffrn_id               1 
+# 
+_reflns_shell.d_res_high             1.82 
+_reflns_shell.d_res_low              1.84 
+_reflns_shell.percent_possible_all   81.6 
+_reflns_shell.Rmerge_I_obs           0.281 
+_reflns_shell.pdbx_Rsym_value        ? 
+_reflns_shell.meanI_over_sigI_obs    2.6 
+_reflns_shell.pdbx_redundancy        2.9 
+_reflns_shell.percent_possible_obs   ? 
+_reflns_shell.number_unique_all      169 
+_reflns_shell.number_measured_all    ? 
+_reflns_shell.number_measured_obs    ? 
+_reflns_shell.number_unique_obs      ? 
+_reflns_shell.pdbx_chi_squared       ? 
+_reflns_shell.pdbx_ordinal           1 
+_reflns_shell.pdbx_diffrn_id         1 
+# 
+_refine.entry_id                                 1HZS 
+_refine.ls_number_reflns_obs                     4196 
+_refine.ls_number_reflns_all                     6024 
+_refine.pdbx_ls_sigma_I                          0 
+_refine.pdbx_ls_sigma_F                          3.0 
+_refine.pdbx_data_cutoff_high_absF               ? 
+_refine.pdbx_data_cutoff_low_absF                ? 
+_refine.ls_d_res_low                             6.0 
+_refine.ls_d_res_high                            1.82 
+_refine.ls_percent_reflns_obs                    ? 
+_refine.ls_R_factor_obs                          ? 
+_refine.ls_R_factor_all                          ? 
+_refine.ls_R_factor_R_work                       0.208 
+_refine.ls_R_factor_R_free                       0.264 
+_refine.ls_R_factor_R_free_error                 ? 
+_refine.ls_R_factor_R_free_error_details         ? 
+_refine.ls_percent_reflns_R_free                 10 
+_refine.ls_number_reflns_R_free                  455 
+_refine.ls_number_parameters                     ? 
+_refine.ls_number_restraints                     ? 
+_refine.occupancy_min                            ? 
+_refine.occupancy_max                            ? 
+_refine.B_iso_mean                               16.2 
+_refine.aniso_B[1][1]                            ? 
+_refine.aniso_B[2][2]                            ? 
+_refine.aniso_B[3][3]                            ? 
+_refine.aniso_B[1][2]                            ? 
+_refine.aniso_B[1][3]                            ? 
+_refine.aniso_B[2][3]                            ? 
+_refine.solvent_model_details                    ? 
+_refine.solvent_model_param_ksol                 ? 
+_refine.solvent_model_param_bsol                 ? 
+_refine.pdbx_ls_cross_valid_method               THROUGHOUT 
+_refine.details                                  'OWN PARAMETER AND TOPOLOGY FILE CREATED' 
+_refine.pdbx_starting_model                      'PDB entry 1PUP' 
+_refine.pdbx_method_to_determine_struct          'MOLECULAR REPLACEMENT' 
+_refine.pdbx_isotropic_thermal_model             ? 
+_refine.pdbx_stereochemistry_target_values       'own target values' 
+_refine.pdbx_stereochem_target_val_spec_case     ? 
+_refine.pdbx_R_Free_selection_details            random 
+_refine.pdbx_overall_ESU_R_Free                  ? 
+_refine.overall_SU_B                             ? 
+_refine.ls_redundancy_reflns_obs                 ? 
+_refine.correlation_coeff_Fo_to_Fc               ? 
+_refine.correlation_coeff_Fo_to_Fc_free          ? 
+_refine.overall_SU_R_Cruickshank_DPI             ? 
+_refine.overall_SU_R_free                        ? 
+_refine.overall_SU_ML                            ? 
+_refine.pdbx_overall_ESU_R                       ? 
+_refine.pdbx_data_cutoff_high_rms_absF           ? 
+_refine.pdbx_solvent_vdw_probe_radii             ? 
+_refine.pdbx_solvent_ion_probe_radii             ? 
+_refine.pdbx_solvent_shrinkage_radii             ? 
+_refine.ls_wR_factor_R_free                      ? 
+_refine.ls_wR_factor_R_work                      ? 
+_refine.overall_FOM_free_R_set                   ? 
+_refine.overall_FOM_work_R_set                   ? 
+_refine.pdbx_refine_id                           'X-RAY DIFFRACTION' 
+_refine.pdbx_diffrn_id                           1 
+_refine.pdbx_TLS_residual_ADP_flag               ? 
+_refine.pdbx_overall_phase_error                 ? 
+_refine.pdbx_overall_SU_R_free_Cruickshank_DPI   ? 
+_refine.pdbx_overall_SU_R_Blow_DPI               ? 
+_refine.pdbx_overall_SU_R_free_Blow_DPI          ? 
+# 
+_refine_hist.pdbx_refine_id                   'X-RAY DIFFRACTION' 
+_refine_hist.cycle_id                         LAST 
+_refine_hist.pdbx_number_atoms_protein        516 
+_refine_hist.pdbx_number_atoms_nucleic_acid   0 
+_refine_hist.pdbx_number_atoms_ligand         0 
+_refine_hist.number_atoms_solvent             110 
+_refine_hist.number_atoms_total               626 
+_refine_hist.d_res_high                       1.82 
+_refine_hist.d_res_low                        6.0 
+# 
+loop_
+_refine_ls_restr.type 
+_refine_ls_restr.dev_ideal 
+_refine_ls_restr.dev_ideal_target 
+_refine_ls_restr.weight 
+_refine_ls_restr.number 
+_refine_ls_restr.pdbx_refine_id 
+_refine_ls_restr.pdbx_restraint_function 
+x_bond_d    0.013 ? ? ? 'X-RAY DIFFRACTION' ? 
+x_angle_deg 3.0   ? ? ? 'X-RAY DIFFRACTION' ? 
+# 
+_refine_ls_shell.pdbx_total_number_of_bins_used   8 
+_refine_ls_shell.d_res_high                       1.82 
+_refine_ls_shell.d_res_low                        1.90 
+_refine_ls_shell.number_reflns_R_work             281 
+_refine_ls_shell.R_factor_R_work                  0.241 
+_refine_ls_shell.percent_reflns_obs               ? 
+_refine_ls_shell.R_factor_R_free                  0.266 
+_refine_ls_shell.R_factor_R_free_error            ? 
+_refine_ls_shell.percent_reflns_R_free            10 
+_refine_ls_shell.number_reflns_R_free             41 
+_refine_ls_shell.redundancy_reflns_obs            ? 
+_refine_ls_shell.pdbx_refine_id                   'X-RAY DIFFRACTION' 
+_refine_ls_shell.number_reflns_all                ? 
+_refine_ls_shell.R_factor_all                     ? 
+# 
+_struct.entry_id                  1HZS 
+_struct.title                     
+'Crystal structure of a peptide nucleic acid duplex (BT-PNA) containing a bicyclic analogue of thymine' 
+_struct.pdbx_model_details        ? 
+_struct.pdbx_CASP_flag            ? 
+_struct.pdbx_model_type_details   ? 
+# 
+_struct_keywords.entry_id        1HZS 
+_struct_keywords.pdbx_keywords   'PEPTIDE NUCLEIC ACID' 
+_struct_keywords.text            'peptide nucleic acid, double helix, nucleobase analogue, P-form helix, left-handed, right-handed' 
+# 
+loop_
+_struct_asym.id 
+_struct_asym.pdbx_blank_PDB_chainid_flag 
+_struct_asym.pdbx_modified 
+_struct_asym.entity_id 
+_struct_asym.details 
+A N N 1 ? 
+B N N 1 ? 
+C N N 1 ? 
+D N N 1 ? 
+E N N 2 ? 
+F N N 2 ? 
+G N N 2 ? 
+H N N 2 ? 
+# 
+loop_
+_struct_biol.id 
+_struct_biol.details 
+_struct_biol.pdbx_parent_biol_id 
+1 'PNA double helix' ? 
+2 ?                  ? 
+# 
+loop_
+_struct_conn.id 
+_struct_conn.conn_type_id 
+_struct_conn.pdbx_leaving_atom_flag 
+_struct_conn.pdbx_PDB_id 
+_struct_conn.ptnr1_label_asym_id 
+_struct_conn.ptnr1_label_comp_id 
+_struct_conn.ptnr1_label_seq_id 
+_struct_conn.ptnr1_label_atom_id 
+_struct_conn.pdbx_ptnr1_label_alt_id 
+_struct_conn.pdbx_ptnr1_PDB_ins_code 
+_struct_conn.pdbx_ptnr1_standard_comp_id 
+_struct_conn.ptnr1_symmetry 
+_struct_conn.ptnr2_label_asym_id 
+_struct_conn.ptnr2_label_comp_id 
+_struct_conn.ptnr2_label_seq_id 
+_struct_conn.ptnr2_label_atom_id 
+_struct_conn.pdbx_ptnr2_label_alt_id 
+_struct_conn.pdbx_ptnr2_PDB_ins_code 
+_struct_conn.ptnr1_auth_asym_id 
+_struct_conn.ptnr1_auth_comp_id 
+_struct_conn.ptnr1_auth_seq_id 
+_struct_conn.ptnr2_auth_asym_id 
+_struct_conn.ptnr2_auth_comp_id 
+_struct_conn.ptnr2_auth_seq_id 
+_struct_conn.ptnr2_symmetry 
+_struct_conn.pdbx_ptnr3_label_atom_id 
+_struct_conn.pdbx_ptnr3_label_seq_id 
+_struct_conn.pdbx_ptnr3_label_comp_id 
+_struct_conn.pdbx_ptnr3_label_asym_id 
+_struct_conn.pdbx_ptnr3_label_alt_id 
+_struct_conn.pdbx_ptnr3_PDB_ins_code 
+_struct_conn.details 
+_struct_conn.pdbx_dist_value 
+_struct_conn.pdbx_value_order 
+_struct_conn.pdbx_role 
+covale1  covale one  ? A GPN 1 C    ? ? ? 1_555 A OPN 2 "N1'" ? ? A GPN 1  A OPN 2  1_555 ? ? ? ? ? ? ?            1.339 ? ? 
+covale2  covale both ? A OPN 2 "C'" ? ? ? 1_555 A APN 3 N     ? ? A OPN 2  A APN 3  1_555 ? ? ? ? ? ? ?            1.343 ? ? 
+covale3  covale both ? A APN 3 C    ? ? ? 1_555 A TPN 4 N     ? ? A APN 3  A TPN 4  1_555 ? ? ? ? ? ? ?            1.336 ? ? 
+covale4  covale both ? A TPN 4 C    ? ? ? 1_555 A APN 5 N     ? ? A TPN 4  A APN 5  1_555 ? ? ? ? ? ? ?            1.327 ? ? 
+covale5  covale both ? A APN 5 C    ? ? ? 1_555 A CPN 6 N     ? ? A APN 5  A CPN 6  1_555 ? ? ? ? ? ? ?            1.334 ? ? 
+covale6  covale both ? A CPN 6 C    ? ? ? 1_555 A LYS 7 N     ? ? A CPN 6  A LYS 7  1_555 ? ? ? ? ? ? ?            1.340 ? ? 
+covale7  covale both ? A LYS 7 C    ? ? ? 1_555 A NH2 8 N     ? ? A LYS 7  A NH2 8  1_555 ? ? ? ? ? ? ?            1.335 ? ? 
+covale8  covale one  ? B GPN 1 C    ? ? ? 1_555 B OPN 2 "N1'" ? ? B GPN 9  B OPN 10 1_555 ? ? ? ? ? ? ?            1.340 ? ? 
+covale9  covale both ? B OPN 2 "C'" ? ? ? 1_555 B APN 3 N     ? ? B OPN 10 B APN 11 1_555 ? ? ? ? ? ? ?            1.340 ? ? 
+covale10 covale both ? B APN 3 C    ? ? ? 1_555 B TPN 4 N     ? ? B APN 11 B TPN 12 1_555 ? ? ? ? ? ? ?            1.344 ? ? 
+covale11 covale both ? B TPN 4 C    ? ? ? 1_555 B APN 5 N     ? ? B TPN 12 B APN 13 1_555 ? ? ? ? ? ? ?            1.338 ? ? 
+covale12 covale both ? B APN 5 C    ? ? ? 1_555 B CPN 6 N     ? ? B APN 13 B CPN 14 1_555 ? ? ? ? ? ? ?            1.334 ? ? 
+covale13 covale both ? B CPN 6 C    ? ? ? 1_555 B LYS 7 N     ? ? B CPN 14 B LYS 15 1_555 ? ? ? ? ? ? ?            1.324 ? ? 
+covale14 covale both ? B LYS 7 C    ? ? ? 1_555 B NH2 8 N     ? ? B LYS 15 B NH2 16 1_555 ? ? ? ? ? ? ?            1.337 ? ? 
+covale15 covale one  ? C GPN 1 C    ? ? ? 1_555 C OPN 2 "N1'" ? ? C GPN 17 C OPN 18 1_555 ? ? ? ? ? ? ?            1.348 ? ? 
+covale16 covale both ? C OPN 2 "C'" ? ? ? 1_555 C APN 3 N     ? ? C OPN 18 C APN 19 1_555 ? ? ? ? ? ? ?            1.333 ? ? 
+covale17 covale both ? C APN 3 C    ? ? ? 1_555 C TPN 4 N     ? ? C APN 19 C TPN 20 1_555 ? ? ? ? ? ? ?            1.334 ? ? 
+covale18 covale both ? C TPN 4 C    ? ? ? 1_555 C APN 5 N     ? ? C TPN 20 C APN 21 1_555 ? ? ? ? ? ? ?            1.338 ? ? 
+covale19 covale both ? C APN 5 C    ? ? ? 1_555 C CPN 6 N     ? ? C APN 21 C CPN 22 1_555 ? ? ? ? ? ? ?            1.325 ? ? 
+covale20 covale both ? C CPN 6 C    ? ? ? 1_555 C LYS 7 N     ? ? C CPN 22 C LYS 23 1_555 ? ? ? ? ? ? ?            1.324 ? ? 
+covale21 covale both ? C LYS 7 C    ? ? ? 1_555 C NH2 8 N     ? ? C LYS 23 C NH2 24 1_555 ? ? ? ? ? ? ?            1.323 ? ? 
+covale22 covale one  ? D GPN 1 C    ? ? ? 1_555 D OPN 2 "N1'" ? ? D GPN 25 D OPN 26 1_555 ? ? ? ? ? ? ?            1.336 ? ? 
+covale23 covale both ? D OPN 2 "C'" ? ? ? 1_555 D APN 3 N     ? ? D OPN 26 D APN 27 1_555 ? ? ? ? ? ? ?            1.336 ? ? 
+covale24 covale both ? D APN 3 C    ? ? ? 1_555 D TPN 4 N     ? ? D APN 27 D TPN 28 1_555 ? ? ? ? ? ? ?            1.336 ? ? 
+covale25 covale both ? D TPN 4 C    ? ? ? 1_555 D APN 5 N     ? ? D TPN 28 D APN 29 1_555 ? ? ? ? ? ? ?            1.323 ? ? 
+covale26 covale both ? D APN 5 C    ? ? ? 1_555 D CPN 6 N     ? ? D APN 29 D CPN 30 1_555 ? ? ? ? ? ? ?            1.358 ? ? 
+covale27 covale both ? D CPN 6 C    ? ? ? 1_555 D LYS 7 N     ? ? D CPN 30 D LYS 31 1_555 ? ? ? ? ? ? ?            1.350 ? ? 
+covale28 covale both ? D LYS 7 C    ? ? ? 1_555 D NH2 8 N     ? ? D LYS 31 D NH2 32 1_555 ? ? ? ? ? ? ?            1.328 ? ? 
+hydrog1  hydrog ?    ? A GPN 1 N1   ? ? ? 1_555 B CPN 6 N3    ? ? A GPN 1  B CPN 14 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog2  hydrog ?    ? A GPN 1 N2   ? ? ? 1_555 B CPN 6 O2    ? ? A GPN 1  B CPN 14 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog3  hydrog ?    ? A GPN 1 O6   ? ? ? 1_555 B CPN 6 N4    ? ? A GPN 1  B CPN 14 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog4  hydrog ?    ? A APN 3 N1   ? ? ? 1_555 B TPN 4 N3    ? ? A APN 3  B TPN 12 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog5  hydrog ?    ? A APN 3 N6   ? ? ? 1_555 B TPN 4 O4    ? ? A APN 3  B TPN 12 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog6  hydrog ?    ? A TPN 4 N3   ? ? ? 1_555 B APN 3 N1    ? ? A TPN 4  B APN 11 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog7  hydrog ?    ? A TPN 4 O4   ? ? ? 1_555 B APN 3 N6    ? ? A TPN 4  B APN 11 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog8  hydrog ?    ? A CPN 6 N3   ? ? ? 1_555 B GPN 1 N1    ? ? A CPN 6  B GPN 9  1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog9  hydrog ?    ? A CPN 6 N4   ? ? ? 1_555 B GPN 1 O6    ? ? A CPN 6  B GPN 9  1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog10 hydrog ?    ? A CPN 6 O2   ? ? ? 1_555 B GPN 1 N2    ? ? A CPN 6  B GPN 9  1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog11 hydrog ?    ? C GPN 1 N1   ? ? ? 1_555 D CPN 6 N3    ? ? C GPN 17 D CPN 30 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog12 hydrog ?    ? C GPN 1 N2   ? ? ? 1_555 D CPN 6 O2    ? ? C GPN 17 D CPN 30 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog13 hydrog ?    ? C GPN 1 O6   ? ? ? 1_555 D CPN 6 N4    ? ? C GPN 17 D CPN 30 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog14 hydrog ?    ? C APN 3 N1   ? ? ? 1_555 D TPN 4 N3    ? ? C APN 19 D TPN 28 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog15 hydrog ?    ? C APN 3 N6   ? ? ? 1_555 D TPN 4 O4    ? ? C APN 19 D TPN 28 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog16 hydrog ?    ? C TPN 4 N3   ? ? ? 1_555 D APN 3 N1    ? ? C TPN 20 D APN 27 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog17 hydrog ?    ? C TPN 4 O4   ? ? ? 1_555 D APN 3 N6    ? ? C TPN 20 D APN 27 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog18 hydrog ?    ? C CPN 6 N3   ? ? ? 1_555 D GPN 1 N1    ? ? C CPN 22 D GPN 25 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog19 hydrog ?    ? C CPN 6 N4   ? ? ? 1_555 D GPN 1 O6    ? ? C CPN 22 D GPN 25 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+hydrog20 hydrog ?    ? C CPN 6 O2   ? ? ? 1_555 D GPN 1 N2    ? ? C CPN 22 D GPN 25 1_555 ? ? ? ? ? ? WATSON-CRICK ?     ? ? 
+# 
+loop_
+_struct_conn_type.id 
+_struct_conn_type.criteria 
+_struct_conn_type.reference 
+covale ? ? 
+hydrog ? ? 
+# 
+loop_
+_struct_site.id 
+_struct_site.pdbx_evidence_code 
+_struct_site.pdbx_auth_asym_id 
+_struct_site.pdbx_auth_comp_id 
+_struct_site.pdbx_auth_seq_id 
+_struct_site.pdbx_auth_ins_code 
+_struct_site.pdbx_num_residues 
+_struct_site.details 
+AC1 Software A NH2 8  ? 1 'BINDING SITE FOR RESIDUE NH2 A 8'  
+AC2 Software B NH2 16 ? 1 'BINDING SITE FOR RESIDUE NH2 B 16' 
+AC3 Software C NH2 24 ? 1 'BINDING SITE FOR RESIDUE NH2 C 24' 
+AC4 Software D NH2 32 ? 2 'BINDING SITE FOR RESIDUE NH2 D 32' 
+# 
+loop_
+_struct_site_gen.id 
+_struct_site_gen.site_id 
+_struct_site_gen.pdbx_num_res 
+_struct_site_gen.label_comp_id 
+_struct_site_gen.label_asym_id 
+_struct_site_gen.label_seq_id 
+_struct_site_gen.pdbx_auth_ins_code 
+_struct_site_gen.auth_comp_id 
+_struct_site_gen.auth_asym_id 
+_struct_site_gen.auth_seq_id 
+_struct_site_gen.label_atom_id 
+_struct_site_gen.label_alt_id 
+_struct_site_gen.symmetry 
+_struct_site_gen.details 
+1 AC1 1 LYS A 7 ? LYS A 7  . ? 1_555 ? 
+2 AC2 1 LYS B 7 ? LYS B 15 . ? 1_555 ? 
+3 AC3 1 LYS C 7 ? LYS C 23 . ? 1_555 ? 
+4 AC4 2 CPN D 6 ? CPN D 30 . ? 1_555 ? 
+5 AC4 2 LYS D 7 ? LYS D 31 . ? 1_555 ? 
+# 
+_database_PDB_matrix.entry_id          1HZS 
+_database_PDB_matrix.origx[1][1]       1.000000 
+_database_PDB_matrix.origx[1][2]       0.000000 
+_database_PDB_matrix.origx[1][3]       0.000000 
+_database_PDB_matrix.origx[2][1]       0.000000 
+_database_PDB_matrix.origx[2][2]       1.000000 
+_database_PDB_matrix.origx[2][3]       0.000000 
+_database_PDB_matrix.origx[3][1]       0.000000 
+_database_PDB_matrix.origx[3][2]       0.000000 
+_database_PDB_matrix.origx[3][3]       1.000000 
+_database_PDB_matrix.origx_vector[1]   0.00000 
+_database_PDB_matrix.origx_vector[2]   0.00000 
+_database_PDB_matrix.origx_vector[3]   0.00000 
+# 
+_atom_sites.entry_id                    1HZS 
+_atom_sites.fract_transf_matrix[1][1]   0.032960 
+_atom_sites.fract_transf_matrix[1][2]   0.000000 
+_atom_sites.fract_transf_matrix[1][3]   0.000000 
+_atom_sites.fract_transf_matrix[2][1]   0.000000 
+_atom_sites.fract_transf_matrix[2][2]   0.022222 
+_atom_sites.fract_transf_matrix[2][3]   0.000000 
+_atom_sites.fract_transf_matrix[3][1]   0.000000 
+_atom_sites.fract_transf_matrix[3][2]   0.000000 
+_atom_sites.fract_transf_matrix[3][3]   0.020292 
+_atom_sites.fract_transf_vector[1]      0.00000 
+_atom_sites.fract_transf_vector[2]      0.00000 
+_atom_sites.fract_transf_vector[3]      0.00000 
+# 
+loop_
+_atom_type.symbol 
+C 
+N 
+O 
+# 
+loop_
+_atom_site.group_PDB 
+_atom_site.id 
+_atom_site.type_symbol 
+_atom_site.label_atom_id 
+_atom_site.label_alt_id 
+_atom_site.label_comp_id 
+_atom_site.label_asym_id 
+_atom_site.label_entity_id 
+_atom_site.label_seq_id 
+_atom_site.pdbx_PDB_ins_code 
+_atom_site.Cartn_x 
+_atom_site.Cartn_y 
+_atom_site.Cartn_z 
+_atom_site.occupancy 
+_atom_site.B_iso_or_equiv 
+_atom_site.pdbx_formal_charge 
+_atom_site.auth_seq_id 
+_atom_site.auth_comp_id 
+_atom_site.auth_asym_id 
+_atom_site.auth_atom_id 
+_atom_site.pdbx_PDB_model_num 
+HETATM 1   C "C8'" . GPN A 1 1 ? -1.999  13.361 -4.065 1.00 19.33 ? 1   GPN A "C8'" 1 
+HETATM 2   C "C7'" . GPN A 1 1 ? -3.198  13.099 -3.184 1.00 22.01 ? 1   GPN A "C7'" 1 
+HETATM 3   O "O7'" . GPN A 1 1 ? -3.106  13.214 -1.945 1.00 22.73 ? 1   GPN A "O7'" 1 
+HETATM 4   C "C5'" . GPN A 1 1 ? -5.568  12.509 -2.924 1.00 24.09 ? 1   GPN A "C5'" 1 
+HETATM 5   C C     . GPN A 1 1 ? -6.020  11.060 -2.798 1.00 23.57 ? 1   GPN A C     1 
+HETATM 6   O O     . GPN A 1 1 ? -7.158  10.847 -2.383 1.00 26.62 ? 1   GPN A O     1 
+HETATM 7   N "N4'" . GPN A 1 1 ? -4.353  12.731 -3.758 1.00 25.07 ? 1   GPN A "N4'" 1 
+HETATM 8   C "C3'" . GPN A 1 1 ? -4.465  12.527 -5.187 1.00 28.09 ? 1   GPN A "C3'" 1 
+HETATM 9   C "C2'" . GPN A 1 1 ? -5.573  13.360 -5.855 1.00 29.93 ? 1   GPN A "C2'" 1 
+HETATM 10  N N     . GPN A 1 1 ? -5.479  14.762 -5.498 1.00 29.03 ? 1   GPN A N     1 
+HETATM 11  N N9    . GPN A 1 1 ? -0.818  13.566 -3.216 1.00 15.91 ? 1   GPN A N9    1 
+HETATM 12  C C8    . GPN A 1 1 ? -0.256  14.729 -2.756 1.00 14.91 ? 1   GPN A C8    1 
+HETATM 13  N N7    . GPN A 1 1 ? 0.786   14.540 -2.011 1.00 15.94 ? 1   GPN A N7    1 
+HETATM 14  C C5    . GPN A 1 1 ? 0.930   13.153 -1.965 1.00 13.46 ? 1   GPN A C5    1 
+HETATM 15  C C6    . GPN A 1 1 ? 1.904   12.356 -1.300 1.00 10.45 ? 1   GPN A C6    1 
+HETATM 16  O O6    . GPN A 1 1 ? 2.840   12.748 -0.610 1.00 10.57 ? 1   GPN A O6    1 
+HETATM 17  N N1    . GPN A 1 1 ? 1.699   10.999 -1.517 1.00 8.26  ? 1   GPN A N1    1 
+HETATM 18  C C2    . GPN A 1 1 ? 0.676   10.472 -2.274 1.00 7.88  ? 1   GPN A C2    1 
+HETATM 19  N N2    . GPN A 1 1 ? 0.600   9.138  -2.370 1.00 9.25  ? 1   GPN A N2    1 
+HETATM 20  N N3    . GPN A 1 1 ? -0.237  11.216 -2.903 1.00 10.96 ? 1   GPN A N3    1 
+HETATM 21  C C4    . GPN A 1 1 ? -0.045  12.547 -2.705 1.00 12.51 ? 1   GPN A C4    1 
+HETATM 22  N "N1'" . OPN A 1 2 ? -5.194  10.054 -3.114 1.00 24.12 ? 2   OPN A "N1'" 1 
+HETATM 23  C "C2'" . OPN A 1 2 ? -5.666  8.672  -3.026 1.00 22.63 ? 2   OPN A "C2'" 1 
+HETATM 24  C "C3'" . OPN A 1 2 ? -4.940  7.819  -1.978 1.00 20.69 ? 2   OPN A "C3'" 1 
+HETATM 25  N "N4'" . OPN A 1 2 ? -5.055  8.444  -0.652 1.00 17.72 ? 2   OPN A "N4'" 1 
+HETATM 26  C "C5'" . OPN A 1 2 ? -6.328  8.227  0.014  1.00 16.70 ? 2   OPN A "C5'" 1 
+HETATM 27  C "C'"  . OPN A 1 2 ? -6.395  6.928  0.812  1.00 13.67 ? 2   OPN A "C'"  1 
+HETATM 28  O "O1'" . OPN A 1 2 ? -7.377  6.751  1.525  1.00 12.23 ? 2   OPN A "O1'" 1 
+HETATM 29  C "C7'" . OPN A 1 2 ? -4.054  9.083  -0.054 1.00 18.28 ? 2   OPN A "C7'" 1 
+HETATM 30  O "O7'" . OPN A 1 2 ? -4.191  9.551  1.075  1.00 18.69 ? 2   OPN A "O7'" 1 
+HETATM 31  C "C8'" . OPN A 1 2 ? -2.727  9.168  -0.788 1.00 16.23 ? 2   OPN A "C8'" 1 
+HETATM 32  C C1    . OPN A 1 2 ? -1.651  9.750  0.085  1.00 15.48 ? 2   OPN A C1    1 
+HETATM 33  C C6    . OPN A 1 2 ? -1.604  11.077 0.196  1.00 14.63 ? 2   OPN A C6    1 
+HETATM 34  C C2    . OPN A 1 2 ? -0.702  8.892  0.784  1.00 15.42 ? 2   OPN A C2    1 
+HETATM 35  O O2    . OPN A 1 2 ? -0.675  7.656  0.745  1.00 15.68 ? 2   OPN A O2    1 
+HETATM 36  N N3    . OPN A 1 2 ? 0.254   9.527  1.551  1.00 12.53 ? 2   OPN A N3    1 
+HETATM 37  C C4    . OPN A 1 2 ? 0.346   10.881 1.699  1.00 13.53 ? 2   OPN A C4    1 
+HETATM 38  C C5    . OPN A 1 2 ? -0.569  11.680 1.031  1.00 13.57 ? 2   OPN A C5    1 
+HETATM 39  C C7    . OPN A 1 2 ? -0.464  13.050 1.184  1.00 14.39 ? 2   OPN A C7    1 
+HETATM 40  C C8    . OPN A 1 2 ? 0.489   13.688 1.952  1.00 15.25 ? 2   OPN A C8    1 
+HETATM 41  C C9    . OPN A 1 2 ? 1.391   12.825 2.605  1.00 15.60 ? 2   OPN A C9    1 
+HETATM 42  N N10   . OPN A 1 2 ? 1.299   11.475 2.458  1.00 12.45 ? 2   OPN A N10   1 
+HETATM 43  C "C8'" . APN A 1 3 ? -2.928  6.847  3.073  1.00 5.81  ? 3   APN A "C8'" 1 
+HETATM 44  C "C7'" . APN A 1 3 ? -3.889  6.140  4.025  1.00 8.84  ? 3   APN A "C7'" 1 
+HETATM 45  O "O7'" . APN A 1 3 ? -4.091  6.559  5.168  1.00 10.84 ? 3   APN A "O7'" 1 
+HETATM 46  C "C5'" . APN A 1 3 ? -5.581  4.387  4.421  1.00 9.50  ? 3   APN A "C5'" 1 
+HETATM 47  C C     . APN A 1 3 ? -5.154  3.151  5.217  1.00 8.73  ? 3   APN A C     1 
+HETATM 48  O O     . APN A 1 3 ? -5.989  2.571  5.911  1.00 9.87  ? 3   APN A O     1 
+HETATM 49  N "N4'" . APN A 1 3 ? -4.535  5.048  3.616  1.00 9.40  ? 3   APN A "N4'" 1 
+HETATM 50  C "C3'" . APN A 1 3 ? -4.283  4.412  2.324  1.00 11.87 ? 3   APN A "C3'" 1 
+HETATM 51  C "C2'" . APN A 1 3 ? -5.476  4.726  1.397  1.00 12.77 ? 3   APN A "C2'" 1 
+HETATM 52  N N     . APN A 1 3 ? -5.390  6.038  0.761  1.00 13.14 ? 3   APN A N     1 
+HETATM 53  N N9    . APN A 1 3 ? -2.164  7.908  3.743  1.00 9.36  ? 3   APN A N9    1 
+HETATM 54  C C8    . APN A 1 3 ? -2.348  9.277  3.735  1.00 7.32  ? 3   APN A C8    1 
+HETATM 55  N N7    . APN A 1 3 ? -1.457  9.911  4.450  1.00 9.45  ? 3   APN A N7    1 
+HETATM 56  C C5    . APN A 1 3 ? -0.639  8.900  4.958  1.00 8.05  ? 3   APN A C5    1 
+HETATM 57  C C6    . APN A 1 3 ? 0.478   8.924  5.798  1.00 8.16  ? 3   APN A C6    1 
+HETATM 58  N N6    . APN A 1 3 ? 0.982   10.068 6.280  1.00 6.71  ? 3   APN A N6    1 
+HETATM 59  N N1    . APN A 1 3 ? 1.032   7.716  6.099  1.00 7.82  ? 3   APN A N1    1 
+HETATM 60  C C2    . APN A 1 3 ? 0.509   6.584  5.613  1.00 5.85  ? 3   APN A C2    1 
+HETATM 61  N N3    . APN A 1 3 ? -0.535  6.446  4.818  1.00 4.92  ? 3   APN A N3    1 
+HETATM 62  C C4    . APN A 1 3 ? -1.068  7.667  4.535  1.00 7.56  ? 3   APN A C4    1 
+HETATM 63  C "C8'" . TPN A 1 4 ? -1.669  4.572  7.660  1.00 5.12  ? 4   TPN A "C8'" 1 
+HETATM 64  C "C7'" . TPN A 1 4 ? -2.673  3.800  8.458  1.00 7.50  ? 4   TPN A "C7'" 1 
+HETATM 65  O "O7'" . TPN A 1 4 ? -3.193  4.342  9.437  1.00 10.13 ? 4   TPN A "O7'" 1 
+HETATM 66  C "C5'" . TPN A 1 4 ? -3.891  1.739  8.903  1.00 11.28 ? 4   TPN A "C5'" 1 
+HETATM 67  C C     . TPN A 1 4 ? -3.115  1.207  10.103 1.00 14.15 ? 4   TPN A C     1 
+HETATM 68  O O     . TPN A 1 4 ? -1.898  1.017  10.014 1.00 16.41 ? 4   TPN A O     1 
+HETATM 69  N "N4'" . TPN A 1 4 ? -2.976  2.538  8.092  1.00 10.36 ? 4   TPN A "N4'" 1 
+HETATM 70  C "C3'" . TPN A 1 4 ? -2.351  1.828  6.956  1.00 6.63  ? 4   TPN A "C3'" 1 
+HETATM 71  C "C2'" . TPN A 1 4 ? -3.405  1.563  5.864  1.00 6.75  ? 4   TPN A "C2'" 1 
+HETATM 72  N N     . TPN A 1 4 ? -3.878  2.756  5.176  1.00 6.90  ? 4   TPN A N     1 
+HETATM 73  N N1    . TPN A 1 4 ? -1.423  5.947  8.156  1.00 4.35  ? 4   TPN A N1    1 
+HETATM 74  C C6    . TPN A 1 4 ? -2.096  7.047  7.726  1.00 2.00  ? 4   TPN A C6    1 
+HETATM 75  C C2    . TPN A 1 4 ? -0.407  6.079  9.100  1.00 3.00  ? 4   TPN A C2    1 
+HETATM 76  O O2    . TPN A 1 4 ? 0.237   5.140  9.549  1.00 4.18  ? 4   TPN A O2    1 
+HETATM 77  N N3    . TPN A 1 4 ? -0.109  7.342  9.551  1.00 4.65  ? 4   TPN A N3    1 
+HETATM 78  C C4    . TPN A 1 4 ? -0.760  8.485  9.154  1.00 4.94  ? 4   TPN A C4    1 
+HETATM 79  O O4    . TPN A 1 4 ? -0.424  9.565  9.609  1.00 7.20  ? 4   TPN A O4    1 
+HETATM 80  C C5    . TPN A 1 4 ? -1.817  8.280  8.182  1.00 4.00  ? 4   TPN A C5    1 
+HETATM 81  C C5M   . TPN A 1 4 ? -2.644  9.482  7.641  1.00 2.00  ? 4   TPN A C5M   1 
+HETATM 82  C "C8'" . APN A 1 5 ? -1.676  4.054  12.336 1.00 8.29  ? 5   APN A "C8'" 1 
+HETATM 83  C "C7'" . APN A 1 5 ? -2.335  3.541  13.606 1.00 12.67 ? 5   APN A "C7'" 1 
+HETATM 84  O "O7'" . APN A 1 5 ? -2.846  4.329  14.406 1.00 13.13 ? 5   APN A "O7'" 1 
+HETATM 85  C "C5'" . APN A 1 5 ? -3.083  1.654  14.972 1.00 18.91 ? 5   APN A "C5'" 1 
+HETATM 86  C C     . APN A 1 5 ? -2.385  1.694  16.319 1.00 19.61 ? 5   APN A C     1 
+HETATM 87  O O     . APN A 1 5 ? -3.125  1.584  17.303 1.00 23.59 ? 5   APN A O     1 
+HETATM 88  N "N4'" . APN A 1 5 ? -2.376  2.227  13.845 1.00 16.35 ? 5   APN A "N4'" 1 
+HETATM 89  C "C3'" . APN A 1 5 ? -1.810  1.223  12.959 1.00 19.06 ? 5   APN A "C3'" 1 
+HETATM 90  C "C2'" . APN A 1 5 ? -2.999  0.406  12.369 1.00 19.24 ? 5   APN A "C2'" 1 
+HETATM 91  N N     . APN A 1 5 ? -3.744  0.994  11.252 1.00 16.62 ? 5   APN A N     1 
+HETATM 92  N N9    . APN A 1 5 ? -1.629  5.531  12.383 1.00 6.33  ? 5   APN A N9    1 
+HETATM 93  C C8    . APN A 1 5 ? -2.443  6.431  11.780 1.00 4.86  ? 5   APN A C8    1 
+HETATM 94  N N7    . APN A 1 5 ? -2.117  7.656  12.043 1.00 4.69  ? 5   APN A N7    1 
+HETATM 95  C C5    . APN A 1 5 ? -1.020  7.559  12.870 1.00 4.45  ? 5   APN A C5    1 
+HETATM 96  C C6    . APN A 1 5 ? -0.223  8.519  13.500 1.00 3.84  ? 5   APN A C6    1 
+HETATM 97  N N6    . APN A 1 5 ? -0.419  9.830  13.351 1.00 2.44  ? 5   APN A N6    1 
+HETATM 98  N N1    . APN A 1 5 ? 0.779   8.072  14.273 1.00 3.97  ? 5   APN A N1    1 
+HETATM 99  C C2    . APN A 1 5 ? 0.981   6.760  14.413 1.00 5.37  ? 5   APN A C2    1 
+HETATM 100 N N3    . APN A 1 5 ? 0.290   5.762  13.876 1.00 5.83  ? 5   APN A N3    1 
+HETATM 101 C C4    . APN A 1 5 ? -0.712  6.255  13.098 1.00 4.96  ? 5   APN A C4    1 
+HETATM 102 C "C8'" . CPN A 1 6 ? -0.856  5.469  17.126 1.00 14.60 ? 6   CPN A "C8'" 1 
+HETATM 103 C "C7'" . CPN A 1 6 ? -1.629  5.038  18.376 1.00 17.80 ? 6   CPN A "C7'" 1 
+HETATM 104 O "O7'" . CPN A 1 6 ? -2.535  5.729  18.855 1.00 17.04 ? 6   CPN A "O7'" 1 
+HETATM 105 C "C5'" . CPN A 1 6 ? -1.954  3.324  20.099 1.00 24.28 ? 6   CPN A "C5'" 1 
+HETATM 106 C C     . CPN A 1 6 ? -1.264  3.711  21.406 1.00 29.82 ? 6   CPN A C     1 
+HETATM 107 O O     . CPN A 1 6 ? -0.600  4.745  21.528 1.00 28.13 ? 6   CPN A O     1 
+HETATM 108 N "N4'" . CPN A 1 6 ? -1.279  3.874  18.929 1.00 20.29 ? 6   CPN A "N4'" 1 
+HETATM 109 C "C3'" . CPN A 1 6 ? -0.118  3.100  18.470 1.00 19.75 ? 6   CPN A "C3'" 1 
+HETATM 110 C "C2'" . CPN A 1 6 ? -0.503  1.772  17.812 1.00 19.58 ? 6   CPN A "C2'" 1 
+HETATM 111 N N     . CPN A 1 6 ? -1.067  1.837  16.467 1.00 17.80 ? 6   CPN A N     1 
+HETATM 112 N N1    . CPN A 1 6 ? -1.160  6.882  16.919 1.00 12.07 ? 6   CPN A N1    1 
+HETATM 113 C C2    . CPN A 1 6 ? -0.351  7.776  17.621 1.00 12.32 ? 6   CPN A C2    1 
+HETATM 114 N N3    . CPN A 1 6 ? -0.583  9.100  17.491 1.00 12.18 ? 6   CPN A N3    1 
+HETATM 115 C C4    . CPN A 1 6 ? -1.574  9.538  16.706 1.00 13.13 ? 6   CPN A C4    1 
+HETATM 116 C C5    . CPN A 1 6 ? -2.415  8.641  15.978 1.00 13.21 ? 6   CPN A C5    1 
+HETATM 117 C C6    . CPN A 1 6 ? -2.163  7.327  16.119 1.00 12.04 ? 6   CPN A C6    1 
+HETATM 118 O O2    . CPN A 1 6 ? 0.553   7.371  18.349 1.00 14.32 ? 6   CPN A O2    1 
+HETATM 119 N N4    . CPN A 1 6 ? -1.783  10.838 16.572 1.00 15.00 ? 6   CPN A N4    1 
+ATOM   120 N N     . LYS A 1 7 ? -1.444  2.819  22.389 1.00 34.99 ? 7   LYS A N     1 
+ATOM   121 C CA    . LYS A 1 7 ? -0.916  2.882  23.762 1.00 40.20 ? 7   LYS A CA    1 
+ATOM   122 C C     . LYS A 1 7 ? 0.613   2.820  23.799 1.00 43.16 ? 7   LYS A C     1 
+ATOM   123 O O     . LYS A 1 7 ? 1.254   3.042  22.779 1.00 46.93 ? 7   LYS A O     1 
+ATOM   124 C CB    . LYS A 1 7 ? -1.542  1.705  24.526 1.00 40.48 ? 7   LYS A CB    1 
+ATOM   125 C CG    . LYS A 1 7 ? -1.523  1.561  26.053 1.00 43.33 ? 7   LYS A CG    1 
+ATOM   126 C CD    . LYS A 1 7 ? -2.815  0.952  26.655 1.00 48.10 ? 7   LYS A CD    1 
+ATOM   127 C CE    . LYS A 1 7 ? -2.977  -0.581 26.554 1.00 51.32 ? 7   LYS A CE    1 
+ATOM   128 N NZ    . LYS A 1 7 ? -4.291  -0.980 26.053 1.00 54.85 ? 7   LYS A NZ    1 
+HETATM 129 N N     . NH2 A 1 8 ? 1.295   2.489  24.898 1.00 45.04 ? 8   NH2 A N     1 
+HETATM 130 C "C8'" . GPN B 1 1 ? 4.887   13.508 21.339 1.00 8.68  ? 9   GPN B "C8'" 1 
+HETATM 131 C "C7'" . GPN B 1 1 ? 6.179   13.245 20.535 1.00 13.23 ? 9   GPN B "C7'" 1 
+HETATM 132 O "O7'" . GPN B 1 1 ? 6.119   13.135 19.300 1.00 14.92 ? 9   GPN B "O7'" 1 
+HETATM 133 C "C5'" . GPN B 1 1 ? 8.592   12.889 20.402 1.00 12.02 ? 9   GPN B "C5'" 1 
+HETATM 134 C C     . GPN B 1 1 ? 8.898   11.433 20.083 1.00 10.65 ? 9   GPN B C     1 
+HETATM 135 O O     . GPN B 1 1 ? 9.789   11.177 19.265 1.00 11.56 ? 9   GPN B O     1 
+HETATM 136 N "N4'" . GPN B 1 1 ? 7.372   13.147 21.156 1.00 13.43 ? 9   GPN B "N4'" 1 
+HETATM 137 C "C3'" . GPN B 1 1 ? 7.579   13.349 22.604 1.00 15.31 ? 9   GPN B "C3'" 1 
+HETATM 138 C "C2'" . GPN B 1 1 ? 8.464   14.612 22.840 1.00 15.58 ? 9   GPN B "C2'" 1 
+HETATM 139 N N     . GPN B 1 1 ? 8.144   15.724 21.943 1.00 20.12 ? 9   GPN B N     1 
+HETATM 140 N N9    . GPN B 1 1 ? 3.712   13.615 20.469 1.00 6.93  ? 9   GPN B N9    1 
+HETATM 141 C C8    . GPN B 1 1 ? 3.139   14.750 19.961 1.00 6.39  ? 9   GPN B C8    1 
+HETATM 142 N N7    . GPN B 1 1 ? 2.109   14.519 19.203 1.00 6.40  ? 9   GPN B N7    1 
+HETATM 143 C C5    . GPN B 1 1 ? 1.974   13.123 19.204 1.00 6.29  ? 9   GPN B C5    1 
+HETATM 144 C C6    . GPN B 1 1 ? 1.009   12.293 18.549 1.00 6.28  ? 9   GPN B C6    1 
+HETATM 145 O O6    . GPN B 1 1 ? 0.081   12.643 17.815 1.00 6.74  ? 9   GPN B O6    1 
+HETATM 146 N N1    . GPN B 1 1 ? 1.241   10.947 18.804 1.00 4.84  ? 9   GPN B N1    1 
+HETATM 147 C C2    . GPN B 1 1 ? 2.259   10.455 19.597 1.00 2.56  ? 9   GPN B C2    1 
+HETATM 148 N N2    . GPN B 1 1 ? 2.308   9.125  19.725 1.00 6.78  ? 9   GPN B N2    1 
+HETATM 149 N N3    . GPN B 1 1 ? 3.153   11.230 20.216 1.00 5.65  ? 9   GPN B N3    1 
+HETATM 150 C C4    . GPN B 1 1 ? 2.951   12.552 19.973 1.00 5.26  ? 9   GPN B C4    1 
+HETATM 151 N "N1'" . OPN B 1 2 ? 8.178   10.488 20.703 1.00 8.27  ? 10  OPN B "N1'" 1 
+HETATM 152 C "C2'" . OPN B 1 2 ? 8.463   9.065  20.559 1.00 9.60  ? 10  OPN B "C2'" 1 
+HETATM 153 C "C3'" . OPN B 1 2 ? 7.564   8.267  19.592 1.00 8.36  ? 10  OPN B "C3'" 1 
+HETATM 154 N "N4'" . OPN B 1 2 ? 7.787   8.695  18.195 1.00 7.68  ? 10  OPN B "N4'" 1 
+HETATM 155 C "C5'" . OPN B 1 2 ? 9.107   8.411  17.665 1.00 9.18  ? 10  OPN B "C5'" 1 
+HETATM 156 C "C'"  . OPN B 1 2 ? 9.156   7.283  16.634 1.00 11.17 ? 10  OPN B "C'"  1 
+HETATM 157 O "O1'" . OPN B 1 2 ? 9.787   7.478  15.596 1.00 12.47 ? 10  OPN B "O1'" 1 
+HETATM 158 C "C7'" . OPN B 1 2 ? 6.861   9.292  17.430 1.00 7.49  ? 10  OPN B "C7'" 1 
+HETATM 159 O "O7'" . OPN B 1 2 ? 7.075   9.569  16.245 1.00 8.50  ? 10  OPN B "O7'" 1 
+HETATM 160 C "C8'" . OPN B 1 2 ? 5.528   9.581  18.069 1.00 6.30  ? 10  OPN B "C8'" 1 
+HETATM 161 C C1    . OPN B 1 2 ? 4.483   10.131 17.152 1.00 5.52  ? 10  OPN B C1    1 
+HETATM 162 C C6    . OPN B 1 2 ? 4.325   11.456 17.064 1.00 7.45  ? 10  OPN B C6    1 
+HETATM 163 C C2    . OPN B 1 2 ? 3.649   9.217  16.403 1.00 6.07  ? 10  OPN B C2    1 
+HETATM 164 O O2    . OPN B 1 2 ? 3.739   7.994  16.427 1.00 5.50  ? 10  OPN B O2    1 
+HETATM 165 N N3    . OPN B 1 2 ? 2.684   9.766  15.597 1.00 8.20  ? 10  OPN B N3    1 
+HETATM 166 C C4    . OPN B 1 2 ? 2.474   11.098 15.453 1.00 7.64  ? 10  OPN B C4    1 
+HETATM 167 C C5    . OPN B 1 2 ? 3.282   11.974 16.174 1.00 8.91  ? 10  OPN B C5    1 
+HETATM 168 C C7    . OPN B 1 2 ? 3.049   13.321 16.025 1.00 11.41 ? 10  OPN B C7    1 
+HETATM 169 C C8    . OPN B 1 2 ? 2.069   13.863 15.213 1.00 12.77 ? 10  OPN B C8    1 
+HETATM 170 C C9    . OPN B 1 2 ? 1.284   12.927 14.518 1.00 12.62 ? 10  OPN B C9    1 
+HETATM 171 N N10   . OPN B 1 2 ? 1.505   11.589 14.656 1.00 10.16 ? 10  OPN B N10   1 
+HETATM 172 C "C8'" . APN B 1 3 ? 6.082   7.078  14.305 1.00 8.90  ? 11  APN B "C8'" 1 
+HETATM 173 C "C7'" . APN B 1 3 ? 7.052   6.395  13.337 1.00 10.42 ? 11  APN B "C7'" 1 
+HETATM 174 O "O7'" . APN B 1 3 ? 7.155   6.799  12.171 1.00 14.79 ? 11  APN B "O7'" 1 
+HETATM 175 C "C5'" . APN B 1 3 ? 8.796   4.758  12.857 1.00 10.65 ? 11  APN B "C5'" 1 
+HETATM 176 C C     . APN B 1 3 ? 8.348   3.516  12.097 1.00 13.21 ? 11  APN B C     1 
+HETATM 177 O O     . APN B 1 3 ? 9.201   2.846  11.520 1.00 19.25 ? 11  APN B O     1 
+HETATM 178 N "N4'" . APN B 1 3 ? 7.770   5.339  13.723 1.00 10.56 ? 11  APN B "N4'" 1 
+HETATM 179 C "C3'" . APN B 1 3 ? 7.595   4.683  15.021 1.00 10.84 ? 11  APN B "C3'" 1 
+HETATM 180 C "C2'" . APN B 1 3 ? 8.774   4.992  15.930 1.00 7.86  ? 11  APN B "C2'" 1 
+HETATM 181 N N     . APN B 1 3 ? 8.513   6.122  16.816 1.00 12.79 ? 11  APN B N     1 
+HETATM 182 N N9    . APN B 1 3 ? 5.299   8.105  13.588 1.00 8.33  ? 11  APN B N9    1 
+HETATM 183 C C8    . APN B 1 3 ? 5.481   9.467  13.497 1.00 9.11  ? 11  APN B C8    1 
+HETATM 184 N N7    . APN B 1 3 ? 4.600   10.066 12.749 1.00 8.09  ? 11  APN B N7    1 
+HETATM 185 C C5    . APN B 1 3 ? 3.783   9.024  12.316 1.00 7.54  ? 11  APN B C5    1 
+HETATM 186 C C6    . APN B 1 3 ? 2.664   8.981  11.477 1.00 6.80  ? 11  APN B C6    1 
+HETATM 187 N N6    . APN B 1 3 ? 2.149   10.077 10.921 1.00 5.58  ? 11  APN B N6    1 
+HETATM 188 N N1    . APN B 1 3 ? 2.122   7.770  11.255 1.00 4.69  ? 11  APN B N1    1 
+HETATM 189 C C2    . APN B 1 3 ? 2.639   6.694  11.816 1.00 4.53  ? 11  APN B C2    1 
+HETATM 190 N N3    . APN B 1 3 ? 3.680   6.607  12.612 1.00 4.08  ? 11  APN B N3    1 
+HETATM 191 C C4    . APN B 1 3 ? 4.210   7.828  12.821 1.00 6.50  ? 11  APN B C4    1 
+HETATM 192 C "C8'" . TPN B 1 4 ? 5.024   4.900  9.777  1.00 7.45  ? 12  TPN B "C8'" 1 
+HETATM 193 C "C7'" . TPN B 1 4 ? 6.005   4.181  8.892  1.00 9.55  ? 12  TPN B "C7'" 1 
+HETATM 194 O "O7'" . TPN B 1 4 ? 6.523   4.758  7.927  1.00 10.24 ? 12  TPN B "O7'" 1 
+HETATM 195 C "C5'" . TPN B 1 4 ? 7.094   2.089  8.300  1.00 8.05  ? 12  TPN B "C5'" 1 
+HETATM 196 C C     . TPN B 1 4 ? 6.281   1.501  7.137  1.00 7.87  ? 12  TPN B C     1 
+HETATM 197 O O     . TPN B 1 4 ? 5.080   1.272  7.265  1.00 7.79  ? 12  TPN B O     1 
+HETATM 198 N "N4'" . TPN B 1 4 ? 6.237   2.891  9.166  1.00 10.48 ? 12  TPN B "N4'" 1 
+HETATM 199 C "C3'" . TPN B 1 4 ? 5.580   2.156  10.274 1.00 11.49 ? 12  TPN B "C3'" 1 
+HETATM 200 C "C2'" . TPN B 1 4 ? 6.595   1.946  11.402 1.00 13.60 ? 12  TPN B "C2'" 1 
+HETATM 201 N N     . TPN B 1 4 ? 7.049   3.175  12.060 1.00 12.25 ? 12  TPN B N     1 
+HETATM 202 N N1    . TPN B 1 4 ? 4.684   6.219  9.200  1.00 7.84  ? 12  TPN B N1    1 
+HETATM 203 C C6    . TPN B 1 4 ? 5.355   7.339  9.531  1.00 3.38  ? 12  TPN B C6    1 
+HETATM 204 C C2    . TPN B 1 4 ? 3.604   6.273  8.296  1.00 7.22  ? 12  TPN B C2    1 
+HETATM 205 O O2    . TPN B 1 4 ? 2.943   5.295  7.929  1.00 6.82  ? 12  TPN B O2    1 
+HETATM 206 N N3    . TPN B 1 4 ? 3.300   7.530  7.797  1.00 7.91  ? 12  TPN B N3    1 
+HETATM 207 C C4    . TPN B 1 4 ? 3.956   8.708  8.100  1.00 7.03  ? 12  TPN B C4    1 
+HETATM 208 O O4    . TPN B 1 4 ? 3.580   9.764  7.602  1.00 9.11  ? 12  TPN B O4    1 
+HETATM 209 C C5    . TPN B 1 4 ? 5.044   8.546  9.026  1.00 5.70  ? 12  TPN B C5    1 
+HETATM 210 C C5M   . TPN B 1 4 ? 5.879   9.760  9.455  1.00 4.40  ? 12  TPN B C5M   1 
+HETATM 211 C "C8'" . APN B 1 5 ? 5.068   4.249  4.934  1.00 6.56  ? 13  APN B "C8'" 1 
+HETATM 212 C "C7'" . APN B 1 5 ? 5.809   3.785  3.669  1.00 9.47  ? 13  APN B "C7'" 1 
+HETATM 213 O "O7'" . APN B 1 5 ? 6.366   4.638  2.975  1.00 6.56  ? 13  APN B "O7'" 1 
+HETATM 214 C "C5'" . APN B 1 5 ? 6.734   2.023  2.191  1.00 11.08 ? 13  APN B "C5'" 1 
+HETATM 215 C C     . APN B 1 5 ? 6.123   1.959  0.795  1.00 13.78 ? 13  APN B C     1 
+HETATM 216 O O     . APN B 1 5 ? 6.856   1.953  -0.208 1.00 14.24 ? 13  APN B O     1 
+HETATM 217 N "N4'" . APN B 1 5 ? 5.883   2.488  3.296  1.00 10.23 ? 13  APN B "N4'" 1 
+HETATM 218 C "C3'" . APN B 1 5 ? 5.191   1.410  4.002  1.00 9.17  ? 13  APN B "C3'" 1 
+HETATM 219 C "C2'" . APN B 1 5 ? 6.233   0.641  4.824  1.00 7.09  ? 13  APN B "C2'" 1 
+HETATM 220 N N     . APN B 1 5 ? 6.885   1.284  5.963  1.00 7.89  ? 13  APN B N     1 
+HETATM 221 N N9    . APN B 1 5 ? 4.907   5.711  4.876  1.00 7.87  ? 13  APN B N9    1 
+HETATM 222 C C8    . APN B 1 5 ? 5.641   6.700  5.462  1.00 7.21  ? 13  APN B C8    1 
+HETATM 223 N N7    . APN B 1 5 ? 5.218   7.899  5.171  1.00 5.20  ? 13  APN B N7    1 
+HETATM 224 C C5    . APN B 1 5 ? 4.135   7.688  4.340  1.00 4.32  ? 13  APN B C5    1 
+HETATM 225 C C6    . APN B 1 5 ? 3.254   8.563  3.691  1.00 3.69  ? 13  APN B C6    1 
+HETATM 226 N N6    . APN B 1 5 ? 3.320   9.887  3.787  1.00 7.52  ? 13  APN B N6    1 
+HETATM 227 N N1    . APN B 1 5 ? 2.298   8.025  2.948  1.00 4.18  ? 13  APN B N1    1 
+HETATM 228 C C2    . APN B 1 5 ? 2.218   6.701  2.855  1.00 5.51  ? 13  APN B C2    1 
+HETATM 229 N N3    . APN B 1 5 ? 2.980   5.768  3.401  1.00 5.53  ? 13  APN B N3    1 
+HETATM 230 C C4    . APN B 1 5 ? 3.936   6.353  4.149  1.00 5.76  ? 13  APN B C4    1 
+HETATM 231 C "C8'" . CPN B 1 6 ? 4.030   5.545  0.144  1.00 12.94 ? 14  CPN B "C8'" 1 
+HETATM 232 C "C7'" . CPN B 1 6 ? 4.704   5.058  -1.104 1.00 15.36 ? 14  CPN B "C7'" 1 
+HETATM 233 O "O7'" . CPN B 1 6 ? 5.558   5.769  -1.641 1.00 17.04 ? 14  CPN B "O7'" 1 
+HETATM 234 C "C5'" . CPN B 1 6 ? 4.959   3.337  -2.815 1.00 20.30 ? 14  CPN B "C5'" 1 
+HETATM 235 C C     . CPN B 1 6 ? 4.788   4.179  -4.076 1.00 25.33 ? 14  CPN B C     1 
+HETATM 236 O O     . CPN B 1 6 ? 3.762   4.753  -4.412 1.00 23.95 ? 14  CPN B O     1 
+HETATM 237 N "N4'" . CPN B 1 6 ? 4.355   3.870  -1.620 1.00 16.98 ? 14  CPN B "N4'" 1 
+HETATM 238 C "C3'" . CPN B 1 6 ? 3.347   2.940  -1.077 1.00 15.52 ? 14  CPN B "C3'" 1 
+HETATM 239 C "C2'" . CPN B 1 6 ? 4.129   1.714  -0.593 1.00 13.16 ? 14  CPN B "C2'" 1 
+HETATM 240 N N     . CPN B 1 6 ? 4.794   1.908  0.695  1.00 12.51 ? 14  CPN B N     1 
+HETATM 241 N N1    . CPN B 1 6 ? 4.297   6.988  0.292  1.00 12.70 ? 14  CPN B N1    1 
+HETATM 242 C C2    . CPN B 1 6 ? 3.407   7.865  -0.364 1.00 10.93 ? 14  CPN B C2    1 
+HETATM 243 N N3    . CPN B 1 6 ? 3.607   9.209  -0.237 1.00 10.50 ? 14  CPN B N3    1 
+HETATM 244 C C4    . CPN B 1 6 ? 4.635   9.684  0.494  1.00 11.67 ? 14  CPN B C4    1 
+HETATM 245 C C5    . CPN B 1 6 ? 5.551   8.797  1.162  1.00 12.91 ? 14  CPN B C5    1 
+HETATM 246 C C6    . CPN B 1 6 ? 5.334   7.468  1.032  1.00 12.48 ? 14  CPN B C6    1 
+HETATM 247 O O2    . CPN B 1 6 ? 2.481   7.445  -1.056 1.00 10.18 ? 14  CPN B O2    1 
+HETATM 248 N N4    . CPN B 1 6 ? 4.818   10.994 0.625  1.00 10.53 ? 14  CPN B N4    1 
+ATOM   249 N N     . LYS B 1 7 ? 5.879   3.993  -4.802 1.00 29.72 ? 15  LYS B N     1 
+ATOM   250 C CA    . LYS B 1 7 ? 6.443   4.507  -6.035 1.00 35.34 ? 15  LYS B CA    1 
+ATOM   251 C C     . LYS B 1 7 ? 6.111   3.832  -7.374 1.00 37.91 ? 15  LYS B C     1 
+ATOM   252 O O     . LYS B 1 7 ? 4.974   3.424  -7.621 1.00 38.80 ? 15  LYS B O     1 
+ATOM   253 C CB    . LYS B 1 7 ? 7.971   4.565  -5.767 1.00 37.67 ? 15  LYS B CB    1 
+ATOM   254 C CG    . LYS B 1 7 ? 8.577   4.040  -4.420 1.00 41.15 ? 15  LYS B CG    1 
+ATOM   255 C CD    . LYS B 1 7 ? 8.988   2.533  -4.289 1.00 42.47 ? 15  LYS B CD    1 
+ATOM   256 C CE    . LYS B 1 7 ? 8.066   1.356  -4.700 1.00 45.02 ? 15  LYS B CE    1 
+ATOM   257 N NZ    . LYS B 1 7 ? 6.810   1.217  -3.978 1.00 44.95 ? 15  LYS B NZ    1 
+HETATM 258 N N     . NH2 B 1 8 ? 7.094   3.670  -8.265 1.00 41.08 ? 16  NH2 B N     1 
+HETATM 259 C "C8'" . GPN C 1 1 ? 4.898   8.850  45.939 1.00 14.60 ? 17  GPN C "C8'" 1 
+HETATM 260 C "C7'" . GPN C 1 1 ? 6.099   9.187  45.032 1.00 16.26 ? 17  GPN C "C7'" 1 
+HETATM 261 O "O7'" . GPN C 1 1 ? 5.911   9.377  43.825 1.00 15.48 ? 17  GPN C "O7'" 1 
+HETATM 262 C "C5'" . GPN C 1 1 ? 8.471   9.605  44.605 1.00 16.92 ? 17  GPN C "C5'" 1 
+HETATM 263 C C     . GPN C 1 1 ? 8.903   11.074 44.576 1.00 16.57 ? 17  GPN C C     1 
+HETATM 264 O O     . GPN C 1 1 ? 9.981   11.357 44.047 1.00 19.22 ? 17  GPN C O     1 
+HETATM 265 N "N4'" . GPN C 1 1 ? 7.351   9.285  45.496 1.00 16.61 ? 17  GPN C "N4'" 1 
+HETATM 266 C "C3'" . GPN C 1 1 ? 7.763   9.086  46.889 1.00 19.36 ? 17  GPN C "C3'" 1 
+HETATM 267 C "C2'" . GPN C 1 1 ? 7.643   7.581  47.303 1.00 21.47 ? 17  GPN C "C2'" 1 
+HETATM 268 N N     . GPN C 1 1 ? 7.773   6.600  46.226 1.00 20.26 ? 17  GPN C N     1 
+HETATM 269 N N9    . GPN C 1 1 ? 3.703   8.723  45.106 1.00 14.14 ? 17  GPN C N9    1 
+HETATM 270 C C8    . GPN C 1 1 ? 3.115   7.592  44.640 1.00 11.79 ? 17  GPN C C8    1 
+HETATM 271 N N7    . GPN C 1 1 ? 2.071   7.840  43.908 1.00 14.98 ? 17  GPN C N7    1 
+HETATM 272 C C5    . GPN C 1 1 ? 1.956   9.229  43.889 1.00 14.52 ? 17  GPN C C5    1 
+HETATM 273 C C6    . GPN C 1 1 ? 0.999   10.067 43.244 1.00 15.33 ? 17  GPN C C6    1 
+HETATM 274 O O6    . GPN C 1 1 ? 0.045   9.697  42.557 1.00 16.18 ? 17  GPN C O6    1 
+HETATM 275 N N1    . GPN C 1 1 ? 1.258   11.419 43.470 1.00 11.46 ? 17  GPN C N1    1 
+HETATM 276 C C2    . GPN C 1 1 ? 2.304   11.917 44.233 1.00 11.22 ? 17  GPN C C2    1 
+HETATM 277 N N2    . GPN C 1 1 ? 2.413   13.252 44.353 1.00 9.10  ? 17  GPN C N2    1 
+HETATM 278 N N3    . GPN C 1 1 ? 3.193   11.118 44.835 1.00 12.11 ? 17  GPN C N3    1 
+HETATM 279 C C4    . GPN C 1 1 ? 2.957   9.791  44.618 1.00 13.94 ? 17  GPN C C4    1 
+HETATM 280 N "N1'" . OPN C 1 2 ? 8.126   12.034 45.116 1.00 13.55 ? 18  OPN C "N1'" 1 
+HETATM 281 C "C2'" . OPN C 1 2 ? 8.530   13.435 45.106 1.00 12.46 ? 18  OPN C "C2'" 1 
+HETATM 282 C "C3'" . OPN C 1 2 ? 7.750   14.329 44.131 1.00 11.63 ? 18  OPN C "C3'" 1 
+HETATM 283 N "N4'" . OPN C 1 2 ? 7.892   13.861 42.739 1.00 7.82  ? 18  OPN C "N4'" 1 
+HETATM 284 C "C5'" . OPN C 1 2 ? 9.187   14.097 42.140 1.00 8.66  ? 18  OPN C "C5'" 1 
+HETATM 285 C "C'"  . OPN C 1 2 ? 9.210   15.370 41.293 1.00 10.23 ? 18  OPN C "C'"  1 
+HETATM 286 O "O1'" . OPN C 1 2 ? 10.061  15.495 40.410 1.00 10.04 ? 18  OPN C "O1'" 1 
+HETATM 287 C "C7'" . OPN C 1 2 ? 6.898   13.312 42.021 1.00 9.12  ? 18  OPN C "C7'" 1 
+HETATM 288 O "O7'" . OPN C 1 2 ? 7.071   13.050 40.828 1.00 10.51 ? 18  OPN C "O7'" 1 
+HETATM 289 C "C8'" . OPN C 1 2 ? 5.540   13.105 42.675 1.00 8.22  ? 18  OPN C "C8'" 1 
+HETATM 290 C C1    . OPN C 1 2 ? 4.483   12.519 41.773 1.00 7.98  ? 18  OPN C C1    1 
+HETATM 291 C C6    . OPN C 1 2 ? 4.424   11.195 41.604 1.00 9.37  ? 18  OPN C C6    1 
+HETATM 292 C C2    . OPN C 1 2 ? 3.542   13.405 41.103 1.00 9.46  ? 18  OPN C C2    1 
+HETATM 293 O O2    . OPN C 1 2 ? 3.518   14.630 41.187 1.00 10.07 ? 18  OPN C O2    1 
+HETATM 294 N N3    . OPN C 1 2 ? 2.585   12.850 40.299 1.00 8.85  ? 18  OPN C N3    1 
+HETATM 295 C C4    . OPN C 1 2 ? 2.469   11.524 40.081 1.00 9.43  ? 18  OPN C C4    1 
+HETATM 296 C C5    . OPN C 1 2 ? 3.373   10.659 40.713 1.00 10.07 ? 18  OPN C C5    1 
+HETATM 297 C C7    . OPN C 1 2 ? 3.231   9.312  40.476 1.00 11.17 ? 18  OPN C C7    1 
+HETATM 298 C C8    . OPN C 1 2 ? 2.266   8.760  39.661 1.00 11.62 ? 18  OPN C C8    1 
+HETATM 299 C C9    . OPN C 1 2 ? 1.392   9.681  39.057 1.00 11.09 ? 18  OPN C C9    1 
+HETATM 300 N N10   . OPN C 1 2 ? 1.512   11.021 39.279 1.00 10.08 ? 18  OPN C N10   1 
+HETATM 301 C "C8'" . APN C 1 3 ? 6.031   15.467 38.898 1.00 6.39  ? 19  APN C "C8'" 1 
+HETATM 302 C "C7'" . APN C 1 3 ? 7.063   16.116 38.004 1.00 6.00  ? 19  APN C "C7'" 1 
+HETATM 303 O "O7'" . APN C 1 3 ? 7.304   15.685 36.864 1.00 6.27  ? 19  APN C "O7'" 1 
+HETATM 304 C "C5'" . APN C 1 3 ? 8.787   17.814 37.767 1.00 6.61  ? 19  APN C "C5'" 1 
+HETATM 305 C C     . APN C 1 3 ? 8.372   18.955 36.838 1.00 8.89  ? 19  APN C C     1 
+HETATM 306 O O     . APN C 1 3 ? 9.228   19.436 36.116 1.00 13.69 ? 19  APN C O     1 
+HETATM 307 N "N4'" . APN C 1 3 ? 7.701   17.182 38.504 1.00 6.15  ? 19  APN C "N4'" 1 
+HETATM 308 C "C3'" . APN C 1 3 ? 7.346   17.817 39.787 1.00 2.93  ? 19  APN C "C3'" 1 
+HETATM 309 C "C2'" . APN C 1 3 ? 8.444   17.587 40.805 1.00 5.70  ? 19  APN C "C2'" 1 
+HETATM 310 N N     . APN C 1 3 ? 8.305   16.325 41.508 1.00 5.97  ? 19  APN C N     1 
+HETATM 311 N N9    . APN C 1 3 ? 5.236   14.455 38.204 1.00 7.46  ? 19  APN C N9    1 
+HETATM 312 C C8    . APN C 1 3 ? 5.380   13.088 38.195 1.00 6.37  ? 19  APN C C8    1 
+HETATM 313 N N7    . APN C 1 3 ? 4.490   12.475 37.473 1.00 4.86  ? 19  APN C N7    1 
+HETATM 314 C C5    . APN C 1 3 ? 3.715   13.513 36.969 1.00 7.83  ? 19  APN C C5    1 
+HETATM 315 C C6    . APN C 1 3 ? 2.604   13.524 36.120 1.00 8.49  ? 19  APN C C6    1 
+HETATM 316 N N6    . APN C 1 3 ? 2.093   12.400 35.644 1.00 7.15  ? 19  APN C N6    1 
+HETATM 317 N N1    . APN C 1 3 ? 2.078   14.725 35.820 1.00 8.20  ? 19  APN C N1    1 
+HETATM 318 C C2    . APN C 1 3 ? 2.619   15.831 36.327 1.00 9.18  ? 19  APN C C2    1 
+HETATM 319 N N3    . APN C 1 3 ? 3.667   15.952 37.128 1.00 8.39  ? 19  APN C N3    1 
+HETATM 320 C C4    . APN C 1 3 ? 4.167   14.727 37.416 1.00 6.61  ? 19  APN C C4    1 
+HETATM 321 C "C8'" . TPN C 1 4 ? 4.868   17.640 34.338 1.00 8.32  ? 20  TPN C "C8'" 1 
+HETATM 322 C "C7'" . TPN C 1 4 ? 5.877   18.379 33.507 1.00 8.69  ? 20  TPN C "C7'" 1 
+HETATM 323 O "O7'" . TPN C 1 4 ? 6.370   17.830 32.514 1.00 8.78  ? 20  TPN C "O7'" 1 
+HETATM 324 C "C5'" . TPN C 1 4 ? 7.205   20.401 33.086 1.00 8.01  ? 20  TPN C "C5'" 1 
+HETATM 325 C C     . TPN C 1 4 ? 6.501   21.047 31.900 1.00 8.95  ? 20  TPN C C     1 
+HETATM 326 O O     . TPN C 1 4 ? 5.345   21.463 32.018 1.00 11.51 ? 20  TPN C O     1 
+HETATM 327 N "N4'" . TPN C 1 4 ? 6.226   19.636 33.856 1.00 9.72  ? 20  TPN C "N4'" 1 
+HETATM 328 C "C3'" . TPN C 1 4 ? 5.656   20.425 34.981 1.00 8.79  ? 20  TPN C "C3'" 1 
+HETATM 329 C "C2'" . TPN C 1 4 ? 6.801   20.612 35.982 1.00 11.33 ? 20  TPN C "C2'" 1 
+HETATM 330 N N     . TPN C 1 4 ? 7.120   19.409 36.761 1.00 9.86  ? 20  TPN C N     1 
+HETATM 331 N N1    . TPN C 1 4 ? 4.648   16.255 33.821 1.00 9.63  ? 20  TPN C N1    1 
+HETATM 332 C C6    . TPN C 1 4 ? 5.353   15.152 34.215 1.00 8.02  ? 20  TPN C C6    1 
+HETATM 333 C C2    . TPN C 1 4 ? 3.618   16.141 32.888 1.00 9.15  ? 20  TPN C C2    1 
+HETATM 334 O O2    . TPN C 1 4 ? 2.961   17.105 32.476 1.00 9.60  ? 20  TPN C O2    1 
+HETATM 335 N N3    . TPN C 1 4 ? 3.358   14.860 32.415 1.00 9.89  ? 20  TPN C N3    1 
+HETATM 336 C C4    . TPN C 1 4 ? 4.018   13.698 32.777 1.00 11.35 ? 20  TPN C C4    1 
+HETATM 337 O O4    . TPN C 1 4 ? 3.690   12.610 32.299 1.00 11.15 ? 20  TPN C O4    1 
+HETATM 338 C C5    . TPN C 1 4 ? 5.081   13.914 33.737 1.00 9.48  ? 20  TPN C C5    1 
+HETATM 339 C C5M   . TPN C 1 4 ? 5.898   12.720 34.227 1.00 11.44 ? 20  TPN C C5M   1 
+HETATM 340 C "C8'" . APN C 1 5 ? 4.846   18.415 29.513 1.00 10.66 ? 21  APN C "C8'" 1 
+HETATM 341 C "C7'" . APN C 1 5 ? 5.522   18.851 28.206 1.00 12.50 ? 21  APN C "C7'" 1 
+HETATM 342 O "O7'" . APN C 1 5 ? 5.867   18.020 27.348 1.00 8.35  ? 21  APN C "O7'" 1 
+HETATM 343 C "C5'" . APN C 1 5 ? 6.556   20.534 26.810 1.00 12.45 ? 21  APN C "C5'" 1 
+HETATM 344 C C     . APN C 1 5 ? 5.674   20.648 25.585 1.00 13.71 ? 21  APN C C     1 
+HETATM 345 O O     . APN C 1 5 ? 6.143   21.058 24.518 1.00 15.30 ? 21  APN C O     1 
+HETATM 346 N "N4'" . APN C 1 5 ? 5.771   20.141 27.965 1.00 12.97 ? 21  APN C "N4'" 1 
+HETATM 347 C "C3'" . APN C 1 5 ? 5.397   21.242 28.856 1.00 10.56 ? 21  APN C "C3'" 1 
+HETATM 348 C "C2'" . APN C 1 5 ? 6.689   21.741 29.538 1.00 9.41  ? 21  APN C "C2'" 1 
+HETATM 349 N N     . APN C 1 5 ? 7.177   21.080 30.746 1.00 7.47  ? 21  APN C N     1 
+HETATM 350 N N9    . APN C 1 5 ? 4.813   16.958 29.493 1.00 10.72 ? 21  APN C N9    1 
+HETATM 351 C C8    . APN C 1 5 ? 5.658   16.016 30.044 1.00 10.59 ? 21  APN C C8    1 
+HETATM 352 N N7    . APN C 1 5 ? 5.316   14.791 29.776 1.00 10.60 ? 21  APN C N7    1 
+HETATM 353 C C5    . APN C 1 5 ? 4.172   14.929 29.003 1.00 10.00 ? 21  APN C C5    1 
+HETATM 354 C C6    . APN C 1 5 ? 3.321   14.003 28.406 1.00 10.54 ? 21  APN C C6    1 
+HETATM 355 N N6    . APN C 1 5 ? 3.507   12.700 28.504 1.00 11.85 ? 21  APN C N6    1 
+HETATM 356 N N1    . APN C 1 5 ? 2.288   14.481 27.706 1.00 10.82 ? 21  APN C N1    1 
+HETATM 357 C C2    . APN C 1 5 ? 2.117   15.794 27.618 1.00 9.96  ? 21  APN C C2    1 
+HETATM 358 N N3    . APN C 1 5 ? 2.831   16.773 28.130 1.00 9.79  ? 21  APN C N3    1 
+HETATM 359 C C4    . APN C 1 5 ? 3.863   16.248 28.825 1.00 10.13 ? 21  APN C C4    1 
+HETATM 360 C "C8'" . CPN C 1 6 ? 4.012   16.984 24.725 1.00 11.62 ? 22  CPN C "C8'" 1 
+HETATM 361 C "C7'" . CPN C 1 6 ? 4.756   17.411 23.460 1.00 12.20 ? 22  CPN C "C7'" 1 
+HETATM 362 O "O7'" . CPN C 1 6 ? 5.534   16.683 22.852 1.00 12.53 ? 22  CPN C "O7'" 1 
+HETATM 363 C "C5'" . CPN C 1 6 ? 5.015   19.142 21.813 1.00 16.59 ? 22  CPN C "C5'" 1 
+HETATM 364 C C     . CPN C 1 6 ? 4.334   18.457 20.648 1.00 21.16 ? 22  CPN C C     1 
+HETATM 365 O O     . CPN C 1 6 ? 3.210   17.942 20.721 1.00 16.45 ? 22  CPN C O     1 
+HETATM 366 N "N4'" . CPN C 1 6 ? 4.424   18.609 23.015 1.00 13.82 ? 22  CPN C "N4'" 1 
+HETATM 367 C "C3'" . CPN C 1 6 ? 3.281   19.329 23.592 1.00 12.34 ? 22  CPN C "C3'" 1 
+HETATM 368 C "C2'" . CPN C 1 6 ? 3.631   20.522 24.434 1.00 13.62 ? 22  CPN C "C2'" 1 
+HETATM 369 N N     . CPN C 1 6 ? 4.402   20.283 25.651 1.00 10.24 ? 22  CPN C N     1 
+HETATM 370 N N1    . CPN C 1 6 ? 4.192   15.572 24.914 1.00 11.48 ? 22  CPN C N1    1 
+HETATM 371 C C2    . CPN C 1 6 ? 3.276   14.764 24.231 1.00 12.13 ? 22  CPN C C2    1 
+HETATM 372 N N3    . CPN C 1 6 ? 3.424   13.415 24.354 1.00 13.37 ? 22  CPN C N3    1 
+HETATM 373 C C4    . CPN C 1 6 ? 4.418   12.898 25.104 1.00 14.55 ? 22  CPN C C4    1 
+HETATM 374 C C5    . CPN C 1 6 ? 5.350   13.736 25.795 1.00 14.35 ? 22  CPN C C5    1 
+HETATM 375 C C6    . CPN C 1 6 ? 5.193   15.066 25.667 1.00 11.79 ? 22  CPN C C6    1 
+HETATM 376 O O2    . CPN C 1 6 ? 2.385   15.248 23.521 1.00 14.12 ? 22  CPN C O2    1 
+HETATM 377 N N4    . CPN C 1 6 ? 4.574   11.591 25.247 1.00 15.04 ? 22  CPN C N4    1 
+ATOM   378 N N     . LYS C 1 7 ? 5.063   18.497 19.543 1.00 25.91 ? 23  LYS C N     1 
+ATOM   379 C CA    . LYS C 1 7 ? 4.511   17.843 18.383 1.00 32.39 ? 23  LYS C CA    1 
+ATOM   380 C C     . LYS C 1 7 ? 5.506   16.824 17.842 1.00 33.01 ? 23  LYS C C     1 
+ATOM   381 O O     . LYS C 1 7 ? 6.476   16.444 18.512 1.00 33.51 ? 23  LYS C O     1 
+ATOM   382 C CB    . LYS C 1 7 ? 4.136   18.948 17.380 1.00 37.00 ? 23  LYS C CB    1 
+ATOM   383 C CG    . LYS C 1 7 ? 3.001   19.705 17.963 1.00 40.98 ? 23  LYS C CG    1 
+ATOM   384 C CD    . LYS C 1 7 ? 2.193   20.658 17.084 1.00 44.45 ? 23  LYS C CD    1 
+ATOM   385 C CE    . LYS C 1 7 ? 1.144   21.299 17.985 1.00 46.65 ? 23  LYS C CE    1 
+ATOM   386 N NZ    . LYS C 1 7 ? -0.118  20.571 18.047 1.00 46.34 ? 23  LYS C NZ    1 
+HETATM 387 N N     . NH2 C 1 8 ? 5.254   16.289 16.658 1.00 33.74 ? 24  NH2 C N     1 
+HETATM 388 C "C8'" . GPN D 1 1 ? -2.055  9.366  20.399 1.00 11.31 ? 25  GPN D "C8'" 1 
+HETATM 389 C "C7'" . GPN D 1 1 ? -3.284  9.522  21.298 1.00 14.09 ? 25  GPN D "C7'" 1 
+HETATM 390 O "O7'" . GPN D 1 1 ? -3.167  9.485  22.533 1.00 13.80 ? 25  GPN D "O7'" 1 
+HETATM 391 C "C5'" . GPN D 1 1 ? -5.705  9.805  21.571 1.00 14.41 ? 25  GPN D "C5'" 1 
+HETATM 392 C C     . GPN D 1 1 ? -6.074  11.238 21.932 1.00 12.60 ? 25  GPN D C     1 
+HETATM 393 O O     . GPN D 1 1 ? -7.074  11.449 22.618 1.00 16.87 ? 25  GPN D O     1 
+HETATM 394 N "N4'" . GPN D 1 1 ? -4.499  9.698  20.756 1.00 18.08 ? 25  GPN D "N4'" 1 
+HETATM 395 C "C3'" . GPN D 1 1 ? -4.755  9.838  19.321 1.00 21.53 ? 25  GPN D "C3'" 1 
+HETATM 396 C "C2'" . GPN D 1 1 ? -4.984  8.463  18.667 1.00 24.48 ? 25  GPN D "C2'" 1 
+HETATM 397 N N     . GPN D 1 1 ? -4.751  7.343  19.573 1.00 28.06 ? 25  GPN D N     1 
+HETATM 398 N N9    . GPN D 1 1 ? -0.893  9.139  21.274 1.00 12.24 ? 25  GPN D N9    1 
+HETATM 399 C C8    . GPN D 1 1 ? -0.340  7.969  21.732 1.00 11.40 ? 25  GPN D C8    1 
+HETATM 400 N N7    . GPN D 1 1 ? 0.686   8.148  22.515 1.00 13.10 ? 25  GPN D N7    1 
+HETATM 401 C C5    . GPN D 1 1 ? 0.809   9.542  22.582 1.00 11.19 ? 25  GPN D C5    1 
+HETATM 402 C C6    . GPN D 1 1 ? 1.745   10.340 23.272 1.00 9.74  ? 25  GPN D C6    1 
+HETATM 403 O O6    . GPN D 1 1 ? 2.663   9.942  23.984 1.00 12.30 ? 25  GPN D O6    1 
+HETATM 404 N N1    . GPN D 1 1 ? 1.518   11.687 23.063 1.00 9.32  ? 25  GPN D N1    1 
+HETATM 405 C C2    . GPN D 1 1 ? 0.516   12.214 22.285 1.00 8.91  ? 25  GPN D C2    1 
+HETATM 406 N N2    . GPN D 1 1 ? 0.437   13.546 22.208 1.00 11.72 ? 25  GPN D N2    1 
+HETATM 407 N N3    . GPN D 1 1 ? -0.357  11.463 21.629 1.00 8.81  ? 25  GPN D N3    1 
+HETATM 408 C C4    . GPN D 1 1 ? -0.140  10.147 21.813 1.00 10.01 ? 25  GPN D C4    1 
+HETATM 409 N "N1'" . OPN D 1 2 ? -5.294  12.230 21.494 1.00 12.01 ? 26  OPN D "N1'" 1 
+HETATM 410 C "C2'" . OPN D 1 2 ? -5.641  13.634 21.671 1.00 12.40 ? 26  OPN D "C2'" 1 
+HETATM 411 C "C3'" . OPN D 1 2 ? -4.706  14.438 22.565 1.00 9.83  ? 26  OPN D "C3'" 1 
+HETATM 412 N "N4'" . OPN D 1 2 ? -4.867  13.973 23.947 1.00 9.48  ? 26  OPN D "N4'" 1 
+HETATM 413 C "C5'" . OPN D 1 2 ? -6.136  14.288 24.569 1.00 9.34  ? 26  OPN D "C5'" 1 
+HETATM 414 C "C'"  . OPN D 1 2 ? -6.138  15.616 25.307 1.00 10.02 ? 26  OPN D "C'"  1 
+HETATM 415 O "O1'" . OPN D 1 2 ? -7.193  15.935 25.832 1.00 12.61 ? 26  OPN D "O1'" 1 
+HETATM 416 C "C7'" . OPN D 1 2 ? -3.955  13.292 24.634 1.00 8.82  ? 26  OPN D "C7'" 1 
+HETATM 417 O "O7'" . OPN D 1 2 ? -4.171  13.057 25.821 1.00 9.42  ? 26  OPN D "O7'" 1 
+HETATM 418 C "C8'" . OPN D 1 2 ? -2.670  12.833 23.971 1.00 4.81  ? 26  OPN D "C8'" 1 
+HETATM 419 C C1    . OPN D 1 2 ? -1.557  12.308 24.871 1.00 6.18  ? 26  OPN D C1    1 
+HETATM 420 C C6    . OPN D 1 2 ? -1.411  10.982 25.011 1.00 3.55  ? 26  OPN D C6    1 
+HETATM 421 C C2    . OPN D 1 2 ? -0.665  13.250 25.540 1.00 2.98  ? 26  OPN D C2    1 
+HETATM 422 O O2    . OPN D 1 2 ? -0.720  14.481 25.472 1.00 6.80  ? 26  OPN D O2    1 
+HETATM 423 N N3    . OPN D 1 2 ? 0.349   12.738 26.314 1.00 5.03  ? 26  OPN D N3    1 
+HETATM 424 C C4    . OPN D 1 2 ? 0.552   11.416 26.510 1.00 3.46  ? 26  OPN D C4    1 
+HETATM 425 C C5    . OPN D 1 2 ? -0.310  10.507 25.875 1.00 5.60  ? 26  OPN D C5    1 
+HETATM 426 C C7    . OPN D 1 2 ? -0.078  9.160  26.082 1.00 6.33  ? 26  OPN D C7    1 
+HETATM 427 C C8    . OPN D 1 2 ? 0.939   8.658  26.876 1.00 9.46  ? 26  OPN D C8    1 
+HETATM 428 C C9    . OPN D 1 2 ? 1.777   9.624  27.484 1.00 9.21  ? 26  OPN D C9    1 
+HETATM 429 N N10   . OPN D 1 2 ? 1.558   10.958 27.284 1.00 6.35  ? 26  OPN D N10   1 
+HETATM 430 C "C8'" . APN D 1 3 ? -2.794  15.611 27.746 1.00 4.17  ? 27  APN D "C8'" 1 
+HETATM 431 C "C7'" . APN D 1 3 ? -3.819  16.248 28.677 1.00 7.31  ? 27  APN D "C7'" 1 
+HETATM 432 O "O7'" . APN D 1 3 ? -4.049  15.760 29.778 1.00 8.84  ? 27  APN D "O7'" 1 
+HETATM 433 C "C5'" . APN D 1 3 ? -5.457  18.012 29.141 1.00 10.19 ? 27  APN D "C5'" 1 
+HETATM 434 C C     . APN D 1 3 ? -4.944  19.240 29.904 1.00 9.76  ? 27  APN D C     1 
+HETATM 435 O O     . APN D 1 3 ? -5.744  19.917 30.537 1.00 10.54 ? 27  APN D O     1 
+HETATM 436 N "N4'" . APN D 1 3 ? -4.449  17.363 28.299 1.00 10.26 ? 27  APN D "N4'" 1 
+HETATM 437 C "C3'" . APN D 1 3 ? -4.159  18.068 27.054 1.00 8.65  ? 27  APN D "C3'" 1 
+HETATM 438 C "C2'" . APN D 1 3 ? -5.240  17.750 26.028 1.00 8.96  ? 27  APN D "C2'" 1 
+HETATM 439 N N     . APN D 1 3 ? -5.082  16.427 25.416 1.00 8.91  ? 27  APN D N     1 
+HETATM 440 N N9    . APN D 1 3 ? -2.066  14.504 28.416 1.00 7.10  ? 27  APN D N9    1 
+HETATM 441 C C8    . APN D 1 3 ? -2.276  13.126 28.394 1.00 5.09  ? 27  APN D C8    1 
+HETATM 442 N N7    . APN D 1 3 ? -1.403  12.450 29.113 1.00 6.01  ? 27  APN D N7    1 
+HETATM 443 C C5    . APN D 1 3 ? -0.570  13.434 29.641 1.00 6.66  ? 27  APN D C5    1 
+HETATM 444 C C6    . APN D 1 3 ? 0.556   13.375 30.484 1.00 8.43  ? 27  APN D C6    1 
+HETATM 445 N N6    . APN D 1 3 ? 1.071   12.239 30.990 1.00 6.56  ? 27  APN D N6    1 
+HETATM 446 N N1    . APN D 1 3 ? 1.115   14.565 30.792 1.00 6.81  ? 27  APN D N1    1 
+HETATM 447 C C2    . APN D 1 3 ? 0.615   15.710 30.312 1.00 6.47  ? 27  APN D C2    1 
+HETATM 448 N N3    . APN D 1 3 ? -0.417  15.888 29.514 1.00 6.17  ? 27  APN D N3    1 
+HETATM 449 C C4    . APN D 1 3 ? -0.969  14.685 29.210 1.00 5.05  ? 27  APN D C4    1 
+HETATM 450 C "C8'" . TPN D 1 4 ? -1.697  17.873 32.412 1.00 10.01 ? 28  TPN D "C8'" 1 
+HETATM 451 C "C7'" . TPN D 1 4 ? -2.746  18.593 33.222 1.00 11.73 ? 28  TPN D "C7'" 1 
+HETATM 452 O "O7'" . TPN D 1 4 ? -3.328  18.033 34.163 1.00 12.19 ? 28  TPN D "O7'" 1 
+HETATM 453 C "C5'" . TPN D 1 4 ? -4.007  20.661 33.591 1.00 12.12 ? 28  TPN D "C5'" 1 
+HETATM 454 C C     . TPN D 1 4 ? -3.395  21.245 34.859 1.00 12.35 ? 28  TPN D C     1 
+HETATM 455 O O     . TPN D 1 4 ? -2.209  21.583 34.899 1.00 17.08 ? 28  TPN D O     1 
+HETATM 456 N "N4'" . TPN D 1 4 ? -3.009  19.864 32.866 1.00 12.96 ? 28  TPN D "N4'" 1 
+HETATM 457 C "C3'" . TPN D 1 4 ? -2.264  20.565 31.796 1.00 10.90 ? 28  TPN D "C3'" 1 
+HETATM 458 C "C2'" . TPN D 1 4 ? -3.165  20.757 30.576 1.00 11.51 ? 28  TPN D "C2'" 1 
+HETATM 459 N N     . TPN D 1 4 ? -3.646  19.557 29.917 1.00 9.84  ? 28  TPN D N     1 
+HETATM 460 N N1    . TPN D 1 4 ? -1.438  16.505 32.838 1.00 8.63  ? 28  TPN D N1    1 
+HETATM 461 C C6    . TPN D 1 4 ? -2.145  15.431 32.397 1.00 6.92  ? 28  TPN D C6    1 
+HETATM 462 C C2    . TPN D 1 4 ? -0.378  16.347 33.728 1.00 9.22  ? 28  TPN D C2    1 
+HETATM 463 O O2    . TPN D 1 4 ? 0.282   17.291 34.169 1.00 10.58 ? 28  TPN D O2    1 
+HETATM 464 N N3    . TPN D 1 4 ? -0.089  15.051 34.110 1.00 9.79  ? 28  TPN D N3    1 
+HETATM 465 C C4    . TPN D 1 4 ? -0.764  13.916 33.700 1.00 7.92  ? 28  TPN D C4    1 
+HETATM 466 O O4    . TPN D 1 4 ? -0.408  12.813 34.090 1.00 8.80  ? 28  TPN D O4    1 
+HETATM 467 C C5    . TPN D 1 4 ? -1.858  14.175 32.791 1.00 9.13  ? 28  TPN D C5    1 
+HETATM 468 C C5M   . TPN D 1 4 ? -2.701  13.026 32.245 1.00 3.06  ? 28  TPN D C5M   1 
+HETATM 469 C "C8'" . APN D 1 5 ? -1.846  18.557 37.114 1.00 14.71 ? 29  APN D "C8'" 1 
+HETATM 470 C "C7'" . APN D 1 5 ? -2.581  18.985 38.387 1.00 17.28 ? 29  APN D "C7'" 1 
+HETATM 471 O "O7'" . APN D 1 5 ? -2.962  18.122 39.181 1.00 17.79 ? 29  APN D "O7'" 1 
+HETATM 472 C "C5'" . APN D 1 5 ? -3.521  20.615 39.919 1.00 20.69 ? 29  APN D "C5'" 1 
+HETATM 473 C C     . APN D 1 5 ? -2.718  20.675 41.206 1.00 21.47 ? 29  APN D C     1 
+HETATM 474 O O     . APN D 1 5 ? -3.397  20.822 42.231 1.00 23.34 ? 29  APN D O     1 
+HETATM 475 N "N4'" . APN D 1 5 ? -2.800  20.253 38.719 1.00 19.20 ? 29  APN D "N4'" 1 
+HETATM 476 C "C3'" . APN D 1 5 ? -2.382  21.355 37.872 1.00 20.30 ? 29  APN D "C3'" 1 
+HETATM 477 C "C2'" . APN D 1 5 ? -3.642  21.948 37.179 1.00 17.55 ? 29  APN D "C2'" 1 
+HETATM 478 N N     . APN D 1 5 ? -4.158  21.351 35.934 1.00 14.95 ? 29  APN D N     1 
+HETATM 479 N N9    . APN D 1 5 ? -1.822  17.049 37.043 1.00 13.45 ? 29  APN D N9    1 
+HETATM 480 C C8    . APN D 1 5 ? -2.662  16.140 36.427 1.00 11.27 ? 29  APN D C8    1 
+HETATM 481 N N7    . APN D 1 5 ? -2.306  14.901 36.645 1.00 11.21 ? 29  APN D N7    1 
+HETATM 482 C C5    . APN D 1 5 ? -1.167  15.000 37.440 1.00 11.12 ? 29  APN D C5    1 
+HETATM 483 C C6    . APN D 1 5 ? -0.302  14.053 38.017 1.00 12.13 ? 29  APN D C6    1 
+HETATM 484 N N6    . APN D 1 5 ? -0.448  12.734 37.879 1.00 9.28  ? 29  APN D N6    1 
+HETATM 485 N N1    . APN D 1 5 ? 0.712   14.506 38.765 1.00 11.97 ? 29  APN D N1    1 
+HETATM 486 C C2    . APN D 1 5 ? 0.881   15.810 38.918 1.00 13.69 ? 29  APN D C2    1 
+HETATM 487 N N3    . APN D 1 5 ? 0.140   16.793 38.430 1.00 14.27 ? 29  APN D N3    1 
+HETATM 488 C C4    . APN D 1 5 ? -0.878  16.309 37.687 1.00 13.28 ? 29  APN D C4    1 
+HETATM 489 C "C8'" . CPN D 1 6 ? -0.798  16.937 41.859 1.00 7.23  ? 30  CPN D "C8'" 1 
+HETATM 490 C "C7'" . CPN D 1 6 ? -1.455  17.437 43.128 1.00 7.93  ? 30  CPN D "C7'" 1 
+HETATM 491 O "O7'" . CPN D 1 6 ? -2.272  16.721 43.738 1.00 7.92  ? 30  CPN D "O7'" 1 
+HETATM 492 C "C5'" . CPN D 1 6 ? -1.809  19.250 44.743 1.00 16.55 ? 30  CPN D "C5'" 1 
+HETATM 493 C C     . CPN D 1 6 ? -1.393  18.659 46.093 1.00 21.99 ? 30  CPN D C     1 
+HETATM 494 O O     . CPN D 1 6 ? -0.314  18.066 46.214 1.00 18.95 ? 30  CPN D O     1 
+HETATM 495 N "N4'" . CPN D 1 6 ? -1.132  18.657 43.576 1.00 13.09 ? 30  CPN D "N4'" 1 
+HETATM 496 C "C3'" . CPN D 1 6 ? -0.038  19.455 42.989 1.00 12.66 ? 30  CPN D "C3'" 1 
+HETATM 497 C "C2'" . CPN D 1 6 ? -0.556  20.752 42.394 1.00 14.29 ? 30  CPN D "C2'" 1 
+HETATM 498 N N     . CPN D 1 6 ? -1.364  20.568 41.205 1.00 12.94 ? 30  CPN D N     1 
+HETATM 499 N N1    . CPN D 1 6 ? -1.156  15.517 41.616 1.00 6.50  ? 30  CPN D N1    1 
+HETATM 500 C C2    . CPN D 1 6 ? -0.335  14.601 42.271 1.00 6.57  ? 30  CPN D C2    1 
+HETATM 501 N N3    . CPN D 1 6 ? -0.560  13.268 42.132 1.00 9.67  ? 30  CPN D N3    1 
+HETATM 502 C C4    . CPN D 1 6 ? -1.568  12.815 41.363 1.00 8.94  ? 30  CPN D C4    1 
+HETATM 503 C C5    . CPN D 1 6 ? -2.430  13.739 40.677 1.00 8.55  ? 30  CPN D C5    1 
+HETATM 504 C C6    . CPN D 1 6 ? -2.180  15.065 40.834 1.00 7.64  ? 30  CPN D C6    1 
+HETATM 505 O O2    . CPN D 1 6 ? 0.580   14.985 42.987 1.00 7.68  ? 30  CPN D O2    1 
+HETATM 506 N N4    . CPN D 1 6 ? -1.785  11.501 41.223 1.00 9.13  ? 30  CPN D N4    1 
+ATOM   507 N N     . LYS D 1 7 ? -2.266  18.837 47.107 1.00 27.00 ? 31  LYS D N     1 
+ATOM   508 C CA    . LYS D 1 7 ? -2.052  18.458 48.511 1.00 29.62 ? 31  LYS D CA    1 
+ATOM   509 C C     . LYS D 1 7 ? -1.788  16.990 48.848 1.00 27.11 ? 31  LYS D C     1 
+ATOM   510 O O     . LYS D 1 7 ? -2.658  16.135 49.030 1.00 25.88 ? 31  LYS D O     1 
+ATOM   511 C CB    . LYS D 1 7 ? -3.250  18.985 49.342 1.00 32.87 ? 31  LYS D CB    1 
+ATOM   512 C CG    . LYS D 1 7 ? -3.166  20.483 49.615 1.00 37.15 ? 31  LYS D CG    1 
+ATOM   513 C CD    . LYS D 1 7 ? -3.614  20.908 51.039 1.00 40.94 ? 31  LYS D CD    1 
+ATOM   514 C CE    . LYS D 1 7 ? -3.153  22.342 51.387 1.00 44.63 ? 31  LYS D CE    1 
+ATOM   515 N NZ    . LYS D 1 7 ? -4.117  23.356 50.976 1.00 48.22 ? 31  LYS D NZ    1 
+HETATM 516 N N     . NH2 D 1 8 ? -0.494  16.697 48.900 1.00 27.32 ? 32  NH2 D N     1 
+HETATM 517 O O     . HOH E 2 . ? -1.225  4.126  4.008  1.00 12.69 ? 35  HOH A O     1 
+HETATM 518 O O     . HOH E 2 . ? -2.549  6.121  -0.413 1.00 17.87 ? 46  HOH A O     1 
+HETATM 519 O O     . HOH E 2 . ? -4.417  12.263 1.884  1.00 33.83 ? 48  HOH A O     1 
+HETATM 520 O O     . HOH E 2 . ? 0.614   2.971  14.802 1.00 25.75 ? 49  HOH A O     1 
+HETATM 521 O O     . HOH E 2 . ? -5.043  5.061  14.931 1.00 32.78 ? 55  HOH A O     1 
+HETATM 522 O O     . HOH E 2 . ? -1.087  7.237  -4.029 1.00 35.57 ? 60  HOH A O     1 
+HETATM 523 O O     . HOH E 2 . ? 0.305   5.548  0.028  1.00 42.15 ? 62  HOH A O     1 
+HETATM 524 O O     . HOH E 2 . ? 0.415   13.062 6.421  1.00 40.12 ? 70  HOH A O     1 
+HETATM 525 O O     . HOH E 2 . ? -3.544  12.316 14.566 1.00 31.10 ? 72  HOH A O     1 
+HETATM 526 O O     . HOH E 2 . ? -0.967  12.293 9.472  1.00 35.62 ? 74  HOH A O     1 
+HETATM 527 O O     . HOH E 2 . ? 1.632   2.922  10.456 1.00 35.39 ? 76  HOH A O     1 
+HETATM 528 O O     . HOH E 2 . ? -9.236  8.088  1.237  1.00 39.71 ? 77  HOH A O     1 
+HETATM 529 O O     . HOH E 2 . ? 3.546   15.033 0.435  1.00 57.20 ? 81  HOH A O     1 
+HETATM 530 O O     . HOH E 2 . ? -3.054  5.907  23.075 1.00 22.94 ? 87  HOH A O     1 
+HETATM 531 O O     . HOH E 2 . ? -2.448  10.424 -4.421 1.00 18.84 ? 100 HOH A O     1 
+HETATM 532 O O     . HOH E 2 . ? -9.669  10.545 2.880  1.00 11.02 ? 101 HOH A O     1 
+HETATM 533 O O     . HOH E 2 . ? -0.231  3.039  1.259  1.00 42.80 ? 105 HOH A O     1 
+HETATM 534 O O     . HOH E 2 . ? -8.620  2.587  5.637  1.00 37.71 ? 119 HOH A O     1 
+HETATM 535 O O     . HOH E 2 . ? -4.911  2.986  22.116 1.00 32.02 ? 127 HOH A O     1 
+HETATM 536 O O     . HOH E 2 . ? -3.966  14.409 0.003  1.00 47.39 ? 129 HOH A O     1 
+HETATM 537 O O     . HOH E 2 . ? -0.040  5.374  25.815 1.00 30.38 ? 139 HOH A O     1 
+HETATM 538 O O     . HOH F 2 . ? 4.372   4.070  13.326 1.00 10.81 ? 34  HOH B O     1 
+HETATM 539 O O     . HOH F 2 . ? 5.372   10.420 21.677 1.00 15.67 ? 37  HOH B O     1 
+HETATM 540 O O     . HOH F 2 . ? 2.798   3.268  2.743  1.00 12.97 ? 38  HOH B O     1 
+HETATM 541 O O     . HOH F 2 . ? 4.102   7.256  20.925 1.00 25.57 ? 47  HOH B O     1 
+HETATM 542 O O     . HOH F 2 . ? 3.101   5.525  17.625 1.00 29.63 ? 50  HOH B O     1 
+HETATM 543 O O     . HOH F 2 . ? 7.965   6.691  7.795  1.00 42.32 ? 51  HOH B O     1 
+HETATM 544 O O     . HOH F 2 . ? 8.648   9.398  11.869 1.00 22.31 ? 57  HOH B O     1 
+HETATM 545 O O     . HOH F 2 . ? 7.243   9.901  5.808  1.00 26.34 ? 58  HOH B O     1 
+HETATM 546 O O     . HOH F 2 . ? 2.478   2.453  7.457  1.00 40.22 ? 65  HOH B O     1 
+HETATM 547 O O     . HOH F 2 . ? 4.874   12.608 12.667 1.00 30.06 ? 68  HOH B O     1 
+HETATM 548 O O     . HOH F 2 . ? 5.896   5.755  18.408 1.00 18.26 ? 71  HOH B O     1 
+HETATM 549 O O     . HOH F 2 . ? 5.684   13.141 2.428  1.00 35.18 ? 79  HOH B O     1 
+HETATM 550 O O     . HOH F 2 . ? 8.187   6.606  2.883  1.00 21.52 ? 85  HOH B O     1 
+HETATM 551 O O     . HOH F 2 . ? 9.875   5.922  9.753  1.00 30.10 ? 86  HOH B O     1 
+HETATM 552 O O     . HOH F 2 . ? 3.344   12.419 8.666  1.00 37.00 ? 89  HOH B O     1 
+HETATM 553 O O     . HOH F 2 . ? 8.986   5.834  0.182  1.00 40.59 ? 94  HOH B O     1 
+HETATM 554 O O     . HOH F 2 . ? 5.225   -1.213 1.749  1.00 25.08 ? 95  HOH B O     1 
+HETATM 555 O O     . HOH F 2 . ? 11.016  12.637 17.438 1.00 14.25 ? 98  HOH B O     1 
+HETATM 556 O O     . HOH F 2 . ? -0.995  14.983 16.685 1.00 31.30 ? 99  HOH B O     1 
+HETATM 557 O O     . HOH F 2 . ? 0.844   2.134  4.951  1.00 29.97 ? 103 HOH B O     1 
+HETATM 558 O O     . HOH F 2 . ? 5.094   1.084  14.784 1.00 37.27 ? 109 HOH B O     1 
+HETATM 559 O O     . HOH F 2 . ? 3.424   3.202  15.993 1.00 31.60 ? 111 HOH B O     1 
+HETATM 560 O O     . HOH F 2 . ? 7.812   12.180 15.541 1.00 24.51 ? 112 HOH B O     1 
+HETATM 561 O O     . HOH F 2 . ? 7.775   -1.941 2.619  1.00 28.43 ? 114 HOH B O     1 
+HETATM 562 O O     . HOH F 2 . ? 4.553   -2.204 -1.277 1.00 28.90 ? 120 HOH B O     1 
+HETATM 563 O O     . HOH F 2 . ? 9.135   2.356  -0.637 1.00 33.28 ? 121 HOH B O     1 
+HETATM 564 O O     . HOH F 2 . ? 5.192   11.878 5.251  1.00 39.92 ? 124 HOH B O     1 
+HETATM 565 O O     . HOH F 2 . ? 0.897   16.889 18.430 1.00 47.19 ? 125 HOH B O     1 
+HETATM 566 O O     . HOH F 2 . ? 3.797   5.580  -8.535 1.00 25.71 ? 133 HOH B O     1 
+HETATM 567 O O     . HOH F 2 . ? 0.857   5.231  -2.788 1.00 39.54 ? 137 HOH B O     1 
+HETATM 568 O O     . HOH G 2 . ? 4.795   18.443 37.887 1.00 8.63  ? 33  HOH C O     1 
+HETATM 569 O O     . HOH G 2 . ? 10.786  13.415 38.372 1.00 14.15 ? 39  HOH C O     1 
+HETATM 570 O O     . HOH G 2 . ? 2.382   19.214 27.468 1.00 14.64 ? 40  HOH C O     1 
+HETATM 571 O O     . HOH G 2 . ? 4.168   15.204 45.523 1.00 16.08 ? 41  HOH C O     1 
+HETATM 572 O O     . HOH G 2 . ? 5.223   9.787  37.067 1.00 22.54 ? 43  HOH C O     1 
+HETATM 573 O O     . HOH G 2 . ? 12.803  9.801  44.683 1.00 17.42 ? 44  HOH C O     1 
+HETATM 574 O O     . HOH G 2 . ? 6.378   17.057 43.192 1.00 25.29 ? 53  HOH C O     1 
+HETATM 575 O O     . HOH G 2 . ? 8.786   16.463 31.996 1.00 30.84 ? 64  HOH C O     1 
+HETATM 576 O O     . HOH G 2 . ? 3.568   16.645 42.163 1.00 36.93 ? 66  HOH C O     1 
+HETATM 577 O O     . HOH G 2 . ? 2.414   9.368  35.694 1.00 31.16 ? 67  HOH C O     1 
+HETATM 578 O O     . HOH G 2 . ? 3.787   10.122 32.842 1.00 27.77 ? 69  HOH C O     1 
+HETATM 579 O O     . HOH G 2 . ? 2.603   19.963 32.009 1.00 30.85 ? 73  HOH C O     1 
+HETATM 580 O O     . HOH G 2 . ? 7.012   12.879 30.257 1.00 18.90 ? 80  HOH C O     1 
+HETATM 581 O O     . HOH G 2 . ? 1.000   5.681  42.097 1.00 34.97 ? 84  HOH C O     1 
+HETATM 582 O O     . HOH G 2 . ? 0.520   16.706 24.625 1.00 35.75 ? 91  HOH C O     1 
+HETATM 583 O O     . HOH G 2 . ? 7.834   24.598 28.512 1.00 35.98 ? 96  HOH C O     1 
+HETATM 584 O O     . HOH G 2 . ? 4.257   21.302 39.390 1.00 36.69 ? 107 HOH C O     1 
+HETATM 585 O O     . HOH G 2 . ? 9.644   20.236 30.111 1.00 37.92 ? 108 HOH C O     1 
+HETATM 586 O O     . HOH G 2 . ? 7.084   21.703 39.564 1.00 25.62 ? 110 HOH C O     1 
+HETATM 587 O O     . HOH G 2 . ? 1.302   17.286 21.942 1.00 17.64 ? 115 HOH C O     1 
+HETATM 588 O O     . HOH G 2 . ? 3.458   18.745 40.437 1.00 41.56 ? 117 HOH C O     1 
+HETATM 589 O O     . HOH G 2 . ? -0.263  19.033 25.919 1.00 24.43 ? 122 HOH C O     1 
+HETATM 590 O O     . HOH G 2 . ? 4.523   21.667 42.378 1.00 41.90 ? 126 HOH C O     1 
+HETATM 591 O O     . HOH G 2 . ? 8.409   24.066 25.272 1.00 45.77 ? 130 HOH C O     1 
+HETATM 592 O O     . HOH G 2 . ? 6.589   20.084 17.366 1.00 48.15 ? 131 HOH C O     1 
+HETATM 593 O O     . HOH G 2 . ? 12.997  23.171 28.491 1.00 44.50 ? 132 HOH C O     1 
+HETATM 594 O O     . HOH G 2 . ? 9.297   14.014 35.782 1.00 33.26 ? 134 HOH C O     1 
+HETATM 595 O O     . HOH G 2 . ? -0.550  19.970 21.827 1.00 49.41 ? 135 HOH C O     1 
+HETATM 596 O O     . HOH G 2 . ? -2.985  20.371 23.838 1.00 37.48 ? 138 HOH C O     1 
+HETATM 597 O O     . HOH G 2 . ? 5.065   10.684 29.684 1.00 44.50 ? 140 HOH C O     1 
+HETATM 598 O O     . HOH G 2 . ? 9.859   22.385 27.584 1.00 31.95 ? 141 HOH C O     1 
+HETATM 599 O O     . HOH H 2 . ? -1.248  18.514 28.849 1.00 10.48 ? 36  HOH D O     1 
+HETATM 600 O O     . HOH H 2 . ? -2.786  16.630 24.251 1.00 13.50 ? 42  HOH D O     1 
+HETATM 601 O O     . HOH H 2 . ? 1.007   19.396 38.868 1.00 33.30 ? 45  HOH D O     1 
+HETATM 602 O O     . HOH H 2 . ? -9.532  14.531 25.938 1.00 25.77 ? 52  HOH D O     1 
+HETATM 603 O O     . HOH H 2 . ? -4.514  13.512 35.375 1.00 22.75 ? 54  HOH D O     1 
+HETATM 604 O O     . HOH H 2 . ? -2.706  12.446 20.197 1.00 18.03 ? 56  HOH D O     1 
+HETATM 605 O O     . HOH H 2 . ? -1.096  15.503 21.196 1.00 26.87 ? 59  HOH D O     1 
+HETATM 606 O O     . HOH H 2 . ? -2.183  10.301 29.395 1.00 32.88 ? 61  HOH D O     1 
+HETATM 607 O O     . HOH H 2 . ? 1.969   17.159 44.523 1.00 7.70  ? 63  HOH D O     1 
+HETATM 608 O O     . HOH H 2 . ? -4.520  10.473 26.626 1.00 26.98 ? 75  HOH D O     1 
+HETATM 609 O O     . HOH H 2 . ? -9.074  17.614 27.398 1.00 20.35 ? 78  HOH D O     1 
+HETATM 610 O O     . HOH H 2 . ? 0.693   9.243  30.743 1.00 34.56 ? 82  HOH D O     1 
+HETATM 611 O O     . HOH H 2 . ? -6.775  21.374 34.566 1.00 16.06 ? 83  HOH D O     1 
+HETATM 612 O O     . HOH H 2 . ? 1.891   19.345 35.375 1.00 26.67 ? 88  HOH D O     1 
+HETATM 613 O O     . HOH H 2 . ? -3.828  8.295  24.745 1.00 44.04 ? 90  HOH D O     1 
+HETATM 614 O O     . HOH H 2 . ? -0.134  10.245 33.643 1.00 22.45 ? 92  HOH D O     1 
+HETATM 615 O O     . HOH H 2 . ? -2.547  11.095 36.374 1.00 28.99 ? 93  HOH D O     1 
+HETATM 616 O O     . HOH H 2 . ? -7.826  20.802 31.775 1.00 23.47 ? 97  HOH D O     1 
+HETATM 617 O O     . HOH H 2 . ? -4.533  21.149 46.388 1.00 16.46 ? 102 HOH D O     1 
+HETATM 618 O O     . HOH H 2 . ? -5.425  19.786 43.498 1.00 30.97 ? 104 HOH D O     1 
+HETATM 619 O O     . HOH H 2 . ? 0.814   20.456 29.662 1.00 32.92 ? 106 HOH D O     1 
+HETATM 620 O O     . HOH H 2 . ? -3.158  8.144  27.922 1.00 31.72 ? 113 HOH D O     1 
+HETATM 621 O O     . HOH H 2 . ? -2.587  5.805  26.735 1.00 37.06 ? 116 HOH D O     1 
+HETATM 622 O O     . HOH H 2 . ? 0.296   21.080 33.659 1.00 16.52 ? 118 HOH D O     1 
+HETATM 623 O O     . HOH H 2 . ? -11.414 14.991 23.768 1.00 41.41 ? 123 HOH D O     1 
+HETATM 624 O O     . HOH H 2 . ? 0.641   20.367 48.289 1.00 44.53 ? 128 HOH D O     1 
+HETATM 625 O O     . HOH H 2 . ? -5.080  6.742  29.896 1.00 30.12 ? 136 HOH D O     1 
+HETATM 626 O O     . HOH H 2 . ? -7.594  16.394 22.514 1.00 27.70 ? 142 HOH D O     1 
+# 
+loop_
+_pdbx_poly_seq_scheme.asym_id 
+_pdbx_poly_seq_scheme.entity_id 
+_pdbx_poly_seq_scheme.seq_id 
+_pdbx_poly_seq_scheme.mon_id 
+_pdbx_poly_seq_scheme.ndb_seq_num 
+_pdbx_poly_seq_scheme.pdb_seq_num 
+_pdbx_poly_seq_scheme.auth_seq_num 
+_pdbx_poly_seq_scheme.pdb_mon_id 
+_pdbx_poly_seq_scheme.auth_mon_id 
+_pdbx_poly_seq_scheme.pdb_strand_id 
+_pdbx_poly_seq_scheme.pdb_ins_code 
+_pdbx_poly_seq_scheme.hetero 
+A 1 1 GPN 1 1  1  GPN GPN A . n 
+A 1 2 OPN 2 2  2  OPN BPN A . n 
+A 1 3 APN 3 3  3  APN APN A . n 
+A 1 4 TPN 4 4  4  TPN TPN A . n 
+A 1 5 APN 5 5  5  APN APN A . n 
+A 1 6 CPN 6 6  6  CPN CPN A . n 
+A 1 7 LYS 7 7  7  LYS LYS A . n 
+A 1 8 NH2 8 8  8  NH2 NH2 A . n 
+B 1 1 GPN 1 9  9  GPN GPN B . n 
+B 1 2 OPN 2 10 10 OPN BPN B . n 
+B 1 3 APN 3 11 11 APN APN B . n 
+B 1 4 TPN 4 12 12 TPN TPN B . n 
+B 1 5 APN 5 13 13 APN APN B . n 
+B 1 6 CPN 6 14 14 CPN CPN B . n 
+B 1 7 LYS 7 15 15 LYS LYS B . n 
+B 1 8 NH2 8 16 16 NH2 NH2 B . n 
+C 1 1 GPN 1 17 17 GPN GPN C . n 
+C 1 2 OPN 2 18 18 OPN BPN C . n 
+C 1 3 APN 3 19 19 APN APN C . n 
+C 1 4 TPN 4 20 20 TPN TPN C . n 
+C 1 5 APN 5 21 21 APN APN C . n 
+C 1 6 CPN 6 22 22 CPN CPN C . n 
+C 1 7 LYS 7 23 23 LYS LYS C . n 
+C 1 8 NH2 8 24 24 NH2 NH2 C . n 
+D 1 1 GPN 1 25 25 GPN GPN D . n 
+D 1 2 OPN 2 26 26 OPN BPN D . n 
+D 1 3 APN 3 27 27 APN APN D . n 
+D 1 4 TPN 4 28 28 TPN TPN D . n 
+D 1 5 APN 5 29 29 APN APN D . n 
+D 1 6 CPN 6 30 30 CPN CPN D . n 
+D 1 7 LYS 7 31 31 LYS LYS D . n 
+D 1 8 NH2 8 32 32 NH2 NH2 D . n 
+# 
+loop_
+_pdbx_nonpoly_scheme.asym_id 
+_pdbx_nonpoly_scheme.entity_id 
+_pdbx_nonpoly_scheme.mon_id 
+_pdbx_nonpoly_scheme.ndb_seq_num 
+_pdbx_nonpoly_scheme.pdb_seq_num 
+_pdbx_nonpoly_scheme.auth_seq_num 
+_pdbx_nonpoly_scheme.pdb_mon_id 
+_pdbx_nonpoly_scheme.auth_mon_id 
+_pdbx_nonpoly_scheme.pdb_strand_id 
+_pdbx_nonpoly_scheme.pdb_ins_code 
+E 2 HOH 1  35  35  HOH HOH A . 
+E 2 HOH 2  46  46  HOH HOH A . 
+E 2 HOH 3  48  48  HOH HOH A . 
+E 2 HOH 4  49  49  HOH HOH A . 
+E 2 HOH 5  55  55  HOH HOH A . 
+E 2 HOH 6  60  60  HOH HOH A . 
+E 2 HOH 7  62  62  HOH HOH A . 
+E 2 HOH 8  70  70  HOH HOH A . 
+E 2 HOH 9  72  72  HOH HOH A . 
+E 2 HOH 10 74  74  HOH HOH A . 
+E 2 HOH 11 76  76  HOH HOH A . 
+E 2 HOH 12 77  77  HOH HOH A . 
+E 2 HOH 13 81  81  HOH HOH A . 
+E 2 HOH 14 87  87  HOH HOH A . 
+E 2 HOH 15 100 100 HOH HOH A . 
+E 2 HOH 16 101 101 HOH HOH A . 
+E 2 HOH 17 105 105 HOH HOH A . 
+E 2 HOH 18 119 119 HOH HOH A . 
+E 2 HOH 19 127 127 HOH HOH A . 
+E 2 HOH 20 129 129 HOH HOH A . 
+E 2 HOH 21 139 139 HOH HOH A . 
+F 2 HOH 1  34  34  HOH HOH B . 
+F 2 HOH 2  37  37  HOH HOH B . 
+F 2 HOH 3  38  38  HOH HOH B . 
+F 2 HOH 4  47  47  HOH HOH B . 
+F 2 HOH 5  50  50  HOH HOH B . 
+F 2 HOH 6  51  51  HOH HOH B . 
+F 2 HOH 7  57  57  HOH HOH B . 
+F 2 HOH 8  58  58  HOH HOH B . 
+F 2 HOH 9  65  65  HOH HOH B . 
+F 2 HOH 10 68  68  HOH HOH B . 
+F 2 HOH 11 71  71  HOH HOH B . 
+F 2 HOH 12 79  79  HOH HOH B . 
+F 2 HOH 13 85  85  HOH HOH B . 
+F 2 HOH 14 86  86  HOH HOH B . 
+F 2 HOH 15 89  89  HOH HOH B . 
+F 2 HOH 16 94  94  HOH HOH B . 
+F 2 HOH 17 95  95  HOH HOH B . 
+F 2 HOH 18 98  98  HOH HOH B . 
+F 2 HOH 19 99  99  HOH HOH B . 
+F 2 HOH 20 103 103 HOH HOH B . 
+F 2 HOH 21 109 109 HOH HOH B . 
+F 2 HOH 22 111 111 HOH HOH B . 
+F 2 HOH 23 112 112 HOH HOH B . 
+F 2 HOH 24 114 114 HOH HOH B . 
+F 2 HOH 25 120 120 HOH HOH B . 
+F 2 HOH 26 121 121 HOH HOH B . 
+F 2 HOH 27 124 124 HOH HOH B . 
+F 2 HOH 28 125 125 HOH HOH B . 
+F 2 HOH 29 133 133 HOH HOH B . 
+F 2 HOH 30 137 137 HOH HOH B . 
+G 2 HOH 1  33  33  HOH HOH C . 
+G 2 HOH 2  39  39  HOH HOH C . 
+G 2 HOH 3  40  40  HOH HOH C . 
+G 2 HOH 4  41  41  HOH HOH C . 
+G 2 HOH 5  43  43  HOH HOH C . 
+G 2 HOH 6  44  44  HOH HOH C . 
+G 2 HOH 7  53  53  HOH HOH C . 
+G 2 HOH 8  64  64  HOH HOH C . 
+G 2 HOH 9  66  66  HOH HOH C . 
+G 2 HOH 10 67  67  HOH HOH C . 
+G 2 HOH 11 69  69  HOH HOH C . 
+G 2 HOH 12 73  73  HOH HOH C . 
+G 2 HOH 13 80  80  HOH HOH C . 
+G 2 HOH 14 84  84  HOH HOH C . 
+G 2 HOH 15 91  91  HOH HOH C . 
+G 2 HOH 16 96  96  HOH HOH C . 
+G 2 HOH 17 107 107 HOH HOH C . 
+G 2 HOH 18 108 108 HOH HOH C . 
+G 2 HOH 19 110 110 HOH HOH C . 
+G 2 HOH 20 115 115 HOH HOH C . 
+G 2 HOH 21 117 117 HOH HOH C . 
+G 2 HOH 22 122 122 HOH HOH C . 
+G 2 HOH 23 126 126 HOH HOH C . 
+G 2 HOH 24 130 130 HOH HOH C . 
+G 2 HOH 25 131 131 HOH HOH C . 
+G 2 HOH 26 132 132 HOH HOH C . 
+G 2 HOH 27 134 134 HOH HOH C . 
+G 2 HOH 28 135 135 HOH HOH C . 
+G 2 HOH 29 138 138 HOH HOH C . 
+G 2 HOH 30 140 140 HOH HOH C . 
+G 2 HOH 31 141 141 HOH HOH C . 
+H 2 HOH 1  36  36  HOH HOH D . 
+H 2 HOH 2  42  42  HOH HOH D . 
+H 2 HOH 3  45  45  HOH HOH D . 
+H 2 HOH 4  52  52  HOH HOH D . 
+H 2 HOH 5  54  54  HOH HOH D . 
+H 2 HOH 6  56  56  HOH HOH D . 
+H 2 HOH 7  59  59  HOH HOH D . 
+H 2 HOH 8  61  61  HOH HOH D . 
+H 2 HOH 9  63  63  HOH HOH D . 
+H 2 HOH 10 75  75  HOH HOH D . 
+H 2 HOH 11 78  78  HOH HOH D . 
+H 2 HOH 12 82  82  HOH HOH D . 
+H 2 HOH 13 83  83  HOH HOH D . 
+H 2 HOH 14 88  88  HOH HOH D . 
+H 2 HOH 15 90  90  HOH HOH D . 
+H 2 HOH 16 92  92  HOH HOH D . 
+H 2 HOH 17 93  93  HOH HOH D . 
+H 2 HOH 18 97  97  HOH HOH D . 
+H 2 HOH 19 102 102 HOH HOH D . 
+H 2 HOH 20 104 104 HOH HOH D . 
+H 2 HOH 21 106 106 HOH HOH D . 
+H 2 HOH 22 113 113 HOH HOH D . 
+H 2 HOH 23 116 116 HOH HOH D . 
+H 2 HOH 24 118 118 HOH HOH D . 
+H 2 HOH 25 123 123 HOH HOH D . 
+H 2 HOH 26 128 128 HOH HOH D . 
+H 2 HOH 27 136 136 HOH HOH D . 
+H 2 HOH 28 142 142 HOH HOH D . 
+# 
+loop_
+_pdbx_struct_mod_residue.id 
+_pdbx_struct_mod_residue.label_asym_id 
+_pdbx_struct_mod_residue.label_comp_id 
+_pdbx_struct_mod_residue.label_seq_id 
+_pdbx_struct_mod_residue.auth_asym_id 
+_pdbx_struct_mod_residue.auth_comp_id 
+_pdbx_struct_mod_residue.auth_seq_id 
+_pdbx_struct_mod_residue.PDB_ins_code 
+_pdbx_struct_mod_residue.parent_comp_id 
+_pdbx_struct_mod_residue.details 
+1  A GPN 1 A GPN 1  ? DG ? 
+2  A APN 3 A APN 3  ? DA ? 
+3  A TPN 4 A TPN 4  ? DT ? 
+4  A APN 5 A APN 5  ? DA ? 
+5  A CPN 6 A CPN 6  ? DC ? 
+6  B GPN 1 B GPN 9  ? DG ? 
+7  B APN 3 B APN 11 ? DA ? 
+8  B TPN 4 B TPN 12 ? DT ? 
+9  B APN 5 B APN 13 ? DA ? 
+10 B CPN 6 B CPN 14 ? DC ? 
+11 C GPN 1 C GPN 17 ? DG ? 
+12 C APN 3 C APN 19 ? DA ? 
+13 C TPN 4 C TPN 20 ? DT ? 
+14 C APN 5 C APN 21 ? DA ? 
+15 C CPN 6 C CPN 22 ? DC ? 
+16 D GPN 1 D GPN 25 ? DG ? 
+17 D APN 3 D APN 27 ? DA ? 
+18 D TPN 4 D TPN 28 ? DT ? 
+19 D APN 5 D APN 29 ? DA ? 
+20 D CPN 6 D CPN 30 ? DC ? 
+# 
+loop_
+_pdbx_struct_assembly.id 
+_pdbx_struct_assembly.details 
+_pdbx_struct_assembly.method_details 
+_pdbx_struct_assembly.oligomeric_details 
+_pdbx_struct_assembly.oligomeric_count 
+1 author_defined_assembly ? dimeric 2 
+2 author_defined_assembly ? dimeric 2 
+# 
+loop_
+_pdbx_struct_assembly_gen.assembly_id 
+_pdbx_struct_assembly_gen.oper_expression 
+_pdbx_struct_assembly_gen.asym_id_list 
+1 1 A,B,E,F 
+2 1 C,D,G,H 
+# 
+_pdbx_struct_oper_list.id                   1 
+_pdbx_struct_oper_list.type                 'identity operation' 
+_pdbx_struct_oper_list.name                 1_555 
+_pdbx_struct_oper_list.symmetry_operation   x,y,z 
+_pdbx_struct_oper_list.matrix[1][1]         1.0000000000 
+_pdbx_struct_oper_list.matrix[1][2]         0.0000000000 
+_pdbx_struct_oper_list.matrix[1][3]         0.0000000000 
+_pdbx_struct_oper_list.vector[1]            0.0000000000 
+_pdbx_struct_oper_list.matrix[2][1]         0.0000000000 
+_pdbx_struct_oper_list.matrix[2][2]         1.0000000000 
+_pdbx_struct_oper_list.matrix[2][3]         0.0000000000 
+_pdbx_struct_oper_list.vector[2]            0.0000000000 
+_pdbx_struct_oper_list.matrix[3][1]         0.0000000000 
+_pdbx_struct_oper_list.matrix[3][2]         0.0000000000 
+_pdbx_struct_oper_list.matrix[3][3]         1.0000000000 
+_pdbx_struct_oper_list.vector[3]            0.0000000000 
+# 
+loop_
+_pdbx_audit_revision_history.ordinal 
+_pdbx_audit_revision_history.data_content_type 
+_pdbx_audit_revision_history.major_revision 
+_pdbx_audit_revision_history.minor_revision 
+_pdbx_audit_revision_history.revision_date 
+1 'Structure model' 1 0 2001-07-26 
+2 'Structure model' 1 1 2008-04-27 
+3 'Structure model' 1 2 2011-07-13 
+4 'Structure model' 1 3 2023-08-09 
+5 'Structure model' 2 0 2023-11-15 
+# 
+_pdbx_audit_revision_details.ordinal             1 
+_pdbx_audit_revision_details.revision_ordinal    1 
+_pdbx_audit_revision_details.data_content_type   'Structure model' 
+_pdbx_audit_revision_details.provider            repository 
+_pdbx_audit_revision_details.type                'Initial release' 
+_pdbx_audit_revision_details.description         ? 
+_pdbx_audit_revision_details.details             ? 
+# 
+loop_
+_pdbx_audit_revision_group.ordinal 
+_pdbx_audit_revision_group.revision_ordinal 
+_pdbx_audit_revision_group.data_content_type 
+_pdbx_audit_revision_group.group 
+1  2 'Structure model' 'Version format compliance' 
+2  3 'Structure model' 'Non-polymer description'   
+3  3 'Structure model' 'Version format compliance' 
+4  4 'Structure model' 'Data collection'           
+5  4 'Structure model' 'Database references'       
+6  4 'Structure model' 'Derived calculations'      
+7  4 'Structure model' 'Refinement description'    
+8  5 'Structure model' 'Atomic model'              
+9  5 'Structure model' 'Data collection'           
+10 5 'Structure model' 'Derived calculations'      
+# 
+loop_
+_pdbx_audit_revision_category.ordinal 
+_pdbx_audit_revision_category.revision_ordinal 
+_pdbx_audit_revision_category.data_content_type 
+_pdbx_audit_revision_category.category 
+1  4 'Structure model' chem_comp_atom                
+2  4 'Structure model' chem_comp_bond                
+3  4 'Structure model' database_2                    
+4  4 'Structure model' diffrn_source                 
+5  4 'Structure model' pdbx_initial_refinement_model 
+6  4 'Structure model' struct_conn                   
+7  4 'Structure model' struct_site                   
+8  5 'Structure model' atom_site                     
+9  5 'Structure model' chem_comp_atom                
+10 5 'Structure model' chem_comp_bond                
+11 5 'Structure model' struct_conn                   
+# 
+loop_
+_pdbx_audit_revision_item.ordinal 
+_pdbx_audit_revision_item.revision_ordinal 
+_pdbx_audit_revision_item.data_content_type 
+_pdbx_audit_revision_item.item 
+1  4 'Structure model' '_database_2.pdbx_DOI'                 
+2  4 'Structure model' '_database_2.pdbx_database_accession'  
+3  4 'Structure model' '_diffrn_source.pdbx_synchrotron_site' 
+4  4 'Structure model' '_struct_conn.pdbx_leaving_atom_flag'  
+5  4 'Structure model' '_struct_site.pdbx_auth_asym_id'       
+6  4 'Structure model' '_struct_site.pdbx_auth_comp_id'       
+7  4 'Structure model' '_struct_site.pdbx_auth_seq_id'        
+8  5 'Structure model' '_atom_site.auth_atom_id'              
+9  5 'Structure model' '_atom_site.label_atom_id'             
+10 5 'Structure model' '_chem_comp_atom.atom_id'              
+11 5 'Structure model' '_chem_comp_bond.atom_id_1'            
+12 5 'Structure model' '_chem_comp_bond.atom_id_2'            
+13 5 'Structure model' '_struct_conn.pdbx_leaving_atom_flag'  
+14 5 'Structure model' '_struct_conn.ptnr1_label_atom_id'     
+15 5 'Structure model' '_struct_conn.ptnr2_label_atom_id'     
+# 
+loop_
+_software.name 
+_software.classification 
+_software.version 
+_software.citation_id 
+_software.pdbx_ordinal 
+DENZO     'data reduction' .     ? 1 
+SCALEPACK 'data scaling'   .     ? 2 
+AMoRE     phasing          .     ? 3 
+X-PLOR    refinement       3.851 ? 4 
+# 
+_pdbx_database_remark.id     300 
+_pdbx_database_remark.text   
+;
+BIOMOLECULE: 1,2
+THIS ENTRY CONTAINS THE CRYSTALLOGRAPHIC ASYMMETRIC UNIT
+WHICH CONSISTS OF 4 CHAIN(S). SEE REMARK 350 FOR
+INFORMATION ON GENERATING THE BIOLOGICAL MOLECULE(S).
+CHAINS A AND B BUILD A RIGHT-HANDED PNA DOUBLE HELIX
+AND CHAINS C AND D BUILD A LEFT-HANDED DOUBLE HELIX.
+;
+# 
+_pdbx_validate_symm_contact.id                1 
+_pdbx_validate_symm_contact.PDB_model_num     1 
+_pdbx_validate_symm_contact.auth_atom_id_1    O 
+_pdbx_validate_symm_contact.auth_asym_id_1    D 
+_pdbx_validate_symm_contact.auth_comp_id_1    LYS 
+_pdbx_validate_symm_contact.auth_seq_id_1     31 
+_pdbx_validate_symm_contact.PDB_ins_code_1    ? 
+_pdbx_validate_symm_contact.label_alt_id_1    ? 
+_pdbx_validate_symm_contact.site_symmetry_1   1_555 
+_pdbx_validate_symm_contact.auth_atom_id_2    O 
+_pdbx_validate_symm_contact.auth_asym_id_2    A 
+_pdbx_validate_symm_contact.auth_comp_id_2    HOH 
+_pdbx_validate_symm_contact.auth_seq_id_2     129 
+_pdbx_validate_symm_contact.PDB_ins_code_2    ? 
+_pdbx_validate_symm_contact.label_alt_id_2    ? 
+_pdbx_validate_symm_contact.site_symmetry_2   1_556 
+_pdbx_validate_symm_contact.dist              2.18 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.pdbx_ordinal 
+APN "C8'"  C N N 1   
+APN "C7'"  C N N 2   
+APN "O7'"  O N N 3   
+APN "C5'"  C N N 4   
+APN C      C N N 5   
+APN O      O N N 6   
+APN OXT    O N N 7   
+APN "N4'"  N N N 8   
+APN "C3'"  C N N 9   
+APN "C2'"  C N N 10  
+APN N      N N N 11  
+APN N9     N Y N 12  
+APN C8     C Y N 13  
+APN N7     N Y N 14  
+APN C5     C Y N 15  
+APN C6     C Y N 16  
+APN N6     N N N 17  
+APN N1     N Y N 18  
+APN C2     C Y N 19  
+APN N3     N Y N 20  
+APN C4     C Y N 21  
+APN "H8'1" H N N 22  
+APN "H8'2" H N N 23  
+APN "H5'1" H N N 24  
+APN "H5'2" H N N 25  
+APN HXT    H N N 26  
+APN "H3'1" H N N 27  
+APN "H3'2" H N N 28  
+APN "H2'1" H N N 29  
+APN "H2'2" H N N 30  
+APN H      H N N 31  
+APN H2     H N N 32  
+APN H3     H N N 33  
+APN H8     H N N 34  
+APN HN61   H N N 35  
+APN HN62   H N N 36  
+APN H21    H N N 37  
+CPN "C8'"  C N N 38  
+CPN "C7'"  C N N 39  
+CPN "O7'"  O N N 40  
+CPN "C5'"  C N N 41  
+CPN C      C N N 42  
+CPN O      O N N 43  
+CPN OXT    O N N 44  
+CPN "N4'"  N N N 45  
+CPN "C3'"  C N N 46  
+CPN "C2'"  C N N 47  
+CPN N      N N N 48  
+CPN N1     N N N 49  
+CPN C2     C N N 50  
+CPN N3     N N N 51  
+CPN C4     C N N 52  
+CPN C5     C N N 53  
+CPN C6     C N N 54  
+CPN O2     O N N 55  
+CPN N4     N N N 56  
+CPN "H8'1" H N N 57  
+CPN "H8'2" H N N 58  
+CPN "H5'1" H N N 59  
+CPN "H5'2" H N N 60  
+CPN HXT    H N N 61  
+CPN "H3'1" H N N 62  
+CPN "H3'2" H N N 63  
+CPN "H2'1" H N N 64  
+CPN "H2'2" H N N 65  
+CPN H      H N N 66  
+CPN H2     H N N 67  
+CPN H3     H N N 68  
+CPN H5     H N N 69  
+CPN H6     H N N 70  
+CPN HN41   H N N 71  
+CPN HN42   H N N 72  
+GPN "C8'"  C N N 73  
+GPN "C7'"  C N N 74  
+GPN "O7'"  O N N 75  
+GPN "C5'"  C N N 76  
+GPN C      C N N 77  
+GPN O      O N N 78  
+GPN OXT    O N N 79  
+GPN "N4'"  N N N 80  
+GPN "C3'"  C N N 81  
+GPN "C2'"  C N N 82  
+GPN N      N N N 83  
+GPN N9     N Y N 84  
+GPN C8     C Y N 85  
+GPN N7     N Y N 86  
+GPN C5     C Y N 87  
+GPN C6     C N N 88  
+GPN O6     O N N 89  
+GPN N1     N N N 90  
+GPN C2     C N N 91  
+GPN N2     N N N 92  
+GPN N3     N N N 93  
+GPN C4     C Y N 94  
+GPN "H8'1" H N N 95  
+GPN "H8'2" H N N 96  
+GPN "H5'1" H N N 97  
+GPN "H5'2" H N N 98  
+GPN HXT    H N N 99  
+GPN "H3'1" H N N 100 
+GPN "H3'2" H N N 101 
+GPN "H2'1" H N N 102 
+GPN "H2'2" H N N 103 
+GPN H      H N N 104 
+GPN H2     H N N 105 
+GPN H3     H N N 106 
+GPN H8     H N N 107 
+GPN HN1    H N N 108 
+GPN HN21   H N N 109 
+GPN HN22   H N N 110 
+HOH O      O N N 111 
+HOH H1     H N N 112 
+HOH H2     H N N 113 
+LYS N      N N N 114 
+LYS CA     C N S 115 
+LYS C      C N N 116 
+LYS O      O N N 117 
+LYS CB     C N N 118 
+LYS CG     C N N 119 
+LYS CD     C N N 120 
+LYS CE     C N N 121 
+LYS NZ     N N N 122 
+LYS OXT    O N N 123 
+LYS H      H N N 124 
+LYS H2     H N N 125 
+LYS HA     H N N 126 
+LYS HB2    H N N 127 
+LYS HB3    H N N 128 
+LYS HG2    H N N 129 
+LYS HG3    H N N 130 
+LYS HD2    H N N 131 
+LYS HD3    H N N 132 
+LYS HE2    H N N 133 
+LYS HE3    H N N 134 
+LYS HZ1    H N N 135 
+LYS HZ2    H N N 136 
+LYS HZ3    H N N 137 
+LYS HXT    H N N 138 
+NH2 N      N N N 139 
+NH2 HN1    H N N 140 
+NH2 HN2    H N N 141 
+OPN "N1'"  N N N 142 
+OPN "C2'"  C N N 143 
+OPN "C3'"  C N N 144 
+OPN "N4'"  N N N 145 
+OPN "C5'"  C N N 146 
+OPN "C'"   C N N 147 
+OPN "O1'"  O N N 148 
+OPN "C7'"  C N N 149 
+OPN "O7'"  O N N 150 
+OPN "C8'"  C N N 151 
+OPN C1     C Y N 152 
+OPN C6     C Y N 153 
+OPN C2     C Y N 154 
+OPN O2     O N N 155 
+OPN N3     N Y N 156 
+OPN C4     C Y N 157 
+OPN C5     C Y N 158 
+OPN C7     C Y N 159 
+OPN C8     C Y N 160 
+OPN C9     C Y N 161 
+OPN N10    N Y N 162 
+OPN OXT    O N N 163 
+OPN "H1'1" H N N 164 
+OPN "H1'2" H N N 165 
+OPN "H1'3" H N N 166 
+OPN "H2'1" H N N 167 
+OPN "H2'2" H N N 168 
+OPN "H3'1" H N N 169 
+OPN "H3'2" H N N 170 
+OPN "H5'1" H N N 171 
+OPN "H5'2" H N N 172 
+OPN "H8'1" H N N 173 
+OPN "H8'2" H N N 174 
+OPN H6     H N N 175 
+OPN HN3    H N N 176 
+OPN H7     H N N 177 
+OPN H8     H N N 178 
+OPN H9     H N N 179 
+OPN HXT    H N N 180 
+TPN "C8'"  C N N 181 
+TPN "C7'"  C N N 182 
+TPN "O7'"  O N N 183 
+TPN "C5'"  C N N 184 
+TPN C      C N N 185 
+TPN O      O N N 186 
+TPN OXT    O N N 187 
+TPN "N4'"  N N N 188 
+TPN "C3'"  C N N 189 
+TPN "C2'"  C N N 190 
+TPN N      N N N 191 
+TPN N1     N N N 192 
+TPN C6     C N N 193 
+TPN C2     C N N 194 
+TPN O2     O N N 195 
+TPN N3     N N N 196 
+TPN C4     C N N 197 
+TPN O4     O N N 198 
+TPN C5     C N N 199 
+TPN C5M    C N N 200 
+TPN "H8'1" H N N 201 
+TPN "H8'2" H N N 202 
+TPN "H5'1" H N N 203 
+TPN "H5'2" H N N 204 
+TPN HXT    H N N 205 
+TPN "H3'1" H N N 206 
+TPN "H3'2" H N N 207 
+TPN "H2'1" H N N 208 
+TPN "H2'2" H N N 209 
+TPN H      H N N 210 
+TPN H2     H N N 211 
+TPN H3     H N N 212 
+TPN H6     H N N 213 
+TPN HN3    H N N 214 
+TPN HM51   H N N 215 
+TPN HM52   H N N 216 
+TPN HM53   H N N 217 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+APN "C8'" "C7'"  sing N N 1   
+APN "C8'" N9     sing N N 2   
+APN "C8'" "H8'1" sing N N 3   
+APN "C8'" "H8'2" sing N N 4   
+APN "C7'" "O7'"  doub N N 5   
+APN "C7'" "N4'"  sing N N 6   
+APN "C5'" C      sing N N 7   
+APN "C5'" "N4'"  sing N N 8   
+APN "C5'" "H5'1" sing N N 9   
+APN "C5'" "H5'2" sing N N 10  
+APN C     O      doub N N 11  
+APN C     OXT    sing N N 12  
+APN OXT   HXT    sing N N 13  
+APN "N4'" "C3'"  sing N N 14  
+APN "C3'" "C2'"  sing N N 15  
+APN "C3'" "H3'1" sing N N 16  
+APN "C3'" "H3'2" sing N N 17  
+APN "C2'" N      sing N N 18  
+APN "C2'" "H2'1" sing N N 19  
+APN "C2'" "H2'2" sing N N 20  
+APN N     H      sing N N 21  
+APN N     H2     sing N N 22  
+APN N     H3     sing N N 23  
+APN N9    C8     sing Y N 24  
+APN N9    C4     sing Y N 25  
+APN C8    N7     doub Y N 26  
+APN C8    H8     sing N N 27  
+APN N7    C5     sing Y N 28  
+APN C5    C6     sing Y N 29  
+APN C5    C4     doub Y N 30  
+APN C6    N6     sing N N 31  
+APN C6    N1     doub Y N 32  
+APN N6    HN61   sing N N 33  
+APN N6    HN62   sing N N 34  
+APN N1    C2     sing Y N 35  
+APN C2    N3     doub Y N 36  
+APN C2    H21    sing N N 37  
+APN N3    C4     sing Y N 38  
+CPN "C8'" "C7'"  sing N N 39  
+CPN "C8'" N1     sing N N 40  
+CPN "C8'" "H8'1" sing N N 41  
+CPN "C8'" "H8'2" sing N N 42  
+CPN "C7'" "O7'"  doub N N 43  
+CPN "C7'" "N4'"  sing N N 44  
+CPN "C5'" C      sing N N 45  
+CPN "C5'" "N4'"  sing N N 46  
+CPN "C5'" "H5'1" sing N N 47  
+CPN "C5'" "H5'2" sing N N 48  
+CPN C     O      doub N N 49  
+CPN C     OXT    sing N N 50  
+CPN OXT   HXT    sing N N 51  
+CPN "N4'" "C3'"  sing N N 52  
+CPN "C3'" "C2'"  sing N N 53  
+CPN "C3'" "H3'1" sing N N 54  
+CPN "C3'" "H3'2" sing N N 55  
+CPN "C2'" N      sing N N 56  
+CPN "C2'" "H2'1" sing N N 57  
+CPN "C2'" "H2'2" sing N N 58  
+CPN N     H      sing N N 59  
+CPN N     H2     sing N N 60  
+CPN N     H3     sing N N 61  
+CPN N1    C2     sing N N 62  
+CPN N1    C6     sing N N 63  
+CPN C2    N3     sing N N 64  
+CPN C2    O2     doub N N 65  
+CPN N3    C4     doub N N 66  
+CPN C4    C5     sing N N 67  
+CPN C4    N4     sing N N 68  
+CPN C5    C6     doub N N 69  
+CPN C5    H5     sing N N 70  
+CPN C6    H6     sing N N 71  
+CPN N4    HN41   sing N N 72  
+CPN N4    HN42   sing N N 73  
+GPN "C8'" "C7'"  sing N N 74  
+GPN "C8'" N9     sing N N 75  
+GPN "C8'" "H8'1" sing N N 76  
+GPN "C8'" "H8'2" sing N N 77  
+GPN "C7'" "O7'"  doub N N 78  
+GPN "C7'" "N4'"  sing N N 79  
+GPN "C5'" C      sing N N 80  
+GPN "C5'" "N4'"  sing N N 81  
+GPN "C5'" "H5'1" sing N N 82  
+GPN "C5'" "H5'2" sing N N 83  
+GPN C     O      doub N N 84  
+GPN C     OXT    sing N N 85  
+GPN OXT   HXT    sing N N 86  
+GPN "N4'" "C3'"  sing N N 87  
+GPN "C3'" "C2'"  sing N N 88  
+GPN "C3'" "H3'1" sing N N 89  
+GPN "C3'" "H3'2" sing N N 90  
+GPN "C2'" N      sing N N 91  
+GPN "C2'" "H2'1" sing N N 92  
+GPN "C2'" "H2'2" sing N N 93  
+GPN N     H      sing N N 94  
+GPN N     H2     sing N N 95  
+GPN N     H3     sing N N 96  
+GPN N9    C8     sing Y N 97  
+GPN N9    C4     sing Y N 98  
+GPN C8    N7     doub Y N 99  
+GPN C8    H8     sing N N 100 
+GPN N7    C5     sing Y N 101 
+GPN C5    C6     sing N N 102 
+GPN C5    C4     doub Y N 103 
+GPN C6    O6     doub N N 104 
+GPN C6    N1     sing N N 105 
+GPN N1    C2     sing N N 106 
+GPN N1    HN1    sing N N 107 
+GPN C2    N2     sing N N 108 
+GPN C2    N3     doub N N 109 
+GPN N2    HN21   sing N N 110 
+GPN N2    HN22   sing N N 111 
+GPN N3    C4     sing N N 112 
+HOH O     H1     sing N N 113 
+HOH O     H2     sing N N 114 
+LYS N     CA     sing N N 115 
+LYS N     H      sing N N 116 
+LYS N     H2     sing N N 117 
+LYS CA    C      sing N N 118 
+LYS CA    CB     sing N N 119 
+LYS CA    HA     sing N N 120 
+LYS C     O      doub N N 121 
+LYS C     OXT    sing N N 122 
+LYS CB    CG     sing N N 123 
+LYS CB    HB2    sing N N 124 
+LYS CB    HB3    sing N N 125 
+LYS CG    CD     sing N N 126 
+LYS CG    HG2    sing N N 127 
+LYS CG    HG3    sing N N 128 
+LYS CD    CE     sing N N 129 
+LYS CD    HD2    sing N N 130 
+LYS CD    HD3    sing N N 131 
+LYS CE    NZ     sing N N 132 
+LYS CE    HE2    sing N N 133 
+LYS CE    HE3    sing N N 134 
+LYS NZ    HZ1    sing N N 135 
+LYS NZ    HZ2    sing N N 136 
+LYS NZ    HZ3    sing N N 137 
+LYS OXT   HXT    sing N N 138 
+NH2 N     HN1    sing N N 139 
+NH2 N     HN2    sing N N 140 
+OPN "N1'" "C2'"  sing N N 141 
+OPN "N1'" "H1'1" sing N N 142 
+OPN "N1'" "H1'2" sing N N 143 
+OPN "N1'" "H1'3" sing N N 144 
+OPN "C2'" "C3'"  sing N N 145 
+OPN "C2'" "H2'1" sing N N 146 
+OPN "C2'" "H2'2" sing N N 147 
+OPN "C3'" "N4'"  sing N N 148 
+OPN "C3'" "H3'1" sing N N 149 
+OPN "C3'" "H3'2" sing N N 150 
+OPN "N4'" "C5'"  sing N N 151 
+OPN "N4'" "C7'"  sing N N 152 
+OPN "C5'" "C'"   sing N N 153 
+OPN "C5'" "H5'1" sing N N 154 
+OPN "C5'" "H5'2" sing N N 155 
+OPN "C'"  "O1'"  doub N N 156 
+OPN "C'"  OXT    sing N N 157 
+OPN "C7'" "O7'"  doub N N 158 
+OPN "C7'" "C8'"  sing N N 159 
+OPN "C8'" C1     sing N N 160 
+OPN "C8'" "H8'1" sing N N 161 
+OPN "C8'" "H8'2" sing N N 162 
+OPN C1    C6     doub Y N 163 
+OPN C1    C2     sing Y N 164 
+OPN C6    C5     sing Y N 165 
+OPN C6    H6     sing N N 166 
+OPN C2    O2     doub N N 167 
+OPN C2    N3     sing Y N 168 
+OPN N3    C4     sing Y N 169 
+OPN N3    HN3    sing N N 170 
+OPN C4    C5     doub Y N 171 
+OPN C4    N10    sing Y N 172 
+OPN C5    C7     sing Y N 173 
+OPN C7    C8     doub Y N 174 
+OPN C7    H7     sing N N 175 
+OPN C8    C9     sing Y N 176 
+OPN C8    H8     sing N N 177 
+OPN C9    N10    doub Y N 178 
+OPN C9    H9     sing N N 179 
+OPN OXT   HXT    sing N N 180 
+TPN "C8'" "C7'"  sing N N 181 
+TPN "C8'" N1     sing N N 182 
+TPN "C8'" "H8'1" sing N N 183 
+TPN "C8'" "H8'2" sing N N 184 
+TPN "C7'" "O7'"  doub N N 185 
+TPN "C7'" "N4'"  sing N N 186 
+TPN "C5'" C      sing N N 187 
+TPN "C5'" "N4'"  sing N N 188 
+TPN "C5'" "H5'1" sing N N 189 
+TPN "C5'" "H5'2" sing N N 190 
+TPN C     O      doub N N 191 
+TPN C     OXT    sing N N 192 
+TPN OXT   HXT    sing N N 193 
+TPN "N4'" "C3'"  sing N N 194 
+TPN "C3'" "C2'"  sing N N 195 
+TPN "C3'" "H3'1" sing N N 196 
+TPN "C3'" "H3'2" sing N N 197 
+TPN "C2'" N      sing N N 198 
+TPN "C2'" "H2'1" sing N N 199 
+TPN "C2'" "H2'2" sing N N 200 
+TPN N     H      sing N N 201 
+TPN N     H2     sing N N 202 
+TPN N     H3     sing N N 203 
+TPN N1    C6     sing N N 204 
+TPN N1    C2     sing N N 205 
+TPN C6    C5     doub N N 206 
+TPN C6    H6     sing N N 207 
+TPN C2    O2     doub N N 208 
+TPN C2    N3     sing N N 209 
+TPN N3    C4     sing N N 210 
+TPN N3    HN3    sing N N 211 
+TPN C4    O4     doub N N 212 
+TPN C4    C5     sing N N 213 
+TPN C5    C5M    sing N N 214 
+TPN C5M   HM51   sing N N 215 
+TPN C5M   HM52   sing N N 216 
+TPN C5M   HM53   sing N N 217 
+# 
+loop_
+_ndb_struct_conf_na.entry_id 
+_ndb_struct_conf_na.feature 
+1HZS 'double helix'        
+1HZS 'z-form double helix' 
+# 
+loop_
+_ndb_struct_na_base_pair.model_number 
+_ndb_struct_na_base_pair.i_label_asym_id 
+_ndb_struct_na_base_pair.i_label_comp_id 
+_ndb_struct_na_base_pair.i_label_seq_id 
+_ndb_struct_na_base_pair.i_symmetry 
+_ndb_struct_na_base_pair.j_label_asym_id 
+_ndb_struct_na_base_pair.j_label_comp_id 
+_ndb_struct_na_base_pair.j_label_seq_id 
+_ndb_struct_na_base_pair.j_symmetry 
+_ndb_struct_na_base_pair.shear 
+_ndb_struct_na_base_pair.stretch 
+_ndb_struct_na_base_pair.stagger 
+_ndb_struct_na_base_pair.buckle 
+_ndb_struct_na_base_pair.propeller 
+_ndb_struct_na_base_pair.opening 
+_ndb_struct_na_base_pair.pair_number 
+_ndb_struct_na_base_pair.pair_name 
+_ndb_struct_na_base_pair.i_auth_asym_id 
+_ndb_struct_na_base_pair.i_auth_seq_id 
+_ndb_struct_na_base_pair.i_PDB_ins_code 
+_ndb_struct_na_base_pair.j_auth_asym_id 
+_ndb_struct_na_base_pair.j_auth_seq_id 
+_ndb_struct_na_base_pair.j_PDB_ins_code 
+_ndb_struct_na_base_pair.hbond_type_28 
+_ndb_struct_na_base_pair.hbond_type_12 
+1 A GPN 1 1_555 B CPN 6 1_555 0.160  -0.118 -0.109 -1.985 -2.068  2.092  1 A_GPN1:CPN14_B  A 1  ? B 14 ? 19 1 
+1 A APN 3 1_555 B TPN 4 1_555 0.101  -0.136 0.249  5.222  -12.214 -2.164 2 A_APN3:TPN12_B  A 3  ? B 12 ? 20 1 
+1 A TPN 4 1_555 B APN 3 1_555 -0.237 -0.120 0.320  -7.999 -12.504 -2.245 3 A_TPN4:APN11_B  A 4  ? B 11 ? 20 1 
+1 A CPN 6 1_555 B GPN 1 1_555 0.157  -0.126 0.166  -5.590 -1.561  -2.408 4 A_CPN6:GPN9_B   A 6  ? B 9  ? 19 1 
+1 C CPN 6 1_555 D GPN 1 1_555 0.123  -0.199 -0.115 0.076  1.091   -4.407 5 C_CPN22:GPN25_D C 22 ? D 25 ? 19 1 
+1 C GPN 1 1_555 D CPN 6 1_555 -0.176 -0.121 -0.048 -3.755 0.114   -2.453 6 C_GPN17:CPN30_D C 17 ? D 30 ? 19 1 
+1 C APN 3 1_555 D TPN 4 1_555 -0.064 -0.173 0.133  3.799  8.516   -0.599 7 C_APN19:TPN28_D C 19 ? D 28 ? 20 1 
+1 C TPN 4 1_555 D APN 3 1_555 0.137  -0.160 0.364  -6.622 11.676  -1.541 8 C_TPN20:APN27_D C 20 ? D 27 ? 20 1 
+# 
+loop_
+_ndb_struct_na_base_pair_step.model_number 
+_ndb_struct_na_base_pair_step.i_label_asym_id_1 
+_ndb_struct_na_base_pair_step.i_label_comp_id_1 
+_ndb_struct_na_base_pair_step.i_label_seq_id_1 
+_ndb_struct_na_base_pair_step.i_symmetry_1 
+_ndb_struct_na_base_pair_step.j_label_asym_id_1 
+_ndb_struct_na_base_pair_step.j_label_comp_id_1 
+_ndb_struct_na_base_pair_step.j_label_seq_id_1 
+_ndb_struct_na_base_pair_step.j_symmetry_1 
+_ndb_struct_na_base_pair_step.i_label_asym_id_2 
+_ndb_struct_na_base_pair_step.i_label_comp_id_2 
+_ndb_struct_na_base_pair_step.i_label_seq_id_2 
+_ndb_struct_na_base_pair_step.i_symmetry_2 
+_ndb_struct_na_base_pair_step.j_label_asym_id_2 
+_ndb_struct_na_base_pair_step.j_label_comp_id_2 
+_ndb_struct_na_base_pair_step.j_label_seq_id_2 
+_ndb_struct_na_base_pair_step.j_symmetry_2 
+_ndb_struct_na_base_pair_step.shift 
+_ndb_struct_na_base_pair_step.slide 
+_ndb_struct_na_base_pair_step.rise 
+_ndb_struct_na_base_pair_step.tilt 
+_ndb_struct_na_base_pair_step.roll 
+_ndb_struct_na_base_pair_step.twist 
+_ndb_struct_na_base_pair_step.x_displacement 
+_ndb_struct_na_base_pair_step.y_displacement 
+_ndb_struct_na_base_pair_step.helical_rise 
+_ndb_struct_na_base_pair_step.inclination 
+_ndb_struct_na_base_pair_step.tip 
+_ndb_struct_na_base_pair_step.helical_twist 
+_ndb_struct_na_base_pair_step.step_number 
+_ndb_struct_na_base_pair_step.step_name 
+_ndb_struct_na_base_pair_step.i_auth_asym_id_1 
+_ndb_struct_na_base_pair_step.i_auth_seq_id_1 
+_ndb_struct_na_base_pair_step.i_PDB_ins_code_1 
+_ndb_struct_na_base_pair_step.j_auth_asym_id_1 
+_ndb_struct_na_base_pair_step.j_auth_seq_id_1 
+_ndb_struct_na_base_pair_step.j_PDB_ins_code_1 
+_ndb_struct_na_base_pair_step.i_auth_asym_id_2 
+_ndb_struct_na_base_pair_step.i_auth_seq_id_2 
+_ndb_struct_na_base_pair_step.i_PDB_ins_code_2 
+_ndb_struct_na_base_pair_step.j_auth_asym_id_2 
+_ndb_struct_na_base_pair_step.j_auth_seq_id_2 
+_ndb_struct_na_base_pair_step.j_PDB_ins_code_2 
+1 A APN 3 1_555 B TPN 4 1_555 A TPN 4 1_555 B APN 3 1_555 -0.172 -2.842 3.571 -1.340 -2.041 23.278  -6.223 -0.091 3.806 -5.041 
+3.310  23.404  1 AA_APN3TPN4:APN11TPN12_BB   A 3  ? B 12 ? A 4  ? B 11 ? 
+1 A CPN 6 1_555 B GPN 1 1_555 C CPN 6 1_555 D GPN 1 1_555 -3.562 3.118  3.056 -0.396 -0.652 177.558 1.560  1.782  3.056 -0.326 
+0.198  177.558 2 AC_CPN6CPN22:GPN25GPN9_DB   A 6  ? B 9  ? C 22 ? D 25 ? 
+1 C APN 3 1_555 D TPN 4 1_555 C TPN 4 1_555 D APN 3 1_555 -0.239 -2.705 3.534 -0.768 2.735  -24.064 5.469  -0.844 3.804 -6.530 
+-1.835 -24.228 3 CC_APN19TPN20:APN27TPN28_DD C 19 ? D 28 ? C 20 ? D 27 ? 
+# 
+_pdbx_entity_nonpoly.entity_id   2 
+_pdbx_entity_nonpoly.name        water 
+_pdbx_entity_nonpoly.comp_id     HOH 
+# 
+_pdbx_initial_refinement_model.id               1 
+_pdbx_initial_refinement_model.entity_id_list   ? 
+_pdbx_initial_refinement_model.type             'experimental model' 
+_pdbx_initial_refinement_model.source_name      PDB 
+_pdbx_initial_refinement_model.accession_code   1PUP 
+_pdbx_initial_refinement_model.details          'PDB entry 1PUP' 
+# 
