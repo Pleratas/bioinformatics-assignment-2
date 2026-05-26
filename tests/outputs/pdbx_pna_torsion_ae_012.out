@@ -1,0 +1,11 @@
+Calculate alpha and epsilon torsion angles from PDB/PDBx input.
+Usage:
+  pdbx_pna_torsion_ae [OPTIONS] [FILE... | -]
+  With no FILE arguments, reads from standard input.
+  Use - to read from standard input within a file list.
+Options:
+  --alpha      calculate only alpha angle
+  --epsilon    calculate only epsilon angle
+  --amber      use Amber force-field naming (default)
+  --charmm     use CHARMM force-field naming
+  --help       print this help message

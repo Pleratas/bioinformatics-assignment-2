@@ -1,0 +1,62 @@
+# Id: $
+# chain residue angle degrees
+A  1 alpha   59.043
+A  2 alpha   45.525
+A  1 epsilon  -16.652
+A  3 alpha   50.118
+A  2 epsilon    6.195
+A  4 alpha   48.031
+A  3 epsilon   -1.678
+A  5 alpha   61.214
+A  4 epsilon -149.589
+A  6 alpha   49.506
+A  5 epsilon   20.866
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+A  6 epsilon  152.205
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  1 alpha   50.572
+B  2 alpha   54.064
+B  1 epsilon   11.573
+B  3 alpha   41.580
+B  2 epsilon   45.298
+B  4 alpha   45.269
+B  3 epsilon  -11.820
+B  5 alpha   56.690
+B  4 epsilon -149.528
+B  6 alpha   57.522
+B  5 epsilon   20.848
+WARNING: cannot calculate alpha for chain B residue 7: required atoms are missing
+B  6 epsilon -147.574
+WARNING: cannot calculate alpha for chain B residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 7: required atoms are missing
+C  1 alpha   -8.745
+C  2 alpha  -47.542
+C  1 epsilon   13.208
+C  3 alpha  -48.614
+C  2 epsilon  -21.773
+C  4 alpha  -52.469
+C  3 epsilon   -4.164
+C  5 alpha  -55.658
+C  4 epsilon  141.389
+C  6 alpha  -39.679
+C  5 epsilon    6.050
+WARNING: cannot calculate alpha for chain C residue 7: required atoms are missing
+C  6 epsilon  158.275
+WARNING: cannot calculate alpha for chain C residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 7: required atoms are missing
+D  1 alpha  -27.446
+D  2 alpha  -53.436
+D  1 epsilon    0.183
+D  3 alpha  -43.294
+D  2 epsilon    1.343
+D  4 alpha  -47.969
+D  3 epsilon    8.332
+D  5 alpha  -55.778
+D  4 epsilon  144.546
+D  6 alpha  -52.932
+D  5 epsilon   -8.395
+WARNING: cannot calculate alpha for chain D residue 7: required atoms are missing
+D  6 epsilon  158.909
+WARNING: cannot calculate alpha for chain D residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 7: required atoms are missing

@@ -1,0 +1,34 @@
+# Id: $
+# chain residue angle degrees
+A  1 alpha   59.043
+A  2 alpha   45.525
+A  3 alpha   50.118
+A  4 alpha   48.031
+A  5 alpha   61.214
+A  6 alpha   49.506
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+B  9 alpha   50.572
+B  10 alpha   54.064
+B  11 alpha   41.580
+B  12 alpha   45.269
+B  13 alpha   56.690
+B  14 alpha   57.522
+WARNING: cannot calculate alpha for chain B residue 15: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 16: required atoms are missing
+C  17 alpha   -8.745
+C  18 alpha  -47.542
+C  19 alpha  -48.614
+C  20 alpha  -52.469
+C  21 alpha  -55.658
+C  22 alpha  -39.679
+WARNING: cannot calculate alpha for chain C residue 23: required atoms are missing
+WARNING: cannot calculate alpha for chain C residue 24: required atoms are missing
+D  25 alpha  -27.446
+D  26 alpha  -53.436
+D  27 alpha  -43.294
+D  28 alpha  -47.969
+D  29 alpha  -55.778
+D  30 alpha  -52.932
+WARNING: cannot calculate alpha for chain D residue 31: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 32: required atoms are missing

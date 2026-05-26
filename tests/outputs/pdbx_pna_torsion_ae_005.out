@@ -1,0 +1,457 @@
+# Id: $
+# chain residue angle degrees
+A  1 alpha   59.043
+A  2 alpha   45.525
+A  1 epsilon  -16.652
+A  3 alpha   50.118
+A  2 epsilon    6.195
+A  4 alpha   48.031
+A  3 epsilon   -1.678
+A  5 alpha   61.214
+A  4 epsilon -149.589
+A  6 alpha   49.506
+A  5 epsilon   20.866
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+A  6 epsilon  152.205
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha   50.572
+B  10 alpha   54.064
+B  9 epsilon   11.573
+B  11 alpha   41.580
+B  10 epsilon   45.298
+B  12 alpha   45.269
+B  11 epsilon  -11.820
+B  13 alpha   56.690
+B  12 epsilon -149.528
+B  14 alpha   57.522
+B  13 epsilon   20.848
+WARNING: cannot calculate alpha for chain B residue 15: required atoms are missing
+B  14 epsilon -147.574
+WARNING: cannot calculate alpha for chain B residue 16: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 15: required atoms are missing
+C  17 alpha   -8.745
+C  18 alpha  -47.542
+C  17 epsilon   13.208
+C  19 alpha  -48.614
+C  18 epsilon  -21.773
+C  20 alpha  -52.469
+C  19 epsilon   -4.164
+C  21 alpha  -55.658
+C  20 epsilon  141.389
+C  22 alpha  -39.679
+C  21 epsilon    6.050
+WARNING: cannot calculate alpha for chain C residue 23: required atoms are missing
+C  22 epsilon  158.275
+WARNING: cannot calculate alpha for chain C residue 24: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 23: required atoms are missing
+D  25 alpha  -27.446
+D  26 alpha  -53.436
+D  25 epsilon    0.183
+D  27 alpha  -43.294
+D  26 epsilon    1.343
+D  28 alpha  -47.969
+D  27 epsilon    8.332
+D  29 alpha  -55.778
+D  28 epsilon  144.546
+D  30 alpha  -52.932
+D  29 epsilon   -8.395
+WARNING: cannot calculate alpha for chain D residue 31: required atoms are missing
+D  30 epsilon  158.909
+WARNING: cannot calculate alpha for chain D residue 32: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 31: required atoms are missing
+A  1 alpha   45.672
+A  2 alpha   50.192
+A  1 epsilon    3.629
+A  3 alpha   52.782
+A  2 epsilon    0.099
+A  4 alpha   49.558
+A  3 epsilon   17.193
+A  5 alpha   50.716
+A  4 epsilon   12.205
+A  6 alpha   51.959
+A  5 epsilon   23.702
+A  7 alpha   50.911
+A  6 epsilon   20.013
+A  8 alpha   52.284
+A  7 epsilon   17.465
+A  9 alpha   51.626
+A  8 epsilon   23.302
+WARNING: cannot calculate alpha for chain A residue 10: required atoms are missing
+A  9 epsilon   53.610
+WARNING: cannot calculate alpha for chain A residue 11: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 10: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 12: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 11: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 13: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 12: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 14: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 13: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 15: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 14: required atoms are missing
+A  16 alpha   27.399
+WARNING: cannot calculate epsilon for chain A residue 15: required atoms are missing
+A  17 alpha   25.982
+A  16 epsilon  -73.945
+A  18 alpha   53.971
+A  17 epsilon  -10.320
+A  19 alpha   56.281
+A  18 epsilon   11.685
+A  20 alpha   54.065
+A  19 epsilon   14.446
+A  21 alpha   56.560
+A  20 epsilon   13.336
+A  22 alpha   54.865
+A  21 epsilon    5.176
+A  23 alpha   56.282
+A  22 epsilon    1.801
+A  24 alpha   48.599
+A  23 epsilon   14.187
+WARNING: cannot calculate alpha for chain B residue 1: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 24: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 7: required atoms are missing
+WARNING: cannot calculate alpha for chain B residue 9: required atoms are missing
+WARNING: cannot calculate epsilon for chain B residue 8: required atoms are missing
+C  1 alpha   51.395
+WARNING: cannot calculate epsilon for chain B residue 9: required atoms are missing
+C  2 alpha   48.683
+C  1 epsilon   13.636
+C  3 alpha   52.462
+C  2 epsilon    0.640
+C  4 alpha   47.917
+C  3 epsilon   18.017
+C  5 alpha   50.347
+C  4 epsilon   12.424
+C  6 alpha   52.287
+C  5 epsilon   25.014
+C  7 alpha   50.781
+C  6 epsilon   19.344
+C  8 alpha   51.141
+C  7 epsilon   15.224
+C  9 alpha   56.102
+C  8 epsilon   16.240
+WARNING: cannot calculate alpha for chain C residue 10: required atoms are missing
+C  9 epsilon -121.497
+WARNING: cannot calculate alpha for chain C residue 11: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 10: required atoms are missing
+WARNING: cannot calculate alpha for chain C residue 12: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 11: required atoms are missing
+WARNING: cannot calculate alpha for chain C residue 13: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 12: required atoms are missing
+WARNING: cannot calculate alpha for chain C residue 14: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 13: required atoms are missing
+WARNING: cannot calculate alpha for chain C residue 15: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 14: required atoms are missing
+C  16 alpha  -69.417
+WARNING: cannot calculate epsilon for chain C residue 15: required atoms are missing
+C  17 alpha   25.141
+C  16 epsilon -166.123
+C  18 alpha   53.774
+C  17 epsilon  -11.294
+C  19 alpha   56.488
+C  18 epsilon   12.747
+C  20 alpha   54.321
+C  19 epsilon   13.097
+C  21 alpha   56.265
+C  20 epsilon   12.231
+C  22 alpha   54.074
+C  21 epsilon    3.590
+C  23 alpha   55.577
+C  22 epsilon    2.299
+C  24 alpha   46.021
+C  23 epsilon    8.724
+WARNING: cannot calculate alpha for chain D residue 1: required atoms are missing
+WARNING: cannot calculate epsilon for chain C residue 24: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 7: required atoms are missing
+WARNING: cannot calculate alpha for chain D residue 9: required atoms are missing
+WARNING: cannot calculate epsilon for chain D residue 8: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha    0.717
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha    3.019
+B  9 epsilon  -83.847
+B  11 alpha   59.316
+B  10 epsilon   11.476
+B  12 alpha  -23.837
+B  11 epsilon  -78.362
+B  13 alpha   52.217
+B  12 epsilon   66.971
+B  14 alpha   -5.107
+B  13 epsilon  -14.786
+B  15 alpha   42.040
+B  14 epsilon -103.620
+B  16 alpha   -8.099
+B  15 epsilon    9.101
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon -145.845
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha   13.045
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha   15.197
+B  9 epsilon   19.394
+B  11 alpha   38.781
+B  10 epsilon  -31.388
+B  12 alpha   -5.354
+B  11 epsilon   25.474
+B  13 alpha   -5.063
+B  12 epsilon  -17.999
+B  14 alpha   56.450
+B  13 epsilon  -89.213
+B  15 alpha   10.874
+B  14 epsilon  -69.070
+B  16 alpha   -3.739
+B  15 epsilon    5.171
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon  144.433
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha  -36.202
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha    4.977
+B  9 epsilon  -83.326
+B  11 alpha   59.822
+B  10 epsilon   12.429
+B  12 alpha  -23.959
+B  11 epsilon  -78.096
+B  13 alpha   55.049
+B  12 epsilon   67.314
+B  14 alpha   -6.487
+B  13 epsilon  -16.005
+B  15 alpha   46.024
+B  14 epsilon -106.329
+B  16 alpha   -5.270
+B  15 epsilon    6.885
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon  -44.457
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha    6.504
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha   10.774
+B  9 epsilon   17.604
+B  11 alpha   41.608
+B  10 epsilon  -31.659
+B  12 alpha   -1.147
+B  11 epsilon   25.209
+B  13 alpha   -4.265
+B  12 epsilon  -19.872
+B  14 alpha   52.331
+B  13 epsilon  -89.753
+B  15 alpha   17.987
+B  14 epsilon  -69.699
+B  16 alpha   46.230
+B  15 epsilon    5.990
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon  129.784
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha  -30.978
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha    5.498
+B  9 epsilon  -82.504
+B  11 alpha   59.036
+B  10 epsilon   14.021
+B  12 alpha  -36.816
+B  11 epsilon  -76.792
+B  13 alpha   53.930
+B  12 epsilon   73.575
+B  14 alpha   -4.106
+B  13 epsilon   -1.559
+B  15 alpha   41.259
+B  14 epsilon -100.583
+B  16 alpha  -10.010
+B  15 epsilon   12.504
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon -146.489
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha   12.094
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha   13.090
+B  9 epsilon   18.145
+B  11 alpha   41.833
+B  10 epsilon  -31.323
+B  12 alpha    1.124
+B  11 epsilon   25.739
+B  13 alpha   -4.009
+B  12 epsilon  -19.928
+B  14 alpha   56.775
+B  13 epsilon  -89.056
+B  15 alpha    7.358
+B  14 epsilon  -70.100
+B  16 alpha    1.121
+B  15 epsilon    4.798
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon -143.850
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha   -7.455
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha    8.796
+B  9 epsilon  -78.353
+B  11 alpha   70.073
+B  10 epsilon   23.474
+B  12 alpha  -53.200
+B  11 epsilon  -31.163
+B  13 alpha   64.820
+B  12 epsilon   76.802
+B  14 alpha   -0.338
+B  13 epsilon   23.871
+B  15 alpha   37.795
+B  14 epsilon  -96.371
+B  16 alpha   -5.042
+B  15 epsilon   16.212
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon -136.111
+WARNING: cannot calculate alpha for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 2: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 1: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 3: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 2: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 4: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 3: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 5: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 4: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 6: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 5: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 7: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 6: required atoms are missing
+WARNING: cannot calculate alpha for chain A residue 8: required atoms are missing
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 alpha    8.530
+WARNING: cannot calculate epsilon for chain A residue 8: required atoms are missing
+B  10 alpha   13.526
+B  9 epsilon   16.798
+B  11 alpha   38.560
+B  10 epsilon  -33.186
+B  12 alpha   -6.043
+B  11 epsilon   24.582
+B  13 alpha   -2.922
+B  12 epsilon  -18.189
+B  14 alpha   56.432
+B  13 epsilon  -90.490
+B  15 alpha   16.359
+B  14 epsilon  -67.431
+B  16 alpha   -0.502
+B  15 epsilon    5.967
+WARNING: cannot calculate alpha for chain B residue 17: required atoms are missing
+B  16 epsilon -146.991

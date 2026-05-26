@@ -1,0 +1,30 @@
+# Id: $
+# chain residue angle degrees
+A  1 epsilon  -16.652
+A  2 epsilon    6.195
+A  3 epsilon   -1.678
+A  4 epsilon -149.589
+A  5 epsilon   20.866
+A  6 epsilon  152.205
+WARNING: cannot calculate epsilon for chain A residue 7: required atoms are missing
+B  9 epsilon   11.573
+B  10 epsilon   45.298
+B  11 epsilon  -11.820
+B  12 epsilon -149.528
+B  13 epsilon   20.848
+B  14 epsilon -147.574
+WARNING: cannot calculate epsilon for chain B residue 15: required atoms are missing
+C  17 epsilon   13.208
+C  18 epsilon  -21.773
+C  19 epsilon   -4.164
+C  20 epsilon  141.389
+C  21 epsilon    6.050
+C  22 epsilon  158.275
+WARNING: cannot calculate epsilon for chain C residue 23: required atoms are missing
+D  25 epsilon    0.183
+D  26 epsilon    1.343
+D  27 epsilon    8.332
+D  28 epsilon  144.546
+D  29 epsilon   -8.395
+D  30 epsilon  158.909
+WARNING: cannot calculate epsilon for chain D residue 31: required atoms are missing
