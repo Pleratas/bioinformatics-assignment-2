@@ -187,49 +187,32 @@ procedure Pdbx_Pna_Torsion_AE is
       return Long_Float (A) * 180.0 / Pi;
    end To_Degrees;
 
-   -- =========================================================================
-   -- Atom definitions for PNA alpha and epsilon torsion angles.
+    -- =========================================================================
+   -- PNA backbone atom definitions for alpha and epsilon torsion angles.
    --
-   -- Reference: Jasinski et al. (2018), J. Chem. Theory Comput. 14(7),
-   --            3603-3620. DOI: 10.1021/acs.jctc.8b00291
+   -- Reference: Jasinski et al. (2018), Table 2.
    --
-   -- The aeg-PNA backbone bond sequence per repeat unit is:
+   -- Amber-style definitions from the paper:
+   --   alpha   = C*  - N1* - C2* - C3*
+   --   epsilon = N4* - C5* - C*  - N1*
    --
-   --   C'(i-1) -- N(i) -- CA(i) -- C'(i) -- NE(i) -- CB(i) -- CG(i) -- N(i+1)
-   --      |    omega  |   alpha  |   beta  |  gamma |  delta | epsilon |  zeta
-   --                  ^          ^
-   --           around N-CA    around CA-C'
+   -- Mapped to PDB atom names in 1HZS.pdb:
+   --   alpha   = C'  - N1' - C2' - C3'
+   --   epsilon = N4' - C5' - C'  - N1'(next residue)
    --
-   -- ALPHA is defined as: C'(i-1) - N(i) - CA(i) - C'(i)
-   --   Spans two residues: atom C from Prev, then atoms N + CA + C from Curr.
-   --   PDB names used:  "C" (prev), "N", "CA", "C" (curr).
-   --
-   -- EPSILON is defined as: C'(i) - NE(i) - CB(i) - CG(i)
-   --   All four atoms are within the current residue; Prev is not used.
-   --   PDB names used:  "C", "NE", "CB", "CG" (all from curr).
-   --
-   -- !!! FIXME !!!
-   -- The four-atom sequences above and the PDB atom names for epsilon are
-   -- PROVISIONAL.  They are based on a plausible reading of the aeg-PNA
-   -- backbone but have NOT been independently cross-checked against Figure 1
-   -- (or the equivalent table) of Jasinski 2018.
-   --
-   -- Before trusting results:
-   --   1. Open the paper and confirm the atom sequences for alpha and epsilon.
-   --   2. Inspect your actual PNA PDB/PDBx files and verify the exact atom
-   --      names used for the aminoethyl-branch atoms.  In some depositions
-   --      these are labelled N2/N3/NA, CE/CF, C2/C3, or other scheme-specific
-   --      names rather than NE/CB/CG.
-   --   3. Update the string literals in Store_If_Needed to match.
+   -- Therefore:
+   --   alpha is calculated within the current residue.
+   --   epsilon is calculated from Prev + Curr:
+   --      Prev.N4', Prev.C5', Prev.C', Curr.N1'
    -- =========================================================================
 
    type Needed_Atom is
-     (N_Atom,    -- backbone amide N         PDB name: "N"
-      CA_Atom,   -- glycine alpha-carbon      PDB name: "CA"
-      C_Atom,    -- backbone carbonyl C       PDB name: "C"
-      NE_Atom,   -- aminoethyl branch N  FIXME: verify name ("NE"? "N2"? "NA"?)
-      CB_Atom,   -- 1st methylene C      FIXME: verify name ("CB"? "CE"? "C2"?)
-      CG_Atom);  -- 2nd methylene C      FIXME: verify name ("CG"? "CF"? "C3"?)
+     (C_Prime_Atom,    -- PDB name: "C'"
+      N1_Prime_Atom,   -- PDB name: "N1'"
+      C2_Prime_Atom,   -- PDB name: "C2'"
+      C3_Prime_Atom,   -- PDB name: "C3'"
+      N4_Prime_Atom,   -- PDB name: "N4'"
+      C5_Prime_Atom);  -- PDB name: "C5'"
 
    type Atom_Present_Array is array (Needed_Atom) of Boolean;
    type Atom_Store_Array   is array (Needed_Atom) of PDB_Atom_Type;
@@ -282,42 +265,45 @@ procedure Pdbx_Pna_Torsion_AE is
         and then R.Res_Num = A.Residue_Number;
    end Same_Residue;
 
-   procedure Store_If_Needed
+       procedure Store_If_Needed
      (R : in out Residue_Collection;
       A : PDB_Atom_Type)
    is
       Name : constant String := Trim_Atom_Name (A.Atom_Name);
    begin
-      if Name = "N" then
-         R.Stored_Atom (N_Atom)  := A;
-         R.Present (N_Atom)      := True;
-         R.Has_Any_Main_Atom     := True;
+      -- In 1HZS.pdb, most PNA residues use "C" and "N",
+      -- while OPN residues use "C'" and "N1'".
+      -- Both forms are mapped to the same PNA backbone positions.
 
-      elsif Name = "CA" then
-         R.Stored_Atom (CA_Atom) := A;
-         R.Present (CA_Atom)     := True;
-         R.Has_Any_Main_Atom     := True;
+      if Name = "C'" or else Name = "C" then
+         R.Stored_Atom (C_Prime_Atom) := A;
+         R.Present (C_Prime_Atom)     := True;
+         R.Has_Any_Main_Atom          := True;
 
-      elsif Name = "C" then
-         R.Stored_Atom (C_Atom)  := A;
-         R.Present (C_Atom)      := True;
-         R.Has_Any_Main_Atom     := True;
+      elsif Name = "N1'" or else Name = "N" then
+         R.Stored_Atom (N1_Prime_Atom) := A;
+         R.Present (N1_Prime_Atom)     := True;
+         R.Has_Any_Main_Atom           := True;
 
-      -- FIXME: verify the three atom names below against your PNA PDB files.
-      elsif Name = "NE" then   -- FIXME: might be "N2", "N3", "NA", etc.
-         R.Stored_Atom (NE_Atom) := A;
-         R.Present (NE_Atom)     := True;
-         R.Has_Any_Main_Atom     := True;
+      elsif Name = "C2'" then
+         R.Stored_Atom (C2_Prime_Atom) := A;
+         R.Present (C2_Prime_Atom)     := True;
+         R.Has_Any_Main_Atom           := True;
 
-      elsif Name = "CB" then   -- FIXME: might be "CE", "C2", "CM", etc.
-         R.Stored_Atom (CB_Atom) := A;
-         R.Present (CB_Atom)     := True;
-         R.Has_Any_Main_Atom     := True;
+      elsif Name = "C3'" then
+         R.Stored_Atom (C3_Prime_Atom) := A;
+         R.Present (C3_Prime_Atom)     := True;
+         R.Has_Any_Main_Atom           := True;
 
-      elsif Name = "CG" then   -- FIXME: might be "CF", "C3", "CN", etc.
-         R.Stored_Atom (CG_Atom) := A;
-         R.Present (CG_Atom)     := True;
-         R.Has_Any_Main_Atom     := True;
+      elsif Name = "N4'" then
+         R.Stored_Atom (N4_Prime_Atom) := A;
+         R.Present (N4_Prime_Atom)     := True;
+         R.Has_Any_Main_Atom           := True;
+
+      elsif Name = "C5'" then
+         R.Stored_Atom (C5_Prime_Atom) := A;
+         R.Present (C5_Prime_Atom)     := True;
+         R.Has_Any_Main_Atom           := True;
       end if;
    end Store_If_Needed;
 
@@ -374,53 +360,50 @@ procedure Pdbx_Pna_Torsion_AE is
          return;
       end if;
 
-      -- Alpha: C'(i-1) - N(i) - CA(i) - C'(i)
-      -- Torsion around the N-CA bond; requires C from the previous residue.
-      -- FIXME: verify this four-atom sequence against Jasinski 2018.
+       -- Alpha: C'(i) - N1'(i) - C2'(i) - C3'(i)
       if Mode = Both or else Mode = Only_Alpha then
-         if Prev.Initialized
-           and then Prev.Has_Any_Main_Atom
-           and then Has (Prev, C_Atom)
-           and then Has (Curr, N_Atom)
-           and then Has (Curr, CA_Atom)
-           and then Has (Curr, C_Atom)
+         if Has (Curr, C_Prime_Atom)
+           and then Has (Curr, N1_Prime_Atom)
+           and then Has (Curr, C2_Prime_Atom)
+           and then Has (Curr, C3_Prime_Atom)
          then
             Alpha_Set :=
-              (Prev.Stored_Atom (C_Atom),
-               Curr.Stored_Atom (N_Atom),
-               Curr.Stored_Atom (CA_Atom),
-               Curr.Stored_Atom (C_Atom));
+              (Curr.Stored_Atom (C_Prime_Atom),
+               Curr.Stored_Atom (N1_Prime_Atom),
+               Curr.Stored_Atom (C2_Prime_Atom),
+               Curr.Stored_Atom (C3_Prime_Atom));
 
             Print_Angle ("alpha", Curr, Alpha_Set);
-         elsif Has (Curr, N_Atom) or else Has (Curr, CA_Atom)
-                                  or else Has (Curr, C_Atom)
+         elsif Has (Curr, C_Prime_Atom) or else Has (Curr, N1_Prime_Atom)
+                                      or else Has (Curr, C2_Prime_Atom)
+                                      or else Has (Curr, C3_Prime_Atom)
          then
             Warning_Missing ("alpha", Curr);
          end if;
       end if;
 
-      -- Epsilon: C'(i) - NE(i) - CB(i) - CG(i)
-      -- Torsion around the NE-CB bond within the aminoethyl branch.
-      -- All four atoms belong to the current residue; Prev is not used.
-      -- FIXME: verify this four-atom sequence and the PDB atom names
-      --        ("NE", "CB", "CG") against Jasinski 2018 and your PDB files.
+      -- Epsilon: N4'(i) - C5'(i) - C'(i) - N1'(i+1)
       if Mode = Both or else Mode = Only_Epsilon then
-         if Has (Curr, C_Atom)
-           and then Has (Curr, NE_Atom)
-           and then Has (Curr, CB_Atom)
-           and then Has (Curr, CG_Atom)
+         if Prev.Initialized
+           and then Prev.Has_Any_Main_Atom
+           and then Has (Prev, N4_Prime_Atom)
+           and then Has (Prev, C5_Prime_Atom)
+           and then Has (Prev, C_Prime_Atom)
+           and then Has (Curr, N1_Prime_Atom)
          then
             Epsilon_Set :=
-              (Curr.Stored_Atom (C_Atom),
-               Curr.Stored_Atom (NE_Atom),
-               Curr.Stored_Atom (CB_Atom),
-               Curr.Stored_Atom (CG_Atom));
+              (Prev.Stored_Atom (N4_Prime_Atom),
+               Prev.Stored_Atom (C5_Prime_Atom),
+               Prev.Stored_Atom (C_Prime_Atom),
+               Curr.Stored_Atom (N1_Prime_Atom));
 
-            Print_Angle ("epsilon", Curr, Epsilon_Set);
-         elsif Has (Curr, NE_Atom) or else Has (Curr, CB_Atom)
-                                    or else Has (Curr, CG_Atom)
+            Print_Angle ("epsilon", Prev, Epsilon_Set);
+         elsif Prev.Initialized
+           and then
+             (Has (Prev, N4_Prime_Atom) or else Has (Prev, C5_Prime_Atom)
+                                      or else Has (Prev, C_Prime_Atom))
          then
-            Warning_Missing ("epsilon", Curr);
+            Warning_Missing ("epsilon", Prev);
          end if;
       end if;
    end Calculate_For_Residue;
