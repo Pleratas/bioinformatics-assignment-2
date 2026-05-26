@@ -1,0 +1,3 @@
+  553  mkdir -p cifs; cat *.lst | tr ',' '\n' | grep . | sort | uniq | pdb-download --verbose --cif --output-dir cifs
+ 2110  mkdir -p cifs; cat *.lst | tr ',' '\n' | grep . | sort | uniq | xargs pdb-download --cif --verbose --output-directory cifs
+ 2122  (set -x; directory-metadata; mkdir -p cifs; cat *.lst | tr ',' '\n' | grep . | sort | uniq | xargs pdb-download --cif --verbose --output-directory cifs; date) 2>&1 | tee cifs.log

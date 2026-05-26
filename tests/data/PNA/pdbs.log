@@ -1,0 +1,85 @@
++ directory-metadata
++ whoami
+grazulis
++ hostname -f
+linux2.mif
++ pwd
+/users3/grazulis/praktikos-darbai-2025-2026/Saulius_Gražulis/branches/saulius-continue-assignment2-implementation/tests/data/PNA
++ set +x
++ svnversion
+959M
++ svn info
+Path: .
+Working Copy Root Path: /mif/users3/grazulis/praktikos-darbai-2025-2026
+URL: svn://saulius.grazulis.lt/praktikos-darbai-2025-2026/Saulius_Gra%C5%BEulis/branches/saulius-continue-assignment2-implementation/tests/data/PNA
+Relative URL: ^/Saulius_Gra%C5%BEulis/branches/saulius-continue-assignment2-implementation/tests/data/PNA
+Repository Root: svn://saulius.grazulis.lt/praktikos-darbai-2025-2026
+Repository UUID: 90cf4062-6b61-4c5a-9d6d-ed01475337d4
+Revision: 959
+Node Kind: directory
+Schedule: normal
+Last Changed Author: Saulius_Gražulis
+Last Changed Rev: 959
+Last Changed Date: 2026-05-26 17:01:07 +0300 (Tue, 26 May 2026)
+
++ df -h .
+Filesystem         Size  Used Avail Use% Mounted on
+bukas.mif:/users3  4.0T  675G  3.4T  17% /mif/users3
++ type osname
+osname is /users3/grazulis/scripts/osname
++ osname
+Debian-13
++ uname -a
+Linux linux2 6.12.90+deb13-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.90-1 (2026-05-22) x86_64 GNU/Linux
++ date
+Tue May 26 05:01:51 PM EEST 2026
++ mkdir -p pdbs
++ tr , '\n'
++ grep --color=auto .
++ cat PNA-keyword-search-results.lst PNA-PDB-identifiers.lst
++ sort
++ uniq
++ xargs pdb-download --pdb --verbose --output-directory pdbs
+curl -sSL --fail http://www.rcsb.org/pdb/files/176D.pdb > pdbs/176D.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1HZS.pdb > pdbs/1HZS.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1NR8.pdb > pdbs/1NR8.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1PDT.pdb > pdbs/1PDT.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1PNN.pdb > pdbs/1PNN.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1PUP.pdb > pdbs/1PUP.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1QPY.pdb > pdbs/1QPY.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1RIR.pdb > pdbs/1RIR.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1RIT.pdb > pdbs/1RIT.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1RRU.pdb > pdbs/1RRU.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6I.pdb > pdbs/1V6I.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6J.pdb > pdbs/1V6J.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6K.pdb > pdbs/1V6K.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6L.pdb > pdbs/1V6L.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6M.pdb > pdbs/1V6M.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6N.pdb > pdbs/1V6N.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6O.pdb > pdbs/1V6O.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1VAM.pdb > pdbs/1VAM.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1XJ9.pdb > pdbs/1XJ9.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/1ZKF.pdb > pdbs/1ZKF.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DH1.pdb > pdbs/2DH1.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DV9.pdb > pdbs/2DV9.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVA.pdb > pdbs/2DVA.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVB.pdb > pdbs/2DVB.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVD.pdb > pdbs/2DVD.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVF.pdb > pdbs/2DVF.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVG.pdb > pdbs/2DVG.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2K4G.pdb > pdbs/2K4G.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2KVJ.pdb > pdbs/2KVJ.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/2WZO.pdb > pdbs/2WZO.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3C1P.pdb > pdbs/3C1P.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3FL6.pdb > pdbs/3FL6.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3LLN.pdb > pdbs/3LLN.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3LUO.pdb > pdbs/3LUO.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3MBS.pdb > pdbs/3MBS.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3MBU.pdb > pdbs/3MBU.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3OK2.pdb > pdbs/3OK2.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3OK4.pdb > pdbs/3OK4.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/3PA0.pdb > pdbs/3PA0.pdb
+curl -sSL --fail http://www.rcsb.org/pdb/files/5DGF.pdb > pdbs/5DGF.pdb
+curl: (22) The requested URL returned error: 404
++ date
+Tue May 26 05:02:47 PM EEST 2026

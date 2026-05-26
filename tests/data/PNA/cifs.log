@@ -1,0 +1,95 @@
++ directory-metadata
++ whoami
+grazulis
++ hostname -f
+linux2.mif
++ pwd
+/users3/grazulis/praktikos-darbai-2025-2026/Saulius_Gražulis/branches/saulius-continue-assignment2-implementation/tests/data/PNA
++ set +x
++ svnversion
+951:958M
++ svn info
+Path: .
+Working Copy Root Path: /mif/users3/grazulis/praktikos-darbai-2025-2026
+URL: svn://saulius.grazulis.lt/praktikos-darbai-2025-2026/Saulius_Gra%C5%BEulis/branches/saulius-continue-assignment2-implementation/tests/data/PNA
+Relative URL: ^/Saulius_Gra%C5%BEulis/branches/saulius-continue-assignment2-implementation/tests/data/PNA
+Repository Root: svn://saulius.grazulis.lt/praktikos-darbai-2025-2026
+Repository UUID: 90cf4062-6b61-4c5a-9d6d-ed01475337d4
+Revision: 951
+Node Kind: directory
+Schedule: normal
+Last Changed Author: saulius
+Last Changed Rev: 932
+Last Changed Date: 2026-05-26 13:47:00 +0300 (Tue, 26 May 2026)
+
++ df -h .
+Filesystem         Size  Used Avail Use% Mounted on
+bukas.mif:/users3  4.0T  675G  3.4T  17% /mif/users3
++ type osname
+osname is /users3/grazulis/scripts/osname
++ osname
+Debian-13
++ uname -a
+Linux linux2 6.12.90+deb13-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.90-1 (2026-05-22) x86_64 GNU/Linux
++ date
+Tue May 26 04:58:57 PM EEST 2026
++ mkdir -p cifs
++ tr , '\n'
++ cat PNA-keyword-search-results.lst PNA-PDB-identifiers.lst
++ grep --color=auto .
++ sort
++ uniq
++ xargs pdb-download --cif --verbose --output-directory cifs
+curl -sSL --fail http://www.rcsb.org/pdb/files/176D.cif > cifs/176D.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1HZS.cif > cifs/1HZS.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1NR8.cif > cifs/1NR8.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1PDT.cif > cifs/1PDT.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1PNN.cif > cifs/1PNN.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1PUP.cif > cifs/1PUP.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1QPY.cif > cifs/1QPY.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1RIR.cif > cifs/1RIR.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1RIT.cif > cifs/1RIT.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1RRU.cif > cifs/1RRU.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6I.cif > cifs/1V6I.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6J.cif > cifs/1V6J.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6K.cif > cifs/1V6K.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6L.cif > cifs/1V6L.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6M.cif > cifs/1V6M.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6N.cif > cifs/1V6N.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1V6O.cif > cifs/1V6O.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1VAM.cif > cifs/1VAM.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1XJ9.cif > cifs/1XJ9.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/1ZKF.cif > cifs/1ZKF.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DH1.cif > cifs/2DH1.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DV9.cif > cifs/2DV9.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVA.cif > cifs/2DVA.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVB.cif > cifs/2DVB.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVD.cif > cifs/2DVD.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVF.cif > cifs/2DVF.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2DVG.cif > cifs/2DVG.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2K4G.cif > cifs/2K4G.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2KVJ.cif > cifs/2KVJ.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/2WZO.cif > cifs/2WZO.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3C1P.cif > cifs/3C1P.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3FL6.cif > cifs/3FL6.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3LLN.cif > cifs/3LLN.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3LUO.cif > cifs/3LUO.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3MBS.cif > cifs/3MBS.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3MBU.cif > cifs/3MBU.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3OK2.cif > cifs/3OK2.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3OK4.cif > cifs/3OK4.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/3PA0.cif > cifs/3PA0.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/5DGF.cif > cifs/5DGF.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/5EME.cif > cifs/5EME.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/5EMF.cif > cifs/5EMF.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/5EMG.cif > cifs/5EMG.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/5GGJ.cif > cifs/5GGJ.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/7KZL.cif > cifs/7KZL.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/7UID.cif > cifs/7UID.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/8ZZ8.cif > cifs/8ZZ8.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/9A0U.cif > cifs/9A0U.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/9A3U.cif > cifs/9A3U.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/9DYG.cif > cifs/9DYG.cif
+curl -sSL --fail http://www.rcsb.org/pdb/files/9L5Z.cif > cifs/9L5Z.cif
++ date
+Tue May 26 05:00:09 PM EEST 2026

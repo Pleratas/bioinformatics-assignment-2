@@ -1,0 +1,903 @@
+HEADER    PEPTIDE NUCLEIC ACID                    09-DEC-03   1RRU              
+TITLE     THE INFLUENCE OF A CHIRAL AMINO ACID ON THE HELICAL HANDEDNESS OF PNA 
+TITLE    2 IN SOLUTION AND IN CRYSTALS                                          
+COMPND    MOL_ID: 1;                                                            
+COMPND   2 MOLECULE: PEPTIDE NUCLEIC ACID, (H-P(*CPN*GPN*TPN*APN*CPN*GPN)-LYS-  
+COMPND   3 NH2);                                                                
+COMPND   4 CHAIN: A, B;                                                         
+COMPND   5 SYNONYM: PNA;                                                        
+COMPND   6 ENGINEERED: YES                                                      
+SOURCE    MOL_ID: 1;                                                            
+SOURCE   2 SYNTHETIC: YES                                                       
+KEYWDS    PNA, PEPTIDE NUCLEIC ACID, L-LYSINE, HELICAL HANDEDNESS, P-FORM,      
+KEYWDS   2 MOLECULAR MECHANICS                                                  
+EXPDTA    X-RAY DIFFRACTION                                                     
+AUTHOR    H.RASMUSSEN,T.LILJEFORS,B.PETERSSON,P.E.NIELSEN,J.S.KASTRUP           
+REVDAT   7   01-APR-26 1RRU    1       COMPND SEQRES                            
+REVDAT   6   15-NOV-23 1RRU    1       LINK   ATOM                              
+REVDAT   5   23-AUG-23 1RRU    1       REMARK LINK                              
+REVDAT   4   28-AUG-19 1RRU    1       REMARK LINK                              
+REVDAT   3   13-JUL-11 1RRU    1       VERSN                                    
+REVDAT   2   24-FEB-09 1RRU    1       VERSN                                    
+REVDAT   1   13-JAN-04 1RRU    0                                                
+JRNL        AUTH   H.RASMUSSEN,T.LILJEFORS,B.PETERSSON,P.E.NIELSEN,J.S.KASTRUP  
+JRNL        TITL   THE INFLUENCE OF A CHIRAL AMINO ACID ON THE HELICAL          
+JRNL        TITL 2 HANDEDNESS OF PNA IN SOLUTION AND IN CRYSTALS                
+JRNL        REF    J.BIOMOL.STRUCT.DYN.          V.  21   495 2004              
+JRNL        REFN                   ISSN 0739-1102                               
+JRNL        PMID   14692794                                                     
+REMARK   1                                                                      
+REMARK   1 REFERENCE 1                                                          
+REMARK   1  AUTH   H.RASMUSSEN,J.S.KASTRUP,J.N.NIELSEN,J.M.NIELSEN,P.E.NIELSEN  
+REMARK   1  TITL   CRYSTAL STRUCTURE OF A PEPTIDE NUCLEIC ACID (PNA) DUPLEX AT  
+REMARK   1  TITL 2 1.7 A RESOLUTION                                             
+REMARK   1  REF    NAT.STRUCT.BIOL.              V.   4    98 1997              
+REMARK   1  REFN                   ISSN 1072-8368                               
+REMARK   1 REFERENCE 2                                                          
+REMARK   1  AUTH   G.HAIIMA,H.RASMUSSEN,G.SCHMIDT,D.K.JENSEN,J.S.KASTRUP,       
+REMARK   1  AUTH 2 P.W.STAFSHEDE,B.NORDEN,O.BUCKHARDT,P.E.NIELSEN               
+REMARK   1  TITL   PEPTIDE NUCLEIC ACIDS (PNA) DERIVED FROM                     
+REMARK   1  TITL 2 N-(N-METHYLAMINOETHYL) GLYCINE. SYNTHESIS, HYBRIDIZATION AND 
+REMARK   1  TITL 3 STRUCTURAL PROPERTIES                                        
+REMARK   1  REF    NEW J.CHEM.                   V.  23   833 1999              
+REMARK   1  REFN                   ISSN 1144-0546                               
+REMARK   1  DOI    10.1039/A902091H                                             
+REMARK   1 REFERENCE 3                                                          
+REMARK   1  AUTH   A.B.ELDRUP,B.B.NIELSEN,G.HAIIMA,H.RASMUSSEN,J.S.KASTRUP,     
+REMARK   1  AUTH 2 C.CHRISTENSEN,P.E.NIELSEN                                    
+REMARK   1  TITL   1,8-NAPHTHYRIDIN-2(1H)-ONES. NOVEL BI- AND TRICYCLIC         
+REMARK   1  TITL 2 ANALOGUES OF THYMINE IN PEPTIDE NUCLEIC ACIDS (PNA)          
+REMARK   1  REF    EUR.J.ORG.CHEM.                       1781 2001              
+REMARK   1  REFN                   ISSN 1434-193X                               
+REMARK   1  DOI    10.1002/1099-0690(200105)2001:9<1781::AID-EJOC1781>3.0.CO;2- 
+REMARK   1  DOI  2 K                                                            
+REMARK   2                                                                      
+REMARK   2 RESOLUTION.    2.35 ANGSTROMS.                                       
+REMARK   3                                                                      
+REMARK   3 REFINEMENT.                                                          
+REMARK   3   PROGRAM     : X-PLOR 3.851                                         
+REMARK   3   AUTHORS     : BRUNGER                                              
+REMARK   3                                                                      
+REMARK   3  DATA USED IN REFINEMENT.                                            
+REMARK   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 2.35                           
+REMARK   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 6.00                           
+REMARK   3   DATA CUTOFF            (SIGMA(F)) : 3.000                          
+REMARK   3   DATA CUTOFF HIGH         (ABS(F)) : NULL                           
+REMARK   3   DATA CUTOFF LOW          (ABS(F)) : NULL                           
+REMARK   3   COMPLETENESS (WORKING+TEST)   (%) : 74.0                           
+REMARK   3   NUMBER OF REFLECTIONS             : 1453                           
+REMARK   3                                                                      
+REMARK   3  FIT TO DATA USED IN REFINEMENT.                                     
+REMARK   3   CROSS-VALIDATION METHOD          : TROUGHOUT                       
+REMARK   3   FREE R VALUE TEST SET SELECTION  : RANDOM                          
+REMARK   3   R VALUE            (WORKING SET) : 0.219                           
+REMARK   3   FREE R VALUE                     : 0.292                           
+REMARK   3   FREE R VALUE TEST SET SIZE   (%) : NULL                            
+REMARK   3   FREE R VALUE TEST SET COUNT      : 129                             
+REMARK   3   ESTIMATED ERROR OF FREE R VALUE  : NULL                            
+REMARK   3                                                                      
+REMARK   3  FIT IN THE HIGHEST RESOLUTION BIN.                                  
+REMARK   3   TOTAL NUMBER OF BINS USED           : NULL                         
+REMARK   3   BIN RESOLUTION RANGE HIGH       (A) : 2.35                         
+REMARK   3   BIN RESOLUTION RANGE LOW        (A) : 2.45                         
+REMARK   3   BIN COMPLETENESS (WORKING+TEST) (%) : NULL                         
+REMARK   3   REFLECTIONS IN BIN    (WORKING SET) : NULL                         
+REMARK   3   BIN R VALUE           (WORKING SET) : 0.3210                       
+REMARK   3   BIN FREE R VALUE                    : 0.3660                       
+REMARK   3   BIN FREE R VALUE TEST SET SIZE  (%) : NULL                         
+REMARK   3   BIN FREE R VALUE TEST SET COUNT     : 15                           
+REMARK   3   ESTIMATED ERROR OF BIN FREE R VALUE : NULL                         
+REMARK   3                                                                      
+REMARK   3  NUMBER OF NON-HYDROGEN ATOMS USED IN REFINEMENT.                    
+REMARK   3   PROTEIN ATOMS            : 254                                     
+REMARK   3   NUCLEIC ACID ATOMS       : 0                                       
+REMARK   3   HETEROGEN ATOMS          : 0                                       
+REMARK   3   SOLVENT ATOMS            : 28                                      
+REMARK   3                                                                      
+REMARK   3  B VALUES.                                                           
+REMARK   3   FROM WILSON PLOT           (A**2) : NULL                           
+REMARK   3   MEAN B VALUE      (OVERALL, A**2) : 38.40                          
+REMARK   3   OVERALL ANISOTROPIC B VALUE.                                       
+REMARK   3    B11 (A**2) : NULL                                                 
+REMARK   3    B22 (A**2) : NULL                                                 
+REMARK   3    B33 (A**2) : NULL                                                 
+REMARK   3    B12 (A**2) : NULL                                                 
+REMARK   3    B13 (A**2) : NULL                                                 
+REMARK   3    B23 (A**2) : NULL                                                 
+REMARK   3                                                                      
+REMARK   3  ESTIMATED COORDINATE ERROR.                                         
+REMARK   3   ESD FROM LUZZATI PLOT        (A) : NULL                            
+REMARK   3   ESD FROM SIGMAA              (A) : NULL                            
+REMARK   3   LOW RESOLUTION CUTOFF        (A) : NULL                            
+REMARK   3                                                                      
+REMARK   3  CROSS-VALIDATED ESTIMATED COORDINATE ERROR.                         
+REMARK   3   ESD FROM C-V LUZZATI PLOT    (A) : NULL                            
+REMARK   3   ESD FROM C-V SIGMAA          (A) : NULL                            
+REMARK   3                                                                      
+REMARK   3  RMS DEVIATIONS FROM IDEAL VALUES.                                   
+REMARK   3   BOND LENGTHS                 (A) : 0.021                           
+REMARK   3   BOND ANGLES            (DEGREES) : 3.500                           
+REMARK   3   DIHEDRAL ANGLES        (DEGREES) : NULL                            
+REMARK   3   IMPROPER ANGLES        (DEGREES) : NULL                            
+REMARK   3                                                                      
+REMARK   3  ISOTROPIC THERMAL MODEL : ISOTROPIC                                 
+REMARK   3                                                                      
+REMARK   3  ISOTROPIC THERMAL FACTOR RESTRAINTS.    RMS    SIGMA                
+REMARK   3   MAIN-CHAIN BOND              (A**2) : NULL  ; NULL                 
+REMARK   3   MAIN-CHAIN ANGLE             (A**2) : NULL  ; NULL                 
+REMARK   3   SIDE-CHAIN BOND              (A**2) : NULL  ; NULL                 
+REMARK   3   SIDE-CHAIN ANGLE             (A**2) : NULL  ; NULL                 
+REMARK   3                                                                      
+REMARK   3  NCS MODEL : NULL                                                    
+REMARK   3                                                                      
+REMARK   3  NCS RESTRAINTS.                         RMS   SIGMA/WEIGHT          
+REMARK   3   GROUP  1  POSITIONAL            (A) : NULL  ; NULL                 
+REMARK   3   GROUP  1  B-FACTOR           (A**2) : NULL  ; NULL                 
+REMARK   3                                                                      
+REMARK   3  PARAMETER FILE  1  : NULL                                           
+REMARK   3  TOPOLOGY FILE  1   : NULL                                           
+REMARK   3                                                                      
+REMARK   3  OTHER REFINEMENT REMARKS: OWN PARAMETER AND TOPOLOGY FILE CREATED   
+REMARK   4                                                                      
+REMARK   4 1RRU COMPLIES WITH FORMAT V. 3.30, 13-JUL-11                         
+REMARK 100                                                                      
+REMARK 100 THIS ENTRY HAS BEEN PROCESSED BY RCSB ON 16-DEC-03.                  
+REMARK 100 THE DEPOSITION ID IS D_1000020994.                                   
+REMARK 200                                                                      
+REMARK 200 EXPERIMENTAL DETAILS                                                 
+REMARK 200  EXPERIMENT TYPE                : X-RAY DIFFRACTION                  
+REMARK 200  DATE OF DATA COLLECTION        : 16-APR-97                          
+REMARK 200  TEMPERATURE           (KELVIN) : 293                                
+REMARK 200  PH                             : NULL                               
+REMARK 200  NUMBER OF CRYSTALS USED        : 1                                  
+REMARK 200                                                                      
+REMARK 200  SYNCHROTRON              (Y/N) : N                                  
+REMARK 200  RADIATION SOURCE               : ROTATING ANODE                     
+REMARK 200  BEAMLINE                       : NULL                               
+REMARK 200  X-RAY GENERATOR MODEL          : RIGAKU RU200                       
+REMARK 200  MONOCHROMATIC OR LAUE    (M/L) : M                                  
+REMARK 200  WAVELENGTH OR RANGE        (A) : 1.5418                             
+REMARK 200  MONOCHROMATOR                  : NULL                               
+REMARK 200  OPTICS                         : NULL                               
+REMARK 200                                                                      
+REMARK 200  DETECTOR TYPE                  : IMAGE PLATE                        
+REMARK 200  DETECTOR MANUFACTURER          : RIGAKU RAXIS II                    
+REMARK 200  INTENSITY-INTEGRATION SOFTWARE : DENZO, TRUNCATE                    
+REMARK 200  DATA SCALING SOFTWARE          : CCP4 (TRUNCATE)                    
+REMARK 200                                                                      
+REMARK 200  NUMBER OF UNIQUE REFLECTIONS   : 2069                               
+REMARK 200  RESOLUTION RANGE HIGH      (A) : 2.350                              
+REMARK 200  RESOLUTION RANGE LOW       (A) : 25.000                             
+REMARK 200  REJECTION CRITERIA  (SIGMA(I)) : 0.000                              
+REMARK 200                                                                      
+REMARK 200 OVERALL.                                                             
+REMARK 200  COMPLETENESS FOR RANGE     (%) : 98.8                               
+REMARK 200  DATA REDUNDANCY                : 3.400                              
+REMARK 200  R MERGE                    (I) : 0.06000                            
+REMARK 200  R SYM                      (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR THE DATA SET  : 15.9000                            
+REMARK 200                                                                      
+REMARK 200 IN THE HIGHEST RESOLUTION SHELL.                                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE HIGH (A) : 2.35                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE LOW  (A) : 2.39                     
+REMARK 200  COMPLETENESS FOR SHELL     (%) : 95.8                               
+REMARK 200  DATA REDUNDANCY IN SHELL       : 3.00                               
+REMARK 200  R MERGE FOR SHELL          (I) : 0.31600                            
+REMARK 200  R SYM FOR SHELL            (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR SHELL         : 3.200                              
+REMARK 200                                                                      
+REMARK 200 DIFFRACTION PROTOCOL: SINGLE WAVELENGTH                              
+REMARK 200 METHOD USED TO DETERMINE THE STRUCTURE: MOLECULAR REPLACEMENT        
+REMARK 200 SOFTWARE USED: AMORE                                                 
+REMARK 200 STARTING MODEL: PDB ENTRY 1PUP                                       
+REMARK 200                                                                      
+REMARK 200 REMARK: NULL                                                         
+REMARK 280                                                                      
+REMARK 280 CRYSTAL                                                              
+REMARK 280 SOLVENT CONTENT, VS   (%): 66.62                                     
+REMARK 280 MATTHEWS COEFFICIENT, VM (ANGSTROMS**3/DA): 3.68                     
+REMARK 280                                                                      
+REMARK 280 CRYSTALLIZATION CONDITIONS: GLYCEROL, MAGNESIUM FORMATE, VAPOR       
+REMARK 280  DIFFUSION, HANGING DROP, TEMPERATURE 293K                           
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY                                            
+REMARK 290 SYMMETRY OPERATORS FOR SPACE GROUP: C 1 2 1                          
+REMARK 290                                                                      
+REMARK 290      SYMOP   SYMMETRY                                                
+REMARK 290     NNNMMM   OPERATOR                                                
+REMARK 290       1555   X,Y,Z                                                   
+REMARK 290       2555   -X,Y,-Z                                                 
+REMARK 290       3555   X+1/2,Y+1/2,Z                                           
+REMARK 290       4555   -X+1/2,Y+1/2,-Z                                         
+REMARK 290                                                                      
+REMARK 290     WHERE NNN -> OPERATOR NUMBER                                     
+REMARK 290           MMM -> TRANSLATION VECTOR                                  
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY TRANSFORMATIONS                            
+REMARK 290 THE FOLLOWING TRANSFORMATIONS OPERATE ON THE ATOM/HETATM             
+REMARK 290 RECORDS IN THIS ENTRY TO PRODUCE CRYSTALLOGRAPHICALLY                
+REMARK 290 RELATED MOLECULES.                                                   
+REMARK 290   SMTRY1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   2 -1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   2  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   2  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290   SMTRY1   3  1.000000  0.000000  0.000000       18.37500            
+REMARK 290   SMTRY2   3  0.000000  1.000000  0.000000       22.03500            
+REMARK 290   SMTRY3   3  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   4 -1.000000  0.000000  0.000000       18.37500            
+REMARK 290   SMTRY2   4  0.000000  1.000000  0.000000       22.03500            
+REMARK 290   SMTRY3   4  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290                                                                      
+REMARK 290 REMARK: NULL                                                         
+REMARK 300                                                                      
+REMARK 300 BIOMOLECULE: 1, 2                                                    
+REMARK 300 SEE REMARK 350 FOR THE AUTHOR PROVIDED AND/OR PROGRAM                
+REMARK 300 GENERATED ASSEMBLY INFORMATION FOR THE STRUCTURE IN                  
+REMARK 300 THIS ENTRY. THE REMARK MAY ALSO PROVIDE INFORMATION ON               
+REMARK 300 BURIED SURFACE AREA.                                                 
+REMARK 350                                                                      
+REMARK 350 COORDINATES FOR A COMPLETE MULTIMER REPRESENTING THE KNOWN           
+REMARK 350 BIOLOGICALLY SIGNIFICANT OLIGOMERIZATION STATE OF THE                
+REMARK 350 MOLECULE CAN BE GENERATED BY APPLYING BIOMT TRANSFORMATIONS          
+REMARK 350 GIVEN BELOW.  BOTH NON-CRYSTALLOGRAPHIC AND                          
+REMARK 350 CRYSTALLOGRAPHIC OPERATIONS ARE GIVEN.                               
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 1                                                       
+REMARK 350 AUTHOR DETERMINED BIOLOGICAL UNIT: DIMERIC                           
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: A                                     
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 350   BIOMT1   2 -1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   2  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   2  0.000000  0.000000 -1.000000        0.00000            
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 2                                                       
+REMARK 350 AUTHOR DETERMINED BIOLOGICAL UNIT: DIMERIC                           
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: B                                     
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 350   BIOMT1   2 -1.000000  0.000000  0.000000       35.92731            
+REMARK 350   BIOMT2   2  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   2  0.000000  0.000000 -1.000000       31.20916            
+REMARK 800                                                                      
+REMARK 800 SITE                                                                 
+REMARK 800 SITE_IDENTIFIER: AC1                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE NH2 A 8                   
+REMARK 800                                                                      
+REMARK 800 SITE_IDENTIFIER: AC2                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE NH2 B 16                  
+REMARK 900                                                                      
+REMARK 900 RELATED ENTRIES                                                      
+REMARK 900 RELATED ID: 1PUP   RELATED DB: PDB                                   
+REMARK 900 PEPTIDE NUCLEIC ACID DUPLEX HEXAMER AT 1.7 A RESOLUTION              
+REMARK 900 RELATED ID: 1QPY   RELATED DB: PDB                                   
+REMARK 900 CRYSTAL STRUCTURE OF A BACKBONE MODIFIED PNA HEXAMER                 
+REMARK 900 RELATED ID: 1HZS   RELATED DB: PDB                                   
+REMARK 900 CRYSTAL STRUCTURE OF PEPTIDE NUCLEIC ACID CONTAINING A BICYCLIC      
+REMARK 900 ANALOGUE OF THYMINE                                                  
+DBREF  1RRU A    1     8  PDB    1RRU     1RRU             1      8             
+DBREF  1RRU B    9    16  PDB    1RRU     1RRU             9     16             
+SEQRES   1 A    8  CPN GPN TPN APN CPN GPN LYS NH2                              
+SEQRES   1 B    8  CPN GPN TPN APN CPN GPN LYS NH2                              
+MODRES 1RRU CPN A    1   DC                                                     
+MODRES 1RRU GPN A    2   DG                                                     
+MODRES 1RRU TPN A    3   DT                                                     
+MODRES 1RRU APN A    4   DA                                                     
+MODRES 1RRU CPN A    5   DC                                                     
+MODRES 1RRU GPN A    6   DG                                                     
+MODRES 1RRU CPN B    9   DC                                                     
+MODRES 1RRU GPN B   10   DG                                                     
+MODRES 1RRU TPN B   11   DT                                                     
+MODRES 1RRU APN B   12   DA                                                     
+MODRES 1RRU CPN B   13   DC                                                     
+MODRES 1RRU GPN B   14   DG                                                     
+HET    CPN  A   1      18                                                       
+HET    GPN  A   2      21                                                       
+HET    TPN  A   3      22                                                       
+HET    APN  A   4      23                                                       
+HET    CPN  A   5      18                                                       
+HET    GPN  A   6      21                                                       
+HET    NH2  A   8       1                                                       
+HET    CPN  B   9      18                                                       
+HET    GPN  B  10      21                                                       
+HET    TPN  B  11      22                                                       
+HET    APN  B  12      23                                                       
+HET    CPN  B  13      18                                                       
+HET    GPN  B  14      21                                                       
+HET    NH2  B  16       1                                                       
+HETNAM     CPN 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-CYTOSINE                   
+HETNAM     GPN 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-GUANINE                    
+HETNAM     TPN 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-THYMINE                    
+HETNAM     APN 2-AMINOETHYLGLYCINE-CARBONYLMETHYLENE-ADENINE                    
+HETNAM     NH2 AMINO GROUP                                                      
+FORMUL   1  CPN    4(C10 H16 N5 O4 1+)                                          
+FORMUL   1  GPN    4(C11 H16 N7 O4 1+)                                          
+FORMUL   1  TPN    2(C11 H17 N4 O5 1+)                                          
+FORMUL   1  APN    2(C11 H16 N7 O3 1+)                                          
+FORMUL   1  NH2    2(H2 N)                                                      
+FORMUL   3  HOH   *28(H2 O)                                                     
+LINK         C   CPN A   1                 N   GPN A   2     1555   1555  1.32  
+LINK         C   GPN A   2                 N   TPN A   3     1555   1555  1.36  
+LINK         C  ATPN A   3                 N  BAPN A   4     1555   1555  0.81  
+LINK         C  BTPN A   3                 N  AAPN A   4     1555   1555  1.23  
+LINK         C  ATPN A   3                 N  AAPN A   4     1555   1555  1.37  
+LINK         C  BTPN A   3                 N  BAPN A   4     1555   1555  1.36  
+LINK         C   APN A   4                 N   CPN A   5     1555   1555  1.30  
+LINK         C   CPN A   5                 N   GPN A   6     1555   1555  1.32  
+LINK         C   GPN A   6                 N   LYS A   7     1555   1555  1.35  
+LINK         C   LYS A   7                 N   NH2 A   8     1555   1555  1.35  
+LINK         C   CPN B   9                 N   GPN B  10     1555   1555  1.34  
+LINK         C   GPN B  10                 N   TPN B  11     1555   1555  1.34  
+LINK         C  ATPN B  11                 N  BAPN B  12     1555   1555  0.74  
+LINK         C  BTPN B  11                 N  AAPN B  12     1555   1555  1.31  
+LINK         C  BTPN B  11                 N  BAPN B  12     1555   1555  1.36  
+LINK         C  ATPN B  11                 N  AAPN B  12     1555   1555  1.37  
+LINK         C   APN B  12                 N   CPN B  13     1555   1555  1.32  
+LINK         C   CPN B  13                 N   GPN B  14     1555   1555  1.32  
+LINK         C   GPN B  14                 N   LYS B  15     1555   1555  1.40  
+LINK         C   LYS B  15                 N   NH2 B  16     1555   1555  1.31  
+SITE     1 AC1  1 LYS A   7                                                     
+SITE     1 AC2  2 GPN B  14  LYS B  15                                          
+CRYST1   36.750   44.070   31.220  90.00  91.51  90.00 C 1 2 1       8          
+ORIGX1      1.000000  0.000000  0.000000        0.00000                         
+ORIGX2      0.000000  1.000000  0.000000        0.00000                         
+ORIGX3      0.000000  0.000000  1.000000        0.00000                         
+SCALE1      0.027211  0.000000  0.000717        0.00000                         
+SCALE2      0.000000  0.022691  0.000000        0.00000                         
+SCALE3      0.000000  0.000000  0.032042        0.00000                         
+HETATM    1  C8' CPN A   1     -12.534   5.434  -4.955  1.00 37.90           C  
+HETATM    2  C7' CPN A   1     -12.678   5.082  -3.511  1.00 44.98           C  
+HETATM    3  O7' CPN A   1     -11.683   5.062  -2.804  1.00 52.10           O  
+HETATM    4  C5' CPN A   1     -13.783   4.591  -1.508  1.00 56.45           C  
+HETATM    5  C   CPN A   1     -13.868   3.127  -1.215  1.00 61.08           C  
+HETATM    6  O   CPN A   1     -14.273   2.723  -0.114  1.00 68.44           O  
+HETATM    7  N4' CPN A   1     -13.822   4.848  -2.929  1.00 52.49           N  
+HETATM    8  C3' CPN A   1     -15.189   4.994  -3.519  1.00 60.36           C  
+HETATM    9  C2' CPN A   1     -15.593   3.982  -4.672  1.00 62.90           C  
+HETATM   10  N   CPN A   1     -15.876   4.588  -6.005  1.00 61.47           N  
+HETATM   11  N1  CPN A   1     -11.091   5.555  -5.312  1.00 31.50           N  
+HETATM   12  C2  CPN A   1     -10.493   4.362  -5.637  1.00 26.59           C  
+HETATM   13  N3  CPN A   1      -9.189   4.386  -5.997  1.00 18.69           N  
+HETATM   14  C4  CPN A   1      -8.520   5.560  -6.018  1.00 22.35           C  
+HETATM   15  C5  CPN A   1      -9.109   6.786  -5.696  1.00 20.51           C  
+HETATM   16  C6  CPN A   1     -10.397   6.726  -5.344  1.00 26.94           C  
+HETATM   17  O2  CPN A   1     -11.185   3.341  -5.600  1.00 23.82           O  
+HETATM   18  N4  CPN A   1      -7.227   5.604  -6.329  1.00 22.35           N  
+HETATM   19  C8' GPN A   2     -10.111   1.801  -2.509  1.00 31.01           C  
+HETATM   20  C7' GPN A   2     -10.413   1.563  -1.058  1.00 39.76           C  
+HETATM   21  O7' GPN A   2      -9.716   1.958  -0.149  1.00 42.97           O  
+HETATM   22  C5' GPN A   2     -11.593   0.339   0.630  1.00 51.22           C  
+HETATM   23  C   GPN A   2     -10.936  -1.046   0.948  1.00 54.09           C  
+HETATM   24  O   GPN A   2     -10.886  -1.429   2.135  1.00 55.96           O  
+HETATM   25  N4' GPN A   2     -11.412   0.804  -0.746  1.00 46.64           N  
+HETATM   26  C3' GPN A   2     -12.253   0.186  -1.766  1.00 53.41           C  
+HETATM   27  C2' GPN A   2     -13.626   0.884  -1.928  1.00 60.07           C  
+HETATM   28  N   GPN A   2     -13.539   2.307  -2.198  1.00 58.66           N  
+HETATM   29  N9  GPN A   2      -8.825   2.493  -2.710  1.00 31.29           N  
+HETATM   30  C8  GPN A   2      -8.567   3.829  -2.584  1.00 33.99           C  
+HETATM   31  N7  GPN A   2      -7.328   4.179  -2.841  1.00 37.09           N  
+HETATM   32  C5  GPN A   2      -6.715   3.001  -3.159  1.00 29.70           C  
+HETATM   33  C6  GPN A   2      -5.417   2.818  -3.490  1.00 31.58           C  
+HETATM   34  O6  GPN A   2      -4.560   3.668  -3.522  1.00 29.41           O  
+HETATM   35  N1  GPN A   2      -5.143   1.512  -3.736  1.00 33.22           N  
+HETATM   36  C2  GPN A   2      -6.056   0.481  -3.656  1.00 34.35           C  
+HETATM   37  N2  GPN A   2      -5.608  -0.750  -3.967  1.00 37.31           N  
+HETATM   38  N3  GPN A   2      -7.339   0.642  -3.320  1.00 32.44           N  
+HETATM   39  C4  GPN A   2      -7.590   1.952  -3.089  1.00 34.48           C  
+HETATM   40  C8' TPN A   3      -6.384  -1.663  -0.201  1.00 33.63           C  
+HETATM   41  C7' TPN A   3      -6.733  -1.983   1.201  1.00 37.10           C  
+HETATM   42  O7' TPN A   3      -6.050  -1.513   2.090  1.00 43.10           O  
+HETATM   43  C5'ATPN A   3      -7.859  -3.572   2.652  0.50 35.87           C  
+HETATM   44  C5'BTPN A   3      -8.078  -3.339   2.745  0.50 43.24           C  
+HETATM   45  C  ATPN A   3      -6.737  -4.667   2.735  0.50 32.31           C  
+HETATM   46  C  BTPN A   3      -6.999  -4.067   3.631  0.50 47.24           C  
+HETATM   47  O  ATPN A   3      -6.264  -5.185   1.694  0.50 27.48           O  
+HETATM   48  O  BTPN A   3      -6.814  -3.670   4.799  0.50 50.39           O  
+HETATM   49  N4' TPN A   3      -7.711  -2.847   1.403  1.00 39.47           N  
+HETATM   50  C3' TPN A   3      -8.474  -3.404   0.283  1.00 41.92           C  
+HETATM   51  C2' TPN A   3      -9.957  -3.153   0.375  1.00 44.15           C  
+HETATM   52  N   TPN A   3     -10.405  -1.838  -0.019  1.00 47.28           N  
+HETATM   53  N1  TPN A   3      -5.403  -0.572  -0.325  1.00 32.25           N  
+HETATM   54  C6  TPN A   3      -5.681   0.740  -0.058  1.00 33.32           C  
+HETATM   55  C2  TPN A   3      -4.145  -0.938  -0.824  1.00 33.67           C  
+HETATM   56  O2  TPN A   3      -3.852  -2.103  -1.086  1.00 41.32           O  
+HETATM   57  N3  TPN A   3      -3.222   0.069  -1.026  1.00 32.36           N  
+HETATM   58  C4  TPN A   3      -3.436   1.393  -0.774  1.00 32.45           C  
+HETATM   59  O4  TPN A   3      -2.548   2.194  -0.948  1.00 32.49           O  
+HETATM   60  C5  TPN A   3      -4.743   1.690  -0.269  1.00 33.60           C  
+HETATM   61  C5M TPN A   3      -5.095   3.115   0.034  1.00 36.11           C  
+HETATM   62  C8' APN A   4      -3.196  -3.059   2.788  1.00 32.58           C  
+HETATM   63  C7' APN A   4      -3.090  -3.432   4.283  1.00 40.19           C  
+HETATM   64  O7' APN A   4      -2.737  -2.541   5.087  1.00 45.52           O  
+HETATM   65  C5' APN A   4      -3.305  -5.078   6.122  1.00 28.61           C  
+HETATM   66  C   APN A   4      -1.918  -5.610   6.451  1.00 21.28           C  
+HETATM   67  O   APN A   4      -1.485  -5.638   7.589  1.00 26.57           O  
+HETATM   68  N4' APN A   4      -3.400  -4.683   4.718  1.00 32.60           N  
+HETATM   69  C3'AAPN A   4      -3.849  -5.753   3.834  0.50 29.27           C  
+HETATM   70  C3'BAPN A   4      -3.837  -5.746   3.815  0.50 35.13           C  
+HETATM   71  C2'AAPN A   4      -5.287  -6.042   4.262  0.50 26.29           C  
+HETATM   72  C2'BAPN A   4      -5.335  -5.891   4.069  0.50 38.57           C  
+HETATM   73  N  AAPN A   4      -6.242  -4.964   3.980  0.50 31.66           N  
+HETATM   74  N  BAPN A   4      -6.221  -5.096   3.190  0.50 46.40           N  
+HETATM   75  N9  APN A   4      -2.702  -1.744   2.632  1.00 26.25           N  
+HETATM   76  C8  APN A   4      -3.291  -0.522   2.862  1.00 22.89           C  
+HETATM   77  N7  APN A   4      -2.465   0.477   2.575  1.00 26.77           N  
+HETATM   78  C5  APN A   4      -1.325  -0.158   2.145  1.00 27.04           C  
+HETATM   79  C6  APN A   4      -0.100   0.291   1.693  1.00 33.55           C  
+HETATM   80  N6  APN A   4       0.162   1.566   1.566  1.00 36.67           N  
+HETATM   81  N1  APN A   4       0.849  -0.601   1.342  1.00 34.49           N  
+HETATM   82  C2  APN A   4       0.532  -1.875   1.447  1.00 33.75           C  
+HETATM   83  N3  APN A   4      -0.616  -2.412   1.865  1.00 33.13           N  
+HETATM   84  C4  APN A   4      -1.490  -1.495   2.195  1.00 26.65           C  
+HETATM   85  C8' CPN A   5       1.059  -2.930   4.995  1.00 40.55           C  
+HETATM   86  C7' CPN A   5       1.601  -3.524   6.318  1.00 40.44           C  
+HETATM   87  O7' CPN A   5       2.129  -2.807   7.161  1.00 42.16           O  
+HETATM   88  C5' CPN A   5       1.746  -5.313   7.927  1.00 31.49           C  
+HETATM   89  C   CPN A   5       3.173  -5.682   8.193  1.00 29.67           C  
+HETATM   90  O   CPN A   5       3.496  -6.038   9.323  1.00 32.98           O  
+HETATM   91  N4' CPN A   5       1.538  -4.822   6.590  1.00 36.45           N  
+HETATM   92  C3' CPN A   5       1.371  -5.839   5.544  1.00 34.20           C  
+HETATM   93  C2' CPN A   5       0.125  -6.597   5.847  1.00 26.08           C  
+HETATM   94  N   CPN A   5      -1.094  -5.912   5.494  1.00 19.59           N  
+HETATM   95  N1  CPN A   5       1.338  -1.488   4.839  1.00 37.80           N  
+HETATM   96  C2  CPN A   5       2.590  -1.189   4.365  1.00 38.04           C  
+HETATM   97  N3  CPN A   5       2.930   0.099   4.218  1.00 38.66           N  
+HETATM   98  C4  CPN A   5       2.114   1.089   4.513  1.00 37.82           C  
+HETATM   99  C5  CPN A   5       0.813   0.797   5.014  1.00 36.31           C  
+HETATM  100  C6  CPN A   5       0.462  -0.497   5.156  1.00 38.93           C  
+HETATM  101  O2  CPN A   5       3.408  -2.070   4.113  1.00 37.64           O  
+HETATM  102  N4  CPN A   5       2.547   2.339   4.316  1.00 35.26           N  
+HETATM  103  C8' GPN A   6       5.483  -1.996   7.250  1.00 35.56           C  
+HETATM  104  C7' GPN A   6       5.522  -2.592   8.668  1.00 38.94           C  
+HETATM  105  O7' GPN A   6       5.072  -1.950   9.630  1.00 38.84           O  
+HETATM  106  C5' GPN A   6       6.220  -4.350  10.176  0.50 37.68           C  
+HETATM  107  C   GPN A   6       7.539  -3.784  10.694  0.50 41.03           C  
+HETATM  108  O   GPN A   6       8.461  -3.627   9.900  0.50 31.19           O  
+HETATM  109  N4' GPN A   6       6.017  -3.822   8.851  1.00 35.82           N  
+HETATM  110  C3' GPN A   6       6.417  -4.662   7.718  1.00 37.74           C  
+HETATM  111  C2' GPN A   6       5.406  -5.904   7.385  1.00 33.41           C  
+HETATM  112  N   GPN A   6       4.015  -5.605   7.179  1.00 27.75           N  
+HETATM  113  N9  GPN A   6       5.143  -0.581   7.297  1.00 32.79           N  
+HETATM  114  C8  GPN A   6       3.930  -0.039   7.543  1.00 37.08           C  
+HETATM  115  N7  GPN A   6       3.874   1.256   7.470  1.00 40.40           N  
+HETATM  116  C5  GPN A   6       5.205   1.575   7.150  1.00 39.14           C  
+HETATM  117  C6  GPN A   6       5.804   2.845   6.925  1.00 40.85           C  
+HETATM  118  O6  GPN A   6       5.218   3.929   6.994  1.00 44.52           O  
+HETATM  119  N1  GPN A   6       7.177   2.764   6.632  1.00 37.83           N  
+HETATM  120  C2  GPN A   6       7.860   1.588   6.571  1.00 36.00           C  
+HETATM  121  N2  GPN A   6       9.149   1.655   6.290  1.00 30.89           N  
+HETATM  122  N3  GPN A   6       7.278   0.411   6.779  1.00 34.21           N  
+HETATM  123  C4  GPN A   6       5.971   0.461   7.057  1.00 32.41           C  
+ATOM    124  N   LYS A   7       7.533  -3.332  11.967  1.00 50.29           N  
+ATOM    125  CA  LYS A   7       8.648  -3.008  12.899  1.00 62.19           C  
+ATOM    126  C   LYS A   7       8.581  -1.769  13.794  1.00 65.82           C  
+ATOM    127  O   LYS A   7       9.572  -1.046  14.039  1.00 70.13           O  
+ATOM    128  CB  LYS A   7      10.016  -2.919  12.201  1.00 63.82           C  
+ATOM    129  CG  LYS A   7      10.601  -4.307  12.079  1.00 63.27           C  
+ATOM    130  CD  LYS A   7      11.659  -4.312  10.969  1.00 69.26           C  
+ATOM    131  CE  LYS A   7      12.168  -5.746  10.686  1.00 72.61           C  
+ATOM    132  NZ  LYS A   7      13.462  -5.776  10.007  1.00 70.68           N  
+HETATM  133  N   NH2 A   8       7.369  -1.585  14.350  1.00 63.89           N  
+TER     134      NH2 A   8                                                      
+HETATM  135  C8' CPN B   9       6.104   1.524  10.548  1.00 45.76           C  
+HETATM  136  C7' CPN B   9       5.648   1.938  11.916  1.00 54.29           C  
+HETATM  137  O7' CPN B   9       6.370   1.921  12.912  1.00 55.76           O  
+HETATM  138  C5' CPN B   9       3.778   2.627  13.232  1.00 61.77           C  
+HETATM  139  C   CPN B   9       3.794   4.104  13.537  1.00 62.81           C  
+HETATM  140  O   CPN B   9       2.938   4.849  13.034  1.00 66.80           O  
+HETATM  141  N4' CPN B   9       4.379   2.300  11.967  1.00 60.06           N  
+HETATM  142  C3' CPN B   9       3.471   2.350  10.796  1.00 66.67           C  
+HETATM  143  C2' CPN B   9       3.475   3.774  10.090  1.00 73.27           C  
+HETATM  144  N   CPN B   9       4.799   4.364   9.827  1.00 70.44           N  
+HETATM  145  N1  CPN B   9       7.499   1.432  10.304  1.00 37.55           N  
+HETATM  146  C2  CPN B   9       8.149   2.538   9.786  1.00 36.57           C  
+HETATM  147  N3  CPN B   9       9.418   2.382   9.433  1.00 37.37           N  
+HETATM  148  C4  CPN B   9      10.025   1.199   9.578  1.00 40.26           C  
+HETATM  149  C5  CPN B   9       9.363   0.097  10.097  1.00 40.22           C  
+HETATM  150  C6  CPN B   9       8.094   0.278  10.446  1.00 40.10           C  
+HETATM  151  O2  CPN B   9       7.612   3.633   9.636  1.00 32.69           O  
+HETATM  152  N4  CPN B   9      11.312   0.986   9.276  1.00 46.42           N  
+HETATM  153  C8' GPN B  10       7.943   5.198  13.186  1.00 35.49           C  
+HETATM  154  C7' GPN B  10       7.979   6.002  14.473  1.00 41.34           C  
+HETATM  155  O7' GPN B  10       8.957   5.940  15.198  1.00 45.74           O  
+HETATM  156  C5' GPN B  10       6.950   7.437  16.177  1.00 50.02           C  
+HETATM  157  C   GPN B  10       7.219   8.956  16.324  1.00 50.50           C  
+HETATM  158  O   GPN B  10       6.904   9.569  17.372  1.00 49.28           O  
+HETATM  159  N4' GPN B  10       6.984   6.763  14.877  1.00 45.77           N  
+HETATM  160  C3' GPN B  10       5.759   6.932  14.142  1.00 53.84           C  
+HETATM  161  C2' GPN B  10       4.730   5.944  14.793  1.00 61.13           C  
+HETATM  162  N   GPN B  10       4.767   4.538  14.344  1.00 61.86           N  
+HETATM  163  N9  GPN B  10       9.297   4.711  12.871  1.00 31.28           N  
+HETATM  164  C8  GPN B  10       9.853   3.446  12.775  1.00 33.40           C  
+HETATM  165  N7  GPN B  10      11.162   3.420  12.451  1.00 31.59           N  
+HETATM  166  C5  GPN B  10      11.479   4.755  12.335  1.00 25.96           C  
+HETATM  167  C6  GPN B  10      12.681   5.329  12.020  1.00 28.82           C  
+HETATM  168  O6  GPN B  10      13.772   4.822  11.818  1.00 19.27           O  
+HETATM  169  N1  GPN B  10      12.557   6.691  12.001  1.00 32.91           N  
+HETATM  170  C2  GPN B  10      11.415   7.450  12.259  1.00 33.29           C  
+HETATM  171  N2  GPN B  10      11.484   8.793  12.156  1.00 33.35           N  
+HETATM  172  N3  GPN B  10      10.246   6.921  12.580  1.00 29.74           N  
+HETATM  173  C4  GPN B  10      10.375   5.558  12.587  1.00 33.90           C  
+HETATM  174  C8' TPN B  11      11.318   8.849  15.340  1.00 26.55           C  
+HETATM  175  C7' TPN B  11      10.918   9.347  16.672  1.00 28.81           C  
+HETATM  176  O7' TPN B  11      11.250   8.755  17.654  1.00 35.74           O  
+HETATM  177  C5'ATPN B  11      10.064  11.178  18.020  0.50 25.95           C  
+HETATM  178  C5'BTPN B  11       9.700  10.930  18.071  0.50 34.72           C  
+HETATM  179  C  ATPN B  11      11.276  12.160  18.179  0.50 22.99           C  
+HETATM  180  C  BTPN B  11      10.711  11.493  19.094  0.50 41.19           C  
+HETATM  181  O  ATPN B  11      11.978  12.567  17.215  0.50 11.27           O  
+HETATM  182  O  BTPN B  11      10.716  11.011  20.247  0.50 43.50           O  
+HETATM  183  N4' TPN B  11      10.197  10.445  16.774  1.00 32.90           N  
+HETATM  184  C3' TPN B  11       9.700  11.195  15.600  1.00 35.04           C  
+HETATM  185  C2' TPN B  11       8.164  11.030  15.507  1.00 41.71           C  
+HETATM  186  N   TPN B  11       7.778   9.621  15.307  1.00 47.96           N  
+HETATM  187  N1  TPN B  11      12.269   7.755  15.249  1.00 24.80           N  
+HETATM  188  C6  TPN B  11      11.970   6.468  15.581  1.00 25.21           C  
+HETATM  189  C2  TPN B  11      13.588   8.052  14.758  1.00 29.63           C  
+HETATM  190  O2  TPN B  11      14.024   9.145  14.432  1.00 34.19           O  
+HETATM  191  N3  TPN B  11      14.496   7.027  14.643  1.00 26.93           N  
+HETATM  192  C4  TPN B  11      14.228   5.748  14.973  1.00 19.97           C  
+HETATM  193  O4  TPN B  11      15.121   4.966  14.837  1.00 23.29           O  
+HETATM  194  C5  TPN B  11      12.900   5.511  15.451  1.00 22.33           C  
+HETATM  195  C5M TPN B  11      12.466   4.177  15.823  1.00 23.35           C  
+HETATM  196  C8' APN B  12      14.948  10.465  18.329  1.00 27.06           C  
+HETATM  197  C7' APN B  12      15.016  10.887  19.796  1.00 33.66           C  
+HETATM  198  O7' APN B  12      15.554  10.125  20.574  1.00 33.53           O  
+HETATM  199  C5' APN B  12      14.779  12.427  21.721  1.00 32.25           C  
+HETATM  200  C   APN B  12      16.143  13.140  21.877  1.00 23.47           C  
+HETATM  201  O   APN B  12      16.442  13.550  22.967  1.00 28.29           O  
+HETATM  202  N4' APN B  12      14.542  12.041  20.304  1.00 32.74           N  
+HETATM  203  C3'AAPN B  12      13.947  13.088  19.478  0.50 28.84           C  
+HETATM  204  C3'BAPN B  12      13.915  13.063  19.461  0.50 33.65           C  
+HETATM  205  C2'AAPN B  12      12.547  13.351  19.996  0.50 24.08           C  
+HETATM  206  C2'BAPN B  12      12.440  13.086  19.802  0.50 35.64           C  
+HETATM  207  N  AAPN B  12      11.537  12.435  19.490  0.50 25.93           N  
+HETATM  208  N  BAPN B  12      11.581  12.485  18.770  0.50 40.66           N  
+HETATM  209  N9  APN B  12      15.439   9.126  18.121  1.00 17.87           N  
+HETATM  210  C8  APN B  12      14.825   7.884  18.272  1.00 10.05           C  
+HETATM  211  N7  APN B  12      15.715   6.917  17.952  1.00 16.15           N  
+HETATM  212  C5  APN B  12      16.866   7.561  17.606  1.00 16.81           C  
+HETATM  213  C6  APN B  12      18.122   7.149  17.208  1.00 28.35           C  
+HETATM  214  N6  APN B  12      18.399   5.853  17.107  1.00 31.45           N  
+HETATM  215  N1  APN B  12      19.102   8.064  16.947  1.00 26.60           N  
+HETATM  216  C2  APN B  12      18.739   9.287  17.101  1.00 24.34           C  
+HETATM  217  N3  APN B  12      17.587   9.772  17.483  1.00 18.28           N  
+HETATM  218  C4  APN B  12      16.702   8.883  17.722  1.00 16.77           C  
+HETATM  219  C8' CPN B  13      19.674  10.613  20.386  1.00 29.41           C  
+HETATM  220  C7' CPN B  13      19.465  11.097  21.861  1.00 32.78           C  
+HETATM  221  O7' CPN B  13      19.191  10.357  22.810  1.00 34.54           O  
+HETATM  222  C5' CPN B  13      19.735  12.908  23.492  1.00 26.71           C  
+HETATM  223  C   CPN B  13      21.183  13.267  23.860  1.00 21.84           C  
+HETATM  224  O   CPN B  13      21.463  13.547  25.009  1.00 19.08           O  
+HETATM  225  N4' CPN B  13      19.573  12.400  22.114  1.00 32.14           N  
+HETATM  226  C3' CPN B  13      19.581  13.377  21.002  1.00 31.22           C  
+HETATM  227  C2' CPN B  13      18.221  14.105  21.092  1.00 21.49           C  
+HETATM  228  N   CPN B  13      17.044  13.297  20.925  1.00 21.86           N  
+HETATM  229  N1  CPN B  13      19.594   9.179  20.219  1.00 16.78           N  
+HETATM  230  C2  CPN B  13      20.735   8.538  19.884  1.00 23.15           C  
+HETATM  231  N3  CPN B  13      20.769   7.208  19.929  1.00 24.89           N  
+HETATM  232  C4  CPN B  13      19.716   6.500  20.308  1.00 22.93           C  
+HETATM  233  C5  CPN B  13      18.512   7.148  20.667  1.00 23.16           C  
+HETATM  234  C6  CPN B  13      18.509   8.491  20.599  1.00 23.03           C  
+HETATM  235  O2  CPN B  13      21.785   9.090  19.608  1.00 23.13           O  
+HETATM  236  N4  CPN B  13      19.788   5.172  20.319  1.00 24.86           N  
+HETATM  237  C8' GPN B  14      23.467   9.794  22.767  1.00 24.78           C  
+HETATM  238  C7' GPN B  14      23.517  10.249  24.271  1.00 37.20           C  
+HETATM  239  O7' GPN B  14      22.988   9.513  25.142  1.00 37.64           O  
+HETATM  240  C5' GPN B  14      24.430  11.665  26.094  0.50 43.33           C  
+HETATM  241  C   GPN B  14      25.832  11.463  26.734  0.50 51.40           C  
+HETATM  242  O   GPN B  14      26.800  11.156  25.999  0.50 47.63           O  
+HETATM  243  N4' GPN B  14      24.137  11.390  24.657  1.00 37.24           N  
+HETATM  244  C3' GPN B  14      24.510  12.353  23.624  1.00 31.75           C  
+HETATM  245  C2' GPN B  14      23.475  13.577  23.376  1.00 20.80           C  
+HETATM  246  N   GPN B  14      22.154  13.284  22.970  1.00 15.61           N  
+HETATM  247  N9  GPN B  14      23.142   8.358  22.858  1.00 19.14           N  
+HETATM  248  C8  GPN B  14      21.973   7.775  23.190  1.00 16.65           C  
+HETATM  249  N7  GPN B  14      21.990   6.483  23.169  1.00 16.98           N  
+HETATM  250  C5  GPN B  14      23.313   6.212  22.793  1.00 13.56           C  
+HETATM  251  C6  GPN B  14      24.003   4.997  22.583  1.00 14.38           C  
+HETATM  252  O6  GPN B  14      23.543   3.887  22.676  1.00 21.53           O  
+HETATM  253  N1  GPN B  14      25.317   5.105  22.233  1.00 13.59           N  
+HETATM  254  C2  GPN B  14      25.944   6.327  22.103  1.00 14.51           C  
+HETATM  255  N2  GPN B  14      27.248   6.420  21.778  1.00 10.85           N  
+HETATM  256  N3  GPN B  14      25.270   7.474  22.284  1.00 18.86           N  
+HETATM  257  C4  GPN B  14      23.984   7.353  22.622  1.00 13.36           C  
+ATOM    258  N   LYS B  15      25.887  11.625  28.120  1.00 65.90           N  
+ATOM    259  CA  LYS B  15      27.082  11.657  29.065  1.00 74.82           C  
+ATOM    260  C   LYS B  15      28.105  10.559  28.898  1.00 78.49           C  
+ATOM    261  O   LYS B  15      28.308   9.768  29.809  1.00 84.26           O  
+ATOM    262  CB  LYS B  15      26.721  11.590  30.599  1.00 75.49           C  
+ATOM    263  CG  LYS B  15      25.822  12.722  31.242  1.00 79.16           C  
+ATOM    264  CD  LYS B  15      24.618  11.972  31.759  1.00 78.68           C  
+ATOM    265  CE  LYS B  15      23.365  12.790  31.823  1.00 77.79           C  
+ATOM    266  NZ  LYS B  15      22.667  12.129  32.890  1.00 80.44           N  
+HETATM  267  N   NH2 B  16      28.757  10.335  27.782  1.00 81.37           N  
+TER     268      NH2 B  16                                                      
+HETATM  269  O   HOH A  17      -2.575  -5.123   9.819  1.00 26.46           O  
+HETATM  270  O   HOH A  20       8.940  -2.310   7.500  1.00 72.08           O  
+HETATM  271  O   HOH A  21      -4.935  -5.989  10.170  1.00 44.44           O  
+HETATM  272  O   HOH A  22       2.002  -6.061   0.061  1.00 59.17           O  
+HETATM  273  O   HOH A  23      -8.177  -3.951  -4.358  1.00 70.01           O  
+HETATM  274  O   HOH A  25      -9.737   5.255   0.014  1.00 52.24           O  
+HETATM  275  O   HOH A  27      -3.331  -0.576   7.112  1.00 50.85           O  
+HETATM  276  O   HOH A  28     -13.610   1.634  -5.355  1.00 36.52           O  
+HETATM  277  O   HOH A  29      -1.541  -4.887   3.494  1.00 10.88           O  
+HETATM  278  O   HOH A  30       3.949  -3.928   5.360  1.00 61.55           O  
+HETATM  279  O   HOH A  33       2.308  -5.405  11.440  1.00 16.75           O  
+HETATM  280  O   HOH A  36      11.514   0.768  13.657  1.00 26.01           O  
+HETATM  281  O   HOH A  38      -3.582   3.106   3.651  1.00 29.13           O  
+HETATM  282  O   HOH A  39     -17.632   1.191  -5.136  1.00 65.41           O  
+HETATM  283  O   HOH A  43      -8.131   1.147   3.365  1.00 43.55           O  
+HETATM  284  O   HOH B  18      21.293   2.318  22.034  1.00 48.09           O  
+HETATM  285  O   HOH B  19      21.181   1.953  18.165  1.00 43.57           O  
+HETATM  286  O   HOH B  24       3.476  -0.722  12.668  1.00 62.87           O  
+HETATM  287  O   HOH B  26      18.455   2.431  19.396  1.00 53.83           O  
+HETATM  288  O   HOH B  31      22.623  12.254  20.460  1.00 24.00           O  
+HETATM  289  O   HOH B  32       8.415   9.117  12.712  1.00 34.76           O  
+HETATM  290  O   HOH B  34      22.309  12.523  28.834  1.00 47.44           O  
+HETATM  291  O   HOH B  35      14.366  12.410  14.130  1.00 41.29           O  
+HETATM  292  O   HOH B  37      21.294   8.479  26.399  1.00 43.84           O  
+HETATM  293  O   HOH B  40       9.373   3.929  18.038  1.00 73.26           O  
+HETATM  294  O   HOH B  41      17.236  12.832  17.826  1.00 22.10           O  
+HETATM  295  O   HOH B  42       5.175   3.313  17.287  1.00 75.03           O  
+HETATM  296  O   HOH B  44      26.703   9.956  22.670  1.00 61.55           O  
+CONECT    1    2   11                                                           
+CONECT    2    1    3    7                                                      
+CONECT    3    2                                                                
+CONECT    4    5    7                                                           
+CONECT    5    4    6   28                                                      
+CONECT    6    5                                                                
+CONECT    7    2    4    8                                                      
+CONECT    8    7    9                                                           
+CONECT    9    8   10                                                           
+CONECT   10    9                                                                
+CONECT   11    1   12   16                                                      
+CONECT   12   11   13   17                                                      
+CONECT   13   12   14                                                           
+CONECT   14   13   15   18                                                      
+CONECT   15   14   16                                                           
+CONECT   16   11   15                                                           
+CONECT   17   12                                                                
+CONECT   18   14                                                                
+CONECT   19   20   29                                                           
+CONECT   20   19   21   25                                                      
+CONECT   21   20                                                                
+CONECT   22   23   25                                                           
+CONECT   23   22   24   52                                                      
+CONECT   24   23                                                                
+CONECT   25   20   22   26                                                      
+CONECT   26   25   27                                                           
+CONECT   27   26   28                                                           
+CONECT   28    5   27                                                           
+CONECT   29   19   30   39                                                      
+CONECT   30   29   31                                                           
+CONECT   31   30   32                                                           
+CONECT   32   31   33   39                                                      
+CONECT   33   32   34   35                                                      
+CONECT   34   33                                                                
+CONECT   35   33   36                                                           
+CONECT   36   35   37   38                                                      
+CONECT   37   36                                                                
+CONECT   38   36   39                                                           
+CONECT   39   29   32   38                                                      
+CONECT   40   41   53                                                           
+CONECT   41   40   42   49                                                      
+CONECT   42   41                                                                
+CONECT   43   45   49                                                           
+CONECT   44   46   49                                                           
+CONECT   45   43   47   73   74                                                 
+CONECT   46   44   48   73   74                                                 
+CONECT   47   45                                                                
+CONECT   48   46                                                                
+CONECT   49   41   43   44   50                                                 
+CONECT   50   49   51                                                           
+CONECT   51   50   52                                                           
+CONECT   52   23   51                                                           
+CONECT   53   40   54   55                                                      
+CONECT   54   53   60                                                           
+CONECT   55   53   56   57                                                      
+CONECT   56   55                                                                
+CONECT   57   55   58                                                           
+CONECT   58   57   59   60                                                      
+CONECT   59   58                                                                
+CONECT   60   54   58   61                                                      
+CONECT   61   60                                                                
+CONECT   62   63   75                                                           
+CONECT   63   62   64   68                                                      
+CONECT   64   63                                                                
+CONECT   65   66   68                                                           
+CONECT   66   65   67   94                                                      
+CONECT   67   66                                                                
+CONECT   68   63   65   69   70                                                 
+CONECT   69   68   71                                                           
+CONECT   70   68   72                                                           
+CONECT   71   69   73                                                           
+CONECT   72   70   74                                                           
+CONECT   73   45   46   71                                                      
+CONECT   74   45   46   72                                                      
+CONECT   75   62   76   84                                                      
+CONECT   76   75   77                                                           
+CONECT   77   76   78                                                           
+CONECT   78   77   79   84                                                      
+CONECT   79   78   80   81                                                      
+CONECT   80   79                                                                
+CONECT   81   79   82                                                           
+CONECT   82   81   83                                                           
+CONECT   83   82   84                                                           
+CONECT   84   75   78   83                                                      
+CONECT   85   86   95                                                           
+CONECT   86   85   87   91                                                      
+CONECT   87   86                                                                
+CONECT   88   89   91                                                           
+CONECT   89   88   90  112                                                      
+CONECT   90   89                                                                
+CONECT   91   86   88   92                                                      
+CONECT   92   91   93                                                           
+CONECT   93   92   94                                                           
+CONECT   94   66   93                                                           
+CONECT   95   85   96  100                                                      
+CONECT   96   95   97  101                                                      
+CONECT   97   96   98                                                           
+CONECT   98   97   99  102                                                      
+CONECT   99   98  100                                                           
+CONECT  100   95   99                                                           
+CONECT  101   96                                                                
+CONECT  102   98                                                                
+CONECT  103  104  113                                                           
+CONECT  104  103  105  109                                                      
+CONECT  105  104                                                                
+CONECT  106  107  109                                                           
+CONECT  107  106  108  124                                                      
+CONECT  108  107                                                                
+CONECT  109  104  106  110                                                      
+CONECT  110  109  111                                                           
+CONECT  111  110  112                                                           
+CONECT  112   89  111                                                           
+CONECT  113  103  114  123                                                      
+CONECT  114  113  115                                                           
+CONECT  115  114  116                                                           
+CONECT  116  115  117  123                                                      
+CONECT  117  116  118  119                                                      
+CONECT  118  117                                                                
+CONECT  119  117  120                                                           
+CONECT  120  119  121  122                                                      
+CONECT  121  120                                                                
+CONECT  122  120  123                                                           
+CONECT  123  113  116  122                                                      
+CONECT  124  107                                                                
+CONECT  126  133                                                                
+CONECT  133  126                                                                
+CONECT  135  136  145                                                           
+CONECT  136  135  137  141                                                      
+CONECT  137  136                                                                
+CONECT  138  139  141                                                           
+CONECT  139  138  140  162                                                      
+CONECT  140  139                                                                
+CONECT  141  136  138  142                                                      
+CONECT  142  141  143                                                           
+CONECT  143  142  144                                                           
+CONECT  144  143                                                                
+CONECT  145  135  146  150                                                      
+CONECT  146  145  147  151                                                      
+CONECT  147  146  148                                                           
+CONECT  148  147  149  152                                                      
+CONECT  149  148  150                                                           
+CONECT  150  145  149                                                           
+CONECT  151  146                                                                
+CONECT  152  148                                                                
+CONECT  153  154  163                                                           
+CONECT  154  153  155  159                                                      
+CONECT  155  154                                                                
+CONECT  156  157  159                                                           
+CONECT  157  156  158  186                                                      
+CONECT  158  157                                                                
+CONECT  159  154  156  160                                                      
+CONECT  160  159  161                                                           
+CONECT  161  160  162                                                           
+CONECT  162  139  161                                                           
+CONECT  163  153  164  173                                                      
+CONECT  164  163  165                                                           
+CONECT  165  164  166                                                           
+CONECT  166  165  167  173                                                      
+CONECT  167  166  168  169                                                      
+CONECT  168  167                                                                
+CONECT  169  167  170                                                           
+CONECT  170  169  171  172                                                      
+CONECT  171  170                                                                
+CONECT  172  170  173                                                           
+CONECT  173  163  166  172                                                      
+CONECT  174  175  187                                                           
+CONECT  175  174  176  183                                                      
+CONECT  176  175                                                                
+CONECT  177  179  183                                                           
+CONECT  178  180  183                                                           
+CONECT  179  177  181  207  208                                                 
+CONECT  180  178  182  207  208                                                 
+CONECT  181  179                                                                
+CONECT  182  180                                                                
+CONECT  183  175  177  178  184                                                 
+CONECT  184  183  185                                                           
+CONECT  185  184  186                                                           
+CONECT  186  157  185                                                           
+CONECT  187  174  188  189                                                      
+CONECT  188  187  194                                                           
+CONECT  189  187  190  191                                                      
+CONECT  190  189                                                                
+CONECT  191  189  192                                                           
+CONECT  192  191  193  194                                                      
+CONECT  193  192                                                                
+CONECT  194  188  192  195                                                      
+CONECT  195  194                                                                
+CONECT  196  197  209                                                           
+CONECT  197  196  198  202                                                      
+CONECT  198  197                                                                
+CONECT  199  200  202                                                           
+CONECT  200  199  201  228                                                      
+CONECT  201  200                                                                
+CONECT  202  197  199  203  204                                                 
+CONECT  203  202  205                                                           
+CONECT  204  202  206                                                           
+CONECT  205  203  207                                                           
+CONECT  206  204  208                                                           
+CONECT  207  179  180  205                                                      
+CONECT  208  179  180  206                                                      
+CONECT  209  196  210  218                                                      
+CONECT  210  209  211                                                           
+CONECT  211  210  212                                                           
+CONECT  212  211  213  218                                                      
+CONECT  213  212  214  215                                                      
+CONECT  214  213                                                                
+CONECT  215  213  216                                                           
+CONECT  216  215  217                                                           
+CONECT  217  216  218                                                           
+CONECT  218  209  212  217                                                      
+CONECT  219  220  229                                                           
+CONECT  220  219  221  225                                                      
+CONECT  221  220                                                                
+CONECT  222  223  225                                                           
+CONECT  223  222  224  246                                                      
+CONECT  224  223                                                                
+CONECT  225  220  222  226                                                      
+CONECT  226  225  227                                                           
+CONECT  227  226  228                                                           
+CONECT  228  200  227                                                           
+CONECT  229  219  230  234                                                      
+CONECT  230  229  231  235                                                      
+CONECT  231  230  232                                                           
+CONECT  232  231  233  236                                                      
+CONECT  233  232  234                                                           
+CONECT  234  229  233                                                           
+CONECT  235  230                                                                
+CONECT  236  232                                                                
+CONECT  237  238  247                                                           
+CONECT  238  237  239  243                                                      
+CONECT  239  238                                                                
+CONECT  240  241  243                                                           
+CONECT  241  240  242  258                                                      
+CONECT  242  241                                                                
+CONECT  243  238  240  244                                                      
+CONECT  244  243  245                                                           
+CONECT  245  244  246                                                           
+CONECT  246  223  245                                                           
+CONECT  247  237  248  257                                                      
+CONECT  248  247  249                                                           
+CONECT  249  248  250                                                           
+CONECT  250  249  251  257                                                      
+CONECT  251  250  252  253                                                      
+CONECT  252  251                                                                
+CONECT  253  251  254                                                           
+CONECT  254  253  255  256                                                      
+CONECT  255  254                                                                
+CONECT  256  254  257                                                           
+CONECT  257  247  250  256                                                      
+CONECT  258  241                                                                
+CONECT  260  267                                                                
+CONECT  267  260                                                                
+MASTER      255    0   14    0    0    0    2    6  282    2  252    2          
+END                                                                             
