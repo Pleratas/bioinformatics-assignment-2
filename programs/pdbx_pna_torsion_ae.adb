@@ -312,24 +312,36 @@ procedure Pdbx_Pna_Torsion_AE is
             -- Atom names verified against 1HZS.pdb.
             -- "C'" and "C" both appear for the carbonyl carbon across
             -- different PNA depositions; likewise "N1'" and "N".
-            if    Name = "C'" or else Name = "C"   then Store (C_Prime_Atom);
-            elsif Name = "N1'" or else Name = "N"  then Store (N1_Prime_Atom);
-            elsif Name = "C2'"                     then Store (C2_Prime_Atom);
-            elsif Name = "C3'"                     then Store (C3_Prime_Atom);
-            elsif Name = "N4'"                     then Store (N4_Prime_Atom);
-            elsif Name = "C5'"                     then Store (C5_Prime_Atom);
+            if Name = "C'" or else Name = "C" then
+               Store (C_Prime_Atom);
+            elsif Name = "N1'" or else Name = "N" then
+               Store (N1_Prime_Atom);
+            elsif Name = "C2'" then
+               Store (C2_Prime_Atom);
+            elsif Name = "C3'" then
+               Store (C3_Prime_Atom);
+            elsif Name = "N4'" then
+               Store (N4_Prime_Atom);
+            elsif Name = "C5'" then
+               Store (C5_Prime_Atom);
             end if;
 
          when CHARMM =>
             -- Atom names taken literally from Jasinski (2018) Table 2,
             -- CHARMM column.  Note that "C2'" in CHARMM maps to the
             -- C5_Prime backbone position (Amber C5*), not C2_Prime.
-            if    Name = "C"   then Store (C_Prime_Atom);
-            elsif Name = "N"   then Store (N1_Prime_Atom);
-            elsif Name = "C6'" then Store (C2_Prime_Atom);
-            elsif Name = "C5'" then Store (C3_Prime_Atom);
-            elsif Name = "N2'" then Store (N4_Prime_Atom);
-            elsif Name = "C2'" then Store (C5_Prime_Atom);
+            if Name = "C" then
+               Store (C_Prime_Atom);
+            elsif Name = "N" then
+               Store (N1_Prime_Atom);
+            elsif Name = "C6'" then
+               Store (C2_Prime_Atom);
+            elsif Name = "C5'" then
+               Store (C3_Prime_Atom);
+            elsif Name = "N2'" then
+               Store (N4_Prime_Atom);
+            elsif Name = "C2'" then
+               Store (C5_Prime_Atom);
             end if;
 
       end case;
