@@ -457,6 +457,9 @@ procedure Pdbx_Pna_Torsion_AE is
       Current_Atom : PDB_Atom_Type;
       Format_Kind  : PDB_Format_Variant := PDB;
    begin
+      Reset (Prev);
+      Reset (Curr);
+      
       while not End_Of_File (File) loop
          declare
             Line : constant String := Get_Line (File);
