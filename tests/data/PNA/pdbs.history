@@ -1,1 +1,0 @@
- 2135  (set -x; directory-metadata; mkdir -p pdbs; cat *.lst | tr ',' '\n' | grep . | sort | uniq | xargs pdb-download --pdb --verbose --output-directory pdbs; date) 2>&1 | tee pdbs.log

@@ -1,0 +1,47 @@
+# Ada / GNAT generated files
+*.ali
+*.o
+*.obj
+.obj/*
+!.obj/.gitkeep
+
+# Built executables
+bin/*
+!bin/.gitkeep
+
+# Generated dependency files
+programs/.*.d
+.test-sh-depend
+.test-inp-opt-depend
+
+# Logs and temporary files
+*.log
+*.tmp
+*.aux
+*.out~
+*~
+
+# Test diff outputs
+tests/outputs/*.diff
+
+# Large downloaded datasets
+tests/data/PNA/pdbs/*
+!tests/data/PNA/pdbs/1HZS.pdb
+!tests/data/PNA/pdbs/1PDT.pdb
+!tests/data/PNA/pdbs/1PNN.pdb
+!tests/data/PNA/pdbs/3OK2.pdb
+
+tests/data/PNA/cifs/*
+!tests/data/PNA/cifs/1HZS.cif
+
+tests/data/proteins/
+
+# Archives
+*.tgz
+*.tar.gz
+*.zip
+
+# Editor/system files
+.vscode/
+.idea/
+.DS_Store
